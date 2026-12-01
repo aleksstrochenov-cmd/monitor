@@ -1,71 +1,23 @@
 {
   "version": 1,
   "watch": {
-    "EUL": {
-      "observed": 1796162737.246967,
-      "gross_bound_pct_one_leg": 0.40434500000000007,
-      "markets": [
-        {
-          "venue": "variational",
-          "symbol": "EUL-PERP",
-          "asset": "EUL",
-          "rate": -0.001898,
-          "next_at": 1796166000,
-          "interval": 3600,
-          "mark": 1.117794285885568,
-          "step": null,
-          "min_qty": 0.0,
-          "min_usd": 0.0,
-          "fee": 0.0,
-          "observed": 1796162736.093372,
-          "continuous": false,
-          "contract": 1.0,
-          "market_id": "",
-          "note": "INDICATIVE RFQ $1k; manual size and execution check required",
-          "rfq_bid": null,
-          "rfq_ask": null,
-          "rfq_at": null
-        },
-        {
-          "venue": "aster",
-          "symbol": "EULUSDT",
-          "asset": "EUL",
-          "rate": -0.00214545,
-          "next_at": 1796166000,
-          "interval": null,
-          "mark": 1.11765971,
-          "step": 0.1,
-          "min_qty": 0.1,
-          "min_usd": 5.0,
-          "fee": 0.001,
-          "observed": 1796162736.827549,
-          "continuous": false,
-          "contract": 1.0,
-          "market_id": "",
-          "note": "Aster: conservative Group B taker fee",
-          "rfq_bid": null,
-          "rfq_ask": null,
-          "rfq_at": null
-        }
-      ]
-    },
     "ACE": {
-      "observed": 1796162737.246967,
-      "gross_bound_pct_one_leg": 0.33650700000000006,
+      "observed": 1796163034.1323287,
+      "gross_bound_pct_one_leg": 0.325822,
       "markets": [
         {
           "venue": "variational",
           "symbol": "ACE-PERP",
           "asset": "ACE",
-          "rate": -0.0014,
+          "rate": -0.001349,
           "next_at": 1796166000,
           "interval": 3600,
-          "mark": 0.0851422034160793,
+          "mark": 0.0854019813059834,
           "step": null,
           "min_qty": 0.0,
           "min_usd": 0.0,
           "fee": 0.0,
-          "observed": 1796162736.093372,
+          "observed": 1796163032.8330903,
           "continuous": false,
           "contract": 1.0,
           "market_id": "",
@@ -78,7 +30,7 @@
           "venue": "hyperliquid",
           "symbol": "ACE",
           "asset": "ACE",
-          "rate": -0.0004643156,
+          "rate": -0.0005181929,
           "next_at": 1796166000,
           "interval": 3600,
           "mark": 0.0837,
@@ -86,7 +38,7 @@
           "min_qty": 0.0,
           "min_usd": 10.0,
           "fee": 0.00045,
-          "observed": 1796162736.5245907,
+          "observed": 1796163032.9548979,
           "continuous": false,
           "contract": 1.0,
           "market_id": "",
@@ -99,15 +51,63 @@
           "venue": "aster",
           "symbol": "ACEUSDT",
           "asset": "ACE",
-          "rate": -0.00196507,
+          "rate": -0.00190922,
           "next_at": 1796166000,
           "interval": null,
-          "mark": 0.08352,
+          "mark": 0.08396,
           "step": 0.01,
           "min_qty": 0.01,
           "min_usd": 5.0,
           "fee": 0.001,
-          "observed": 1796162736.826286,
+          "observed": 1796163033.7020218,
+          "continuous": false,
+          "contract": 1.0,
+          "market_id": "",
+          "note": "Aster: conservative Group B taker fee",
+          "rfq_bid": null,
+          "rfq_ask": null,
+          "rfq_at": null
+        }
+      ]
+    },
+    "EUL": {
+      "observed": 1796163034.1323287,
+      "gross_bound_pct_one_leg": 0.448283,
+      "markets": [
+        {
+          "venue": "variational",
+          "symbol": "EUL-PERP",
+          "asset": "EUL",
+          "rate": -0.002126,
+          "next_at": 1796166000,
+          "interval": 3600,
+          "mark": 1.106104280839882,
+          "step": null,
+          "min_qty": 0.0,
+          "min_usd": 0.0,
+          "fee": 0.0,
+          "observed": 1796163032.8330903,
+          "continuous": false,
+          "contract": 1.0,
+          "market_id": "",
+          "note": "INDICATIVE RFQ $1k; manual size and execution check required",
+          "rfq_bid": null,
+          "rfq_ask": null,
+          "rfq_at": null
+        },
+        {
+          "venue": "aster",
+          "symbol": "EULUSDT",
+          "asset": "EUL",
+          "rate": -0.00235683,
+          "next_at": 1796166000,
+          "interval": null,
+          "mark": 1.10769626,
+          "step": 0.1,
+          "min_qty": 0.1,
+          "min_usd": 5.0,
+          "fee": 0.001,
+          "observed": 1796163033.7033434,
           "continuous": false,
           "contract": 1.0,
           "market_id": "",
@@ -120,7 +120,7 @@
     }
   },
   "alerts": {},
-  "updated": 1796162737.247701,
+  "updated": 1796163034.1339972,
   "health": {
     "venues": {
       "variational": {
@@ -130,11 +130,6 @@
         "mode": "INDICATIVE_MANUAL_ONLY",
         "fresh_rfq": 0,
         "next_funding_utc": "2026-12-01 23:00:00 UTC"
-      },
-      "reya": {
-        "markets": 0,
-        "error": "RuntimeError: Reya WS handshake HTTP 403: {'status': 403, 'headers': {'server': 'cloudflare', 'content-type': 'text/html', 'cf-ray': 'a63564ecde80de9d-IAD'}, 'markers': ['geographic_restriction_text']}",
-        "mode": "WATCH_ONLY"
       },
       "hyperliquid": {
         "markets": 179,
@@ -147,6 +142,14 @@
         "timed": 549,
         "size_verified": 549,
         "next_funding_utc": "2026-12-01 23:00:00 UTC"
+      },
+      "reya": {
+        "markets": 36,
+        "timed": 36,
+        "size_verified": 36,
+        "mode": "CLOB",
+        "source": "REST",
+        "next_funding_utc": null
       },
       "lighter": {
         "markets": 210,
