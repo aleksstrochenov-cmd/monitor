@@ -2,22 +2,22 @@
   "version": 1,
   "watch": {
     "EUL": {
-      "observed": 1796146251.2535102,
-      "gross_bound_pct_one_leg": 0.47292100000000004,
+      "observed": 1796146531.2959034,
+      "gross_bound_pct_one_leg": 0.45168499999999995,
       "markets": [
         {
           "venue": "variational",
           "symbol": "EUL-PERP",
           "asset": "EUL",
-          "rate": -0.002216,
+          "rate": -0.002054,
           "next_at": 1796148000,
           "interval": 3600,
-          "mark": 1.117656169591958,
+          "mark": 1.122713056685219,
           "step": null,
           "min_qty": 0.0,
           "min_usd": 0.0,
           "fee": 0.0,
-          "observed": 1796146249.7077427,
+          "observed": 1796146530.3286133,
           "continuous": false,
           "contract": 1.0,
           "market_id": "",
@@ -30,15 +30,84 @@
           "venue": "aster",
           "symbol": "EULUSDT",
           "asset": "EUL",
-          "rate": -0.00251321,
+          "rate": -0.00246285,
           "next_at": 1796148000,
           "interval": null,
-          "mark": 1.1255,
+          "mark": 1.12577675,
           "step": 0.1,
           "min_qty": 0.1,
           "min_usd": 5.0,
           "fee": 0.001,
-          "observed": 1796146250.0806277,
+          "observed": 1796146530.7220914,
+          "continuous": false,
+          "contract": 1.0,
+          "market_id": "",
+          "note": "Aster: conservative Group B taker fee",
+          "rfq_bid": null,
+          "rfq_ask": null,
+          "rfq_at": null
+        }
+      ]
+    },
+    "ACE": {
+      "observed": 1796146531.2959034,
+      "gross_bound_pct_one_leg": 0.327559,
+      "markets": [
+        {
+          "venue": "variational",
+          "symbol": "ACE-PERP",
+          "asset": "ACE",
+          "rate": -0.001455,
+          "next_at": 1796148000,
+          "interval": 3600,
+          "mark": 0.0835190199742204,
+          "step": null,
+          "min_qty": 0.0,
+          "min_usd": 0.0,
+          "fee": 0.0,
+          "observed": 1796146530.3286133,
+          "continuous": false,
+          "contract": 1.0,
+          "market_id": "",
+          "note": "INDICATIVE RFQ $1k; manual size and execution check required",
+          "rfq_bid": 0.08315,
+          "rfq_ask": 0.08362,
+          "rfq_at": 1796146505
+        },
+        {
+          "venue": "hyperliquid",
+          "symbol": "ACE",
+          "asset": "ACE",
+          "rate": -0.0007971549,
+          "next_at": 1796148000,
+          "interval": 3600,
+          "mark": 0.0828,
+          "step": 0.01,
+          "min_qty": 0.0,
+          "min_usd": 10.0,
+          "fee": 0.00045,
+          "observed": 1796146530.5791435,
+          "continuous": false,
+          "contract": 1.0,
+          "market_id": "",
+          "note": "",
+          "rfq_bid": null,
+          "rfq_ask": null,
+          "rfq_at": null
+        },
+        {
+          "venue": "aster",
+          "symbol": "ACEUSDT",
+          "asset": "ACE",
+          "rate": -0.00182059,
+          "next_at": 1796148000,
+          "interval": null,
+          "mark": 0.08212,
+          "step": 0.01,
+          "min_qty": 0.01,
+          "min_usd": 5.0,
+          "fee": 0.001,
+          "observed": 1796146530.7204285,
           "continuous": false,
           "contract": 1.0,
           "market_id": "",
@@ -51,7 +120,7 @@
     }
   },
   "alerts": {},
-  "updated": 1796146251.2551231,
+  "updated": 1796146531.297917,
   "health": {
     "venues": {
       "variational": {
@@ -59,7 +128,7 @@
         "timed": 577,
         "size_verified": 0,
         "mode": "INDICATIVE_MANUAL_ONLY",
-        "fresh_rfq": 0,
+        "fresh_rfq": 206,
         "next_funding_utc": "2026-12-01 18:00:00 UTC"
       },
       "hyperliquid": {
@@ -74,13 +143,6 @@
         "size_verified": 549,
         "next_funding_utc": "2026-12-01 18:00:00 UTC"
       },
-      "lighter": {
-        "markets": 210,
-        "timed": 210,
-        "size_verified": 210,
-        "mode": "WS",
-        "next_funding_utc": "2026-12-01 18:00:00 UTC"
-      },
       "reya": {
         "markets": 36,
         "timed": 36,
@@ -88,10 +150,17 @@
         "mode": "CLOB",
         "source": "REST",
         "next_funding_utc": null
+      },
+      "lighter": {
+        "markets": 210,
+        "timed": 210,
+        "size_verified": 210,
+        "mode": "WS",
+        "next_funding_utc": "2026-12-01 18:00:00 UTC"
       }
     },
     "candidate_errors": {},
-    "watch_assets": 1,
+    "watch_assets": 2,
     "preliminary_routes": 0,
     "book_count": 0,
     "new_alerts": 0,
