@@ -2,22 +2,22 @@
   "version": 1,
   "watch": {
     "SAHARA": {
-      "observed": 1796238066.0631137,
-      "gross_bound_pct_one_leg": 0.5151140000000001,
+      "observed": 1796238341.0247004,
+      "gross_bound_pct_one_leg": 0.492953,
       "markets": [
         {
           "venue": "variational",
           "symbol": "SAHARA-PERP",
           "asset": "SAHARA",
-          "rate": -0.002728,
+          "rate": -0.00259,
           "next_at": 1796241600,
           "interval": 14400,
-          "mark": 0.00488063183450812,
+          "mark": 0.00490886112623571,
           "step": null,
           "min_qty": 0.0,
           "min_usd": 0.0,
           "fee": 0.0,
-          "observed": 1796238064.819765,
+          "observed": 1796238340.2011316,
           "continuous": false,
           "contract": 1.0,
           "market_id": "",
@@ -26,21 +26,21 @@
           "rfq_ask": null,
           "rfq_at": null,
           "rfq_issue": "older_than_30s",
-          "rfq_age_at_collection": 89.81976509094238
+          "rfq_age_at_collection": 72.20113158226013
         },
         {
           "venue": "aster",
           "symbol": "SAHARAUSDT",
           "asset": "SAHARA",
-          "rate": -0.00242314,
+          "rate": -0.00233953,
           "next_at": 1796241600,
           "interval": null,
-          "mark": 0.004893,
+          "mark": 0.004926,
           "step": 0.1,
           "min_qty": 0.1,
           "min_usd": 5.0,
           "fee": 0.001,
-          "observed": 1796238065.1827884,
+          "observed": 1796238340.9337285,
           "continuous": false,
           "contract": 1.0,
           "market_id": "",
@@ -55,12 +55,12 @@
     }
   },
   "alerts": {},
-  "updated": 1796238066.0647006,
+  "updated": 1796238341.0257015,
   "health": {
     "venues": {
       "variational": {
-        "markets": 573,
-        "timed": 573,
+        "markets": 578,
+        "timed": 578,
         "size_verified": 0,
         "mode": "INDICATIVE_MANUAL_ONLY",
         "fresh_rfq": 0,
@@ -71,6 +71,11 @@
         "timed": 179,
         "size_verified": 179,
         "next_funding_utc": "2026-12-02 20:00:00 UTC"
+      },
+      "reya": {
+        "markets": 0,
+        "error": "RuntimeError: Reya WS handshake HTTP 403: {'status': 403, 'headers': {'server': 'cloudflare', 'content-type': 'text/html', 'cf-ray': 'a63c9abb4f76ef14-PDX'}, 'markers': ['geographic_restriction_text']}",
+        "mode": "WATCH_ONLY"
       },
       "aster": {
         "markets": 549,
@@ -84,14 +89,6 @@
         "size_verified": 210,
         "mode": "WS",
         "next_funding_utc": "2026-12-02 20:00:00 UTC"
-      },
-      "reya": {
-        "markets": 36,
-        "timed": 36,
-        "size_verified": 36,
-        "mode": "CLOB",
-        "source": "REST",
-        "next_funding_utc": null
       }
     },
     "candidate_errors": {},
