@@ -1,23 +1,23 @@
 {
   "version": 1,
   "watch": {
-    "EUL": {
-      "observed": 1796248529.2801378,
-      "gross_bound_pct_one_leg": 0.337282,
+    "RARE": {
+      "observed": 1796248868.4458327,
+      "gross_bound_pct_one_leg": 0.360802,
       "markets": [
         {
           "venue": "variational",
-          "symbol": "EUL-PERP",
-          "asset": "EUL",
-          "rate": -0.001378,
-          "next_at": 1796248800,
-          "interval": 3600,
-          "mark": 0.981654537917118,
+          "symbol": "RARE-PERP",
+          "asset": "RARE",
+          "rate": -0.0001207,
+          "next_at": 1796256000,
+          "interval": 14400,
+          "mark": 0.01117032700827635,
           "step": null,
           "min_qty": 0.0,
           "min_usd": 0.0,
           "fee": 0.0,
-          "observed": 1796248527.880571,
+          "observed": 1796248867.6384532,
           "continuous": false,
           "contract": 1.0,
           "market_id": "",
@@ -26,73 +26,21 @@
           "rfq_ask": null,
           "rfq_at": null,
           "rfq_issue": "older_than_30s",
-          "rfq_age_at_collection": 38.88057088851929
-        },
-        {
-          "venue": "aster",
-          "symbol": "EULUSDT",
-          "asset": "EUL",
-          "rate": -0.00199482,
-          "next_at": 1796248800,
-          "interval": null,
-          "mark": 0.98116744,
-          "step": 0.1,
-          "min_qty": 0.1,
-          "min_usd": 5.0,
-          "fee": 0.001,
-          "observed": 1796248528.6058116,
-          "continuous": false,
-          "contract": 1.0,
-          "market_id": "",
-          "note": "Aster: conservative Group B taker fee",
-          "rfq_bid": null,
-          "rfq_ask": null,
-          "rfq_at": null,
-          "rfq_issue": "",
-          "rfq_age_at_collection": null
-        }
-      ]
-    },
-    "RARE": {
-      "observed": 1796248529.2801378,
-      "gross_bound_pct_one_leg": 0.366753,
-      "markets": [
-        {
-          "venue": "variational",
-          "symbol": "RARE-PERP",
-          "asset": "RARE",
-          "rate": -0.0001376,
-          "next_at": 1796256000,
-          "interval": 14400,
-          "mark": 0.01115412086128273,
-          "step": null,
-          "min_qty": 0.0,
-          "min_usd": 0.0,
-          "fee": 0.0,
-          "observed": 1796248527.880571,
-          "continuous": false,
-          "contract": 1.0,
-          "market_id": "",
-          "note": "INDICATIVE RFQ $1k; manual size and execution check required",
-          "rfq_bid": 0.01112,
-          "rfq_ask": 0.01118,
-          "rfq_at": 1796248514,
-          "rfq_issue": "fresh",
-          "rfq_age_at_collection": 13.880570888519287
+          "rfq_age_at_collection": 54.638453245162964
         },
         {
           "venue": "aster",
           "symbol": "RAREUSDT",
           "asset": "RARE",
-          "rate": -0.00352993,
+          "rate": -0.00348732,
           "next_at": 1796256000,
           "interval": null,
-          "mark": 0.01116,
+          "mark": 0.01117772,
           "step": 1.0,
           "min_qty": 1.0,
           "min_usd": 5.0,
           "fee": 0.001,
-          "observed": 1796248528.6052904,
+          "observed": 1796248867.9492507,
           "continuous": false,
           "contract": 1.0,
           "market_id": "",
@@ -107,47 +55,44 @@
     }
   },
   "alerts": {},
-  "updated": 1796248529.2810712,
+  "updated": 1796248868.4474216,
   "health": {
     "venues": {
       "variational": {
-        "markets": 578,
-        "timed": 578,
+        "markets": 569,
+        "timed": 569,
         "size_verified": 0,
         "mode": "INDICATIVE_MANUAL_ONLY",
-        "fresh_rfq": 398,
-        "next_funding_utc": "2026-12-02 22:00:00 UTC"
+        "fresh_rfq": 0,
+        "next_funding_utc": "2026-12-03 00:00:00 UTC"
       },
       "hyperliquid": {
         "markets": 179,
         "timed": 179,
         "size_verified": 179,
-        "next_funding_utc": "2026-12-02 22:00:00 UTC"
+        "next_funding_utc": "2026-12-02 23:00:00 UTC"
+      },
+      "reya": {
+        "markets": 0,
+        "error": "RuntimeError: Reya WS handshake HTTP 403: {'status': 403, 'headers': {'server': 'cloudflare', 'content-type': 'text/html', 'cf-ray': 'a63d9bbeffb7503f-PDX'}, 'markers': ['geographic_restriction_text']}",
+        "mode": "WATCH_ONLY"
       },
       "aster": {
         "markets": 549,
         "timed": 549,
         "size_verified": 549,
-        "next_funding_utc": "2026-12-02 22:00:00 UTC"
+        "next_funding_utc": "2026-12-02 23:00:00 UTC"
       },
       "lighter": {
         "markets": 210,
         "timed": 210,
         "size_verified": 210,
         "mode": "WS",
-        "next_funding_utc": "2026-12-02 22:00:00 UTC"
-      },
-      "reya": {
-        "markets": 36,
-        "timed": 36,
-        "size_verified": 36,
-        "mode": "CLOB",
-        "source": "REST",
-        "next_funding_utc": null
+        "next_funding_utc": "2026-12-02 23:00:00 UTC"
       }
     },
     "candidate_errors": {},
-    "watch_assets": 2,
+    "watch_assets": 1,
     "preliminary_routes": 0,
     "book_count": 0,
     "new_alerts": 0,
