@@ -1,16 +1,69 @@
 {
   "version": 1,
-  "watch": {},
+  "watch": {
+    "EUL": {
+      "observed": 1796253036.7608223,
+      "gross_bound_pct_one_leg": 0.602563,
+      "markets": [
+        {
+          "venue": "variational",
+          "symbol": "EUL-PERP",
+          "asset": "EUL",
+          "rate": -0.002688,
+          "next_at": 1796256000,
+          "interval": 3600,
+          "mark": 0.983561520671725,
+          "step": null,
+          "min_qty": 0.0,
+          "min_usd": 0.0,
+          "fee": 0.0,
+          "observed": 1796253035.560845,
+          "continuous": false,
+          "contract": 1.0,
+          "market_id": "",
+          "note": "INDICATIVE RFQ $1k; manual size and execution check required",
+          "rfq_bid": null,
+          "rfq_ask": null,
+          "rfq_at": null,
+          "rfq_issue": "older_than_30s",
+          "rfq_age_at_collection": 57.56084489822388
+        },
+        {
+          "venue": "aster",
+          "symbol": "EULUSDT",
+          "asset": "EUL",
+          "rate": -0.00333763,
+          "next_at": 1796256000,
+          "interval": null,
+          "mark": 0.9877,
+          "step": 0.1,
+          "min_qty": 0.1,
+          "min_usd": 5.0,
+          "fee": 0.001,
+          "observed": 1796253035.8298998,
+          "continuous": false,
+          "contract": 1.0,
+          "market_id": "",
+          "note": "Aster: conservative Group B taker fee",
+          "rfq_bid": null,
+          "rfq_ask": null,
+          "rfq_at": null,
+          "rfq_issue": "",
+          "rfq_age_at_collection": null
+        }
+      ]
+    }
+  },
   "alerts": {},
-  "updated": 1796252732.6710632,
+  "updated": 1796253036.7620382,
   "health": {
     "venues": {
       "variational": {
-        "markets": 569,
-        "timed": 569,
+        "markets": 578,
+        "timed": 578,
         "size_verified": 0,
         "mode": "INDICATIVE_MANUAL_ONLY",
-        "fresh_rfq": 0,
+        "fresh_rfq": 370,
         "next_funding_utc": "2026-12-03 00:00:00 UTC"
       },
       "hyperliquid": {
@@ -25,13 +78,6 @@
         "size_verified": 549,
         "next_funding_utc": "2026-12-03 00:00:00 UTC"
       },
-      "lighter": {
-        "markets": 210,
-        "timed": 210,
-        "size_verified": 210,
-        "mode": "WS",
-        "next_funding_utc": "2026-12-03 00:00:00 UTC"
-      },
       "reya": {
         "markets": 36,
         "timed": 36,
@@ -39,10 +85,17 @@
         "mode": "CLOB",
         "source": "REST",
         "next_funding_utc": null
+      },
+      "lighter": {
+        "markets": 210,
+        "timed": 210,
+        "size_verified": 210,
+        "mode": "WS",
+        "next_funding_utc": "2026-12-03 00:00:00 UTC"
       }
     },
     "candidate_errors": {},
-    "watch_assets": 0,
+    "watch_assets": 1,
     "preliminary_routes": 0,
     "book_count": 0,
     "new_alerts": 0,
