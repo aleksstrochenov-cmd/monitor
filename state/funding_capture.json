@@ -2,22 +2,22 @@
   "version": 1,
   "watch": {
     "RARE": {
-      "observed": 1796244338.11872,
-      "gross_bound_pct_one_leg": 0.34007,
+      "observed": 1796244650.5449975,
+      "gross_bound_pct_one_leg": 0.340609,
       "markets": [
         {
           "venue": "variational",
           "symbol": "RARE-PERP",
           "asset": "RARE",
-          "rate": -0.0002885,
+          "rate": -0.0002754,
           "next_at": 1796256000,
           "interval": 14400,
-          "mark": 0.0111419137957732,
+          "mark": 0.01109923427720863,
           "step": null,
           "min_qty": 0.0,
           "min_usd": 0.0,
           "fee": 0.0,
-          "observed": 1796244336.2495108,
+          "observed": 1796244649.6269875,
           "continuous": false,
           "contract": 1.0,
           "market_id": "",
@@ -26,13 +26,13 @@
           "rfq_ask": null,
           "rfq_at": null,
           "rfq_issue": "older_than_30s",
-          "rfq_age_at_collection": 68.24951076507568
+          "rfq_age_at_collection": 31.62698745727539
         },
         {
           "venue": "aster",
           "symbol": "RAREUSDT",
           "asset": "RARE",
-          "rate": -0.0031122,
+          "rate": -0.00313069,
           "next_at": 1796256000,
           "interval": null,
           "mark": 0.01116,
@@ -40,7 +40,7 @@
           "min_qty": 1.0,
           "min_usd": 5.0,
           "fee": 0.001,
-          "observed": 1796244337.052105,
+          "observed": 1796244650.117739,
           "continuous": false,
           "contract": 1.0,
           "market_id": "",
@@ -55,7 +55,7 @@
     }
   },
   "alerts": {},
-  "updated": 1796244338.1203253,
+  "updated": 1796244650.5459976,
   "health": {
     "venues": {
       "variational": {
@@ -63,8 +63,13 @@
         "timed": 578,
         "size_verified": 0,
         "mode": "INDICATIVE_MANUAL_ONLY",
-        "fresh_rfq": 205,
+        "fresh_rfq": 0,
         "next_funding_utc": "2026-12-02 21:00:00 UTC"
+      },
+      "reya": {
+        "markets": 0,
+        "error": "RuntimeError: Reya WS handshake HTTP 403: {'status': 403, 'headers': {'server': 'cloudflare', 'content-type': 'text/html', 'cf-ray': 'a63d34c4bcaa0d87-PDX'}, 'markers': ['geographic_restriction_text']}",
+        "mode": "WATCH_ONLY"
       },
       "hyperliquid": {
         "markets": 179,
@@ -84,14 +89,6 @@
         "size_verified": 210,
         "mode": "WS",
         "next_funding_utc": "2026-12-02 21:00:00 UTC"
-      },
-      "reya": {
-        "markets": 36,
-        "timed": 36,
-        "size_verified": 36,
-        "mode": "CLOB",
-        "source": "REST",
-        "next_funding_utc": null
       }
     },
     "candidate_errors": {},
