@@ -2,9 +2,32 @@
   "version": 1,
   "watch": {
     "APE": {
-      "observed": 1796275533.5633404,
-      "gross_bound_pct_one_leg": 0.582639,
+      "observed": 1796275851.3697941,
+      "gross_bound_pct_one_leg": 0.579351,
       "markets": [
+        {
+          "venue": "variational",
+          "symbol": "APE-PERP",
+          "asset": "APE",
+          "rate": -0.0006537,
+          "next_at": 1796284800,
+          "interval": 28800,
+          "mark": 0.0545764184724796,
+          "step": null,
+          "min_qty": 0.0,
+          "min_usd": 0.0,
+          "fee": 0.0,
+          "observed": 1796275849.5768614,
+          "continuous": false,
+          "contract": 1.0,
+          "market_id": "",
+          "note": "INDICATIVE RFQ $1k; manual size and execution check required",
+          "rfq_bid": null,
+          "rfq_ask": null,
+          "rfq_at": null,
+          "rfq_issue": "older_than_30s",
+          "rfq_age_at_collection": 58.57686138153076
+        },
         {
           "venue": "hyperliquid",
           "symbol": "APE",
@@ -12,12 +35,12 @@
           "rate": 1.25e-05,
           "next_at": 1796277600,
           "interval": 3600,
-          "mark": 0.05502,
+          "mark": 0.05477,
           "step": 0.1,
           "min_qty": 0.0,
           "min_usd": 10.0,
           "fee": 0.00045,
-          "observed": 1796275532.4042392,
+          "observed": 1796275849.7145321,
           "continuous": false,
           "contract": 1.0,
           "market_id": "",
@@ -29,41 +52,18 @@
           "rfq_age_at_collection": null
         },
         {
-          "venue": "variational",
-          "symbol": "APE-PERP",
-          "asset": "APE",
-          "rate": -0.0006619,
-          "next_at": 1796284800,
-          "interval": 28800,
-          "mark": 0.0550869254703365,
-          "step": null,
-          "min_qty": 0.0,
-          "min_usd": 0.0,
-          "fee": 0.0,
-          "observed": 1796275532.482053,
-          "continuous": false,
-          "contract": 1.0,
-          "market_id": "",
-          "note": "INDICATIVE RFQ $1k; manual size and execution check required",
-          "rfq_bid": null,
-          "rfq_ask": null,
-          "rfq_at": null,
-          "rfq_issue": "older_than_30s",
-          "rfq_age_at_collection": 54.48205304145813
-        },
-        {
           "venue": "aster",
           "symbol": "APEUSDT",
           "asset": "APE",
-          "rate": -0.00516449,
+          "rate": -0.00513981,
           "next_at": 1796284800,
           "interval": null,
-          "mark": 0.05537583,
+          "mark": 0.05513917,
           "step": 1.0,
           "min_qty": 1.0,
           "min_usd": 5.0,
           "fee": 0.001,
-          "observed": 1796275533.398706,
+          "observed": 1796275849.9758983,
           "continuous": false,
           "contract": 1.0,
           "market_id": "",
@@ -78,30 +78,22 @@
     }
   },
   "alerts": {},
-  "updated": 1796275533.5645747,
+  "updated": 1796275851.37147,
   "health": {
     "venues": {
-      "hyperliquid": {
-        "markets": 179,
-        "timed": 179,
-        "size_verified": 179,
-        "next_funding_utc": "2026-12-03 06:00:00 UTC"
-      },
       "variational": {
         "markets": 578,
         "timed": 578,
         "size_verified": 0,
         "mode": "INDICATIVE_MANUAL_ONLY",
-        "fresh_rfq": 93,
+        "fresh_rfq": 0,
         "next_funding_utc": "2026-12-03 06:00:00 UTC"
       },
-      "reya": {
-        "markets": 36,
-        "timed": 36,
-        "size_verified": 36,
-        "mode": "CLOB",
-        "source": "REST",
-        "next_funding_utc": null
+      "hyperliquid": {
+        "markets": 179,
+        "timed": 179,
+        "size_verified": 179,
+        "next_funding_utc": "2026-12-03 06:00:00 UTC"
       },
       "aster": {
         "markets": 549,
@@ -115,6 +107,14 @@
         "size_verified": 210,
         "mode": "WS",
         "next_funding_utc": "2026-12-03 06:00:00 UTC"
+      },
+      "reya": {
+        "markets": 36,
+        "timed": 36,
+        "size_verified": 36,
+        "mode": "CLOB",
+        "source": "REST",
+        "next_funding_utc": null
       }
     },
     "candidate_errors": {},
