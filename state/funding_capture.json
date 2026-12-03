@@ -2,49 +2,49 @@
   "version": 1,
   "watch": {
     "APE": {
-      "observed": 1796285749.8017447,
-      "gross_bound_pct_one_leg": 0.42756,
+      "observed": 1796286038.892856,
+      "gross_bound_pct_one_leg": 0.437733,
       "markets": [
         {
           "venue": "variational",
           "symbol": "APE-PERP",
           "asset": "APE",
-          "rate": -0.0002108,
+          "rate": -0.0002708,
           "next_at": 1796313600,
           "interval": 28800,
-          "mark": 0.0513662893747472,
+          "mark": 0.0512704015657219,
           "step": null,
           "min_qty": 0.0,
           "min_usd": 0.0,
           "fee": 0.0,
-          "observed": 1796285749.0014753,
+          "observed": 1796286037.0259142,
           "continuous": false,
           "contract": 1.0,
           "market_id": "",
           "note": "INDICATIVE RFQ $1k; manual size and execution check required",
-          "rfq_bid": 0.05119,
-          "rfq_ask": 0.05142,
-          "rfq_at": 1796285724,
+          "rfq_bid": 0.05117,
+          "rfq_ask": 0.05132,
+          "rfq_at": 1796286013,
           "rfq_issue": "fresh",
-          "rfq_age_at_collection": 25.00147533416748
+          "rfq_age_at_collection": 24.025914192199707
         },
         {
-          "venue": "hyperliquid",
-          "symbol": "APE",
+          "venue": "aster",
+          "symbol": "APEUSDT",
           "asset": "APE",
-          "rate": 1.25e-05,
-          "next_at": 1796288400,
-          "interval": 3600,
-          "mark": 0.05135,
-          "step": 0.1,
-          "min_qty": 0.0,
-          "min_usd": 10.0,
-          "fee": 0.00045,
-          "observed": 1796285749.1342187,
+          "rate": -0.00410653,
+          "next_at": 1796313600,
+          "interval": null,
+          "mark": 0.0519,
+          "step": 1.0,
+          "min_qty": 1.0,
+          "min_usd": 5.0,
+          "fee": 0.001,
+          "observed": 1796286037.3946154,
           "continuous": false,
           "contract": 1.0,
           "market_id": "",
-          "note": "",
+          "note": "Aster: conservative Group B taker fee",
           "rfq_bid": null,
           "rfq_ask": null,
           "rfq_at": null,
@@ -52,22 +52,22 @@
           "rfq_age_at_collection": null
         },
         {
-          "venue": "aster",
-          "symbol": "APEUSDT",
+          "venue": "hyperliquid",
+          "symbol": "APE",
           "asset": "APE",
-          "rate": -0.0040648,
-          "next_at": 1796313600,
-          "interval": null,
-          "mark": 0.0516625,
-          "step": 1.0,
-          "min_qty": 1.0,
-          "min_usd": 5.0,
-          "fee": 0.001,
-          "observed": 1796285749.284481,
+          "rate": -3.451e-06,
+          "next_at": 1796288400,
+          "interval": 3600,
+          "mark": 0.05121,
+          "step": 0.1,
+          "min_qty": 0.0,
+          "min_usd": 10.0,
+          "fee": 0.00045,
+          "observed": 1796286037.4070117,
           "continuous": false,
           "contract": 1.0,
           "market_id": "",
-          "note": "Aster: conservative Group B taker fee",
+          "note": "",
           "rfq_bid": null,
           "rfq_ask": null,
           "rfq_at": null,
@@ -78,7 +78,7 @@
     }
   },
   "alerts": {},
-  "updated": 1796285749.8027754,
+  "updated": 1796286038.895726,
   "health": {
     "venues": {
       "variational": {
@@ -86,18 +86,7 @@
         "timed": 579,
         "size_verified": 0,
         "mode": "INDICATIVE_MANUAL_ONLY",
-        "fresh_rfq": 122,
-        "next_funding_utc": "2026-12-03 09:00:00 UTC"
-      },
-      "reya": {
-        "markets": 0,
-        "error": "RuntimeError: Reya WS handshake HTTP 403: {'status': 403, 'headers': {'server': 'cloudflare', 'content-type': 'text/html', 'cf-ray': 'a641202b89b969da-PDX'}, 'markers': ['geographic_restriction_text']}",
-        "mode": "WATCH_ONLY"
-      },
-      "hyperliquid": {
-        "markets": 179,
-        "timed": 179,
-        "size_verified": 179,
+        "fresh_rfq": 300,
         "next_funding_utc": "2026-12-03 09:00:00 UTC"
       },
       "aster": {
@@ -106,12 +95,26 @@
         "size_verified": 549,
         "next_funding_utc": "2026-12-03 09:00:00 UTC"
       },
+      "hyperliquid": {
+        "markets": 179,
+        "timed": 179,
+        "size_verified": 179,
+        "next_funding_utc": "2026-12-03 09:00:00 UTC"
+      },
       "lighter": {
         "markets": 210,
         "timed": 210,
         "size_verified": 210,
         "mode": "WS",
         "next_funding_utc": "2026-12-03 09:00:00 UTC"
+      },
+      "reya": {
+        "markets": 36,
+        "timed": 36,
+        "size_verified": 36,
+        "mode": "CLOB",
+        "source": "REST",
+        "next_funding_utc": null
       }
     },
     "candidate_errors": {},
