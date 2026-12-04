@@ -2,14 +2,14 @@
   "version": 1,
   "watch": {
     "NATGAS": {
-      "observed": 1796421328.9077067,
-      "gross_bound_pct_one_leg": 0.285527,
+      "observed": 1796421658.6503353,
+      "gross_bound_pct_one_leg": 0.284864,
       "markets": [
         {
           "venue": "variational",
           "symbol": "NATGAS-PERP",
           "asset": "NATGAS",
-          "rate": -0.001456,
+          "rate": -0.001451,
           "next_at": 1796428800,
           "interval": 14400,
           "mark": 3.543277606665236,
@@ -17,30 +17,30 @@
           "min_qty": 0.0,
           "min_usd": 0.0,
           "fee": 0.0,
-          "observed": 1796421327.8591852,
+          "observed": 1796421657.3699987,
           "continuous": false,
           "contract": 1.0,
           "market_id": "",
           "note": "INDICATIVE RFQ $1k; manual size and execution check required",
-          "rfq_bid": 3.54016,
-          "rfq_ask": 3.54467,
-          "rfq_at": 1796421300,
-          "rfq_issue": "fresh",
-          "rfq_age_at_collection": 27.859185218811035
+          "rfq_bid": null,
+          "rfq_ask": null,
+          "rfq_at": null,
+          "rfq_issue": "older_than_30s",
+          "rfq_age_at_collection": 68.36999869346619
         },
         {
           "venue": "aster",
           "symbol": "NATGASUSDT",
           "asset": "NATGAS",
-          "rate": -0.00139927,
+          "rate": -0.00139764,
           "next_at": 1796428800,
           "interval": null,
-          "mark": 3.551,
+          "mark": 3.55085409,
           "step": 0.1,
           "min_qty": 0.1,
           "min_usd": 5.0,
           "fee": 0.001,
-          "observed": 1796421328.5558195,
+          "observed": 1796421658.1736026,
           "continuous": false,
           "contract": 1.0,
           "market_id": "",
@@ -55,15 +55,15 @@
           "venue": "lighter",
           "symbol": "NATGAS",
           "asset": "NATGAS",
-          "rate": -0.000348,
-          "next_at": 1796421600,
+          "rate": -0.000358,
+          "next_at": 1796425200,
           "interval": 3600,
-          "mark": 3.5361,
+          "mark": 3.5355,
           "step": 0.01,
           "min_qty": 2.0,
           "min_usd": 10.0,
           "fee": 0.0,
-          "observed": 1796421328.9018822,
+          "observed": 1796421658.497724,
           "continuous": false,
           "contract": 1.0,
           "market_id": "158",
@@ -78,28 +78,35 @@
     }
   },
   "alerts": {},
-  "updated": 1796421328.909331,
+  "updated": 1796421658.6515822,
   "health": {
     "venues": {
       "variational": {
-        "markets": 580,
-        "timed": 580,
+        "markets": 576,
+        "timed": 576,
         "size_verified": 0,
         "mode": "INDICATIVE_MANUAL_ONLY",
-        "fresh_rfq": 359,
-        "next_funding_utc": "2026-12-04 22:00:00 UTC"
+        "fresh_rfq": 0,
+        "next_funding_utc": "2026-12-05 00:00:00 UTC"
       },
       "hyperliquid": {
         "markets": 179,
         "timed": 179,
         "size_verified": 179,
-        "next_funding_utc": "2026-12-04 22:00:00 UTC"
+        "next_funding_utc": "2026-12-04 23:00:00 UTC"
       },
       "aster": {
         "markets": 554,
         "timed": 554,
         "size_verified": 554,
-        "next_funding_utc": "2026-12-04 22:00:00 UTC"
+        "next_funding_utc": "2026-12-04 23:00:00 UTC"
+      },
+      "lighter": {
+        "markets": 216,
+        "timed": 216,
+        "size_verified": 216,
+        "mode": "WS",
+        "next_funding_utc": "2026-12-04 23:00:00 UTC"
       },
       "reya": {
         "markets": 36,
@@ -108,13 +115,6 @@
         "mode": "CLOB",
         "source": "REST",
         "next_funding_utc": null
-      },
-      "lighter": {
-        "markets": 216,
-        "timed": 216,
-        "size_verified": 216,
-        "mode": "WS",
-        "next_funding_utc": "2026-12-04 22:00:00 UTC"
       }
     },
     "candidate_errors": {},
