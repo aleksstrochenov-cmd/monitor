@@ -1,46 +1,98 @@
 {
   "version": 1,
   "watch": {
+    "BIGTIME": {
+      "observed": 1796422536.8781817,
+      "gross_bound_pct_one_leg": 0.24078866,
+      "markets": [
+        {
+          "venue": "variational",
+          "symbol": "BIGTIME-PERP",
+          "asset": "BIGTIME",
+          "rate": -0.0008748,
+          "next_at": 1796425200,
+          "interval": 3600,
+          "mark": 0.00476841753228278,
+          "step": null,
+          "min_qty": 0.0,
+          "min_usd": 0.0,
+          "fee": 0.0,
+          "observed": 1796422535.2109458,
+          "continuous": false,
+          "contract": 1.0,
+          "market_id": "",
+          "note": "INDICATIVE RFQ $1k; manual size and execution check required",
+          "rfq_bid": 0.00474,
+          "rfq_ask": 0.004753,
+          "rfq_at": 1796422515,
+          "rfq_issue": "fresh",
+          "rfq_age_at_collection": 20.21094584465027
+        },
+        {
+          "venue": "hyperliquid",
+          "symbol": "BIGTIME",
+          "asset": "BIGTIME",
+          "rate": -0.0015330866,
+          "next_at": 1796425200,
+          "interval": 3600,
+          "mark": 0.004742,
+          "step": 1.0,
+          "min_qty": 0.0,
+          "min_usd": 10.0,
+          "fee": 0.00045,
+          "observed": 1796422535.276676,
+          "continuous": false,
+          "contract": 1.0,
+          "market_id": "",
+          "note": "",
+          "rfq_bid": null,
+          "rfq_ask": null,
+          "rfq_at": null,
+          "rfq_issue": "",
+          "rfq_age_at_collection": null
+        }
+      ]
+    },
     "NATGAS": {
-      "observed": 1796422238.5686524,
-      "gross_bound_pct_one_leg": 0.27926599999999996,
+      "observed": 1796422536.8781817,
+      "gross_bound_pct_one_leg": 0.271791,
       "markets": [
         {
           "venue": "variational",
           "symbol": "NATGAS-PERP",
           "asset": "NATGAS",
-          "rate": -0.001421,
+          "rate": -0.001373,
           "next_at": 1796428800,
           "interval": 14400,
-          "mark": 3.537468616009703,
+          "mark": 3.533510699364578,
           "step": null,
           "min_qty": 0.0,
           "min_usd": 0.0,
           "fee": 0.0,
-          "observed": 1796422237.1866572,
+          "observed": 1796422535.2109458,
           "continuous": false,
           "contract": 1.0,
           "market_id": "",
           "note": "INDICATIVE RFQ $1k; manual size and execution check required",
-          "rfq_bid": 3.53345,
-          "rfq_ask": 3.53634,
-          "rfq_at": 1796422214,
-          "rfq_issue": "fresh",
-          "rfq_age_at_collection": 23.186657190322876
+          "rfq_bid": null,
+          "rfq_ask": null,
+          "rfq_at": null,
+          "rfq_issue": "older_than_30s",
+          "rfq_age_at_collection": 43.21094584465027
         },
         {
           "venue": "aster",
           "symbol": "NATGASUSDT",
           "asset": "NATGAS",
-          "rate": -0.00137166,
+          "rate": -0.00134491,
           "next_at": 1796428800,
           "interval": null,
-          "mark": 3.54937853,
+          "mark": 3.54665625,
           "step": 0.1,
           "min_qty": 0.1,
           "min_usd": 5.0,
           "fee": 0.001,
-          "observed": 1796422237.8936558,
+          "observed": 1796422536.0378935,
           "continuous": false,
           "contract": 1.0,
           "market_id": "",
@@ -55,15 +107,15 @@
           "venue": "lighter",
           "symbol": "NATGAS",
           "asset": "NATGAS",
-          "rate": -0.00035099999999999997,
+          "rate": -0.00034,
           "next_at": 1796425200,
           "interval": 3600,
-          "mark": 3.5268,
+          "mark": 3.5234,
           "step": 0.01,
           "min_qty": 2.0,
           "min_usd": 10.0,
           "fee": 0.0,
-          "observed": 1796422238.3840377,
+          "observed": 1796422536.870922,
           "continuous": false,
           "contract": 1.0,
           "market_id": "158",
@@ -78,7 +130,7 @@
     }
   },
   "alerts": {},
-  "updated": 1796422238.5699923,
+  "updated": 1796422536.8798373,
   "health": {
     "venues": {
       "variational": {
@@ -86,7 +138,7 @@
         "timed": 580,
         "size_verified": 0,
         "mode": "INDICATIVE_MANUAL_ONLY",
-        "fresh_rfq": 219,
+        "fresh_rfq": 280,
         "next_funding_utc": "2026-12-04 23:00:00 UTC"
       },
       "hyperliquid": {
@@ -101,13 +153,6 @@
         "size_verified": 554,
         "next_funding_utc": "2026-12-04 23:00:00 UTC"
       },
-      "lighter": {
-        "markets": 216,
-        "timed": 216,
-        "size_verified": 216,
-        "mode": "WS",
-        "next_funding_utc": "2026-12-04 23:00:00 UTC"
-      },
       "reya": {
         "markets": 36,
         "timed": 36,
@@ -115,10 +160,17 @@
         "mode": "CLOB",
         "source": "REST",
         "next_funding_utc": null
+      },
+      "lighter": {
+        "markets": 216,
+        "timed": 216,
+        "size_verified": 216,
+        "mode": "WS",
+        "next_funding_utc": "2026-12-04 23:00:00 UTC"
       }
     },
     "candidate_errors": {},
-    "watch_assets": 1,
+    "watch_assets": 2,
     "preliminary_routes": 0,
     "book_count": 0,
     "new_alerts": 0,
