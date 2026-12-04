@@ -1,23 +1,23 @@
 {
   "version": 1,
   "watch": {
-    "BX": {
-      "observed": 1796425266.1641703,
-      "gross_bound_pct_one_leg": 0.25164699999999995,
+    "BIGTIME": {
+      "observed": 1796425529.3151102,
+      "gross_bound_pct_one_leg": 0.29272402999999997,
       "markets": [
         {
           "venue": "variational",
-          "symbol": "BX-PERP",
-          "asset": "BX",
-          "rate": -0.001312,
+          "symbol": "BIGTIME-PERP",
+          "asset": "BIGTIME",
+          "rate": -0.001069,
           "next_at": 1796428800,
-          "interval": 28800,
-          "mark": 121.7211538941681,
+          "interval": 3600,
+          "mark": 0.004385583804002058,
           "step": null,
           "min_qty": 0.0,
           "min_usd": 0.0,
           "fee": 0.0,
-          "observed": 1796425263.0696442,
+          "observed": 1796425527.528464,
           "continuous": false,
           "contract": 1.0,
           "market_id": "",
@@ -26,21 +26,73 @@
           "rfq_ask": null,
           "rfq_at": null,
           "rfq_issue": "older_than_30s",
-          "rfq_age_at_collection": 46.06964421272278
+          "rfq_age_at_collection": 81.5284640789032
+        },
+        {
+          "venue": "hyperliquid",
+          "symbol": "BIGTIME",
+          "asset": "BIGTIME",
+          "rate": -0.0018582403,
+          "next_at": 1796428800,
+          "interval": 3600,
+          "mark": 0.004352,
+          "step": 1.0,
+          "min_qty": 0.0,
+          "min_usd": 10.0,
+          "fee": 0.00045,
+          "observed": 1796425527.6403835,
+          "continuous": false,
+          "contract": 1.0,
+          "market_id": "",
+          "note": "",
+          "rfq_bid": null,
+          "rfq_ask": null,
+          "rfq_at": null,
+          "rfq_issue": "",
+          "rfq_age_at_collection": null
+        }
+      ]
+    },
+    "BX": {
+      "observed": 1796425529.3151102,
+      "gross_bound_pct_one_leg": 0.297434,
+      "markets": [
+        {
+          "venue": "variational",
+          "symbol": "BX-PERP",
+          "asset": "BX",
+          "rate": -0.001573,
+          "next_at": 1796428800,
+          "interval": 28800,
+          "mark": 121.7895898565272,
+          "step": null,
+          "min_qty": 0.0,
+          "min_usd": 0.0,
+          "fee": 0.0,
+          "observed": 1796425527.528464,
+          "continuous": false,
+          "contract": 1.0,
+          "market_id": "",
+          "note": "INDICATIVE RFQ $1k; manual size and execution check required",
+          "rfq_bid": null,
+          "rfq_ask": null,
+          "rfq_at": null,
+          "rfq_issue": "older_than_30s",
+          "rfq_age_at_collection": 74.5284640789032
         },
         {
           "venue": "aster",
           "symbol": "BXUSDT",
           "asset": "BX",
-          "rate": -0.00120447,
+          "rate": -0.00140134,
           "next_at": 1796428800,
           "interval": null,
-          "mark": 123.12134086,
+          "mark": 123.05230612,
           "step": 0.01,
           "min_qty": 0.01,
           "min_usd": 5.0,
           "fee": 0.001,
-          "observed": 1796425263.5324454,
+          "observed": 1796425528.0317671,
           "continuous": false,
           "contract": 1.0,
           "market_id": "",
@@ -55,15 +107,21 @@
     }
   },
   "alerts": {},
-  "updated": 1796425266.165544,
+  "updated": 1796425529.316769,
   "health": {
     "venues": {
       "variational": {
-        "markets": 576,
-        "timed": 576,
+        "markets": 580,
+        "timed": 580,
         "size_verified": 0,
         "mode": "INDICATIVE_MANUAL_ONLY",
         "fresh_rfq": 0,
+        "next_funding_utc": "2026-12-05 00:00:00 UTC"
+      },
+      "hyperliquid": {
+        "markets": 179,
+        "timed": 179,
+        "size_verified": 179,
         "next_funding_utc": "2026-12-05 00:00:00 UTC"
       },
       "aster": {
@@ -86,16 +144,10 @@
         "mode": "CLOB",
         "source": "REST",
         "next_funding_utc": null
-      },
-      "hyperliquid": {
-        "markets": 179,
-        "timed": 179,
-        "size_verified": 179,
-        "next_funding_utc": "2026-12-05 00:00:00 UTC"
       }
     },
     "candidate_errors": {},
-    "watch_assets": 1,
+    "watch_assets": 2,
     "preliminary_routes": 0,
     "book_count": 0,
     "new_alerts": 0,
