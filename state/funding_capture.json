@@ -1,23 +1,46 @@
 {
   "version": 1,
   "watch": {
-    "EUL": {
-      "observed": 1796464235.4365125,
-      "gross_bound_pct_one_leg": 0.31602399999999997,
+    "BIGTIME": {
+      "observed": 1796464529.6297588,
+      "gross_bound_pct_one_leg": 0.27747780000000005,
       "markets": [
         {
-          "venue": "variational",
-          "symbol": "EUL-PERP",
-          "asset": "EUL",
-          "rate": -0.0008776,
+          "venue": "hyperliquid",
+          "symbol": "BIGTIME",
+          "asset": "BIGTIME",
+          "rate": -0.001591778,
           "next_at": 1796464800,
           "interval": 3600,
-          "mark": 0.778546280806013,
+          "mark": 0.004343,
+          "step": 1.0,
+          "min_qty": 0.0,
+          "min_usd": 10.0,
+          "fee": 0.00045,
+          "observed": 1796464528.5222037,
+          "continuous": false,
+          "contract": 1.0,
+          "market_id": "",
+          "note": "",
+          "rfq_bid": null,
+          "rfq_ask": null,
+          "rfq_at": null,
+          "rfq_issue": "",
+          "rfq_age_at_collection": null
+        },
+        {
+          "venue": "variational",
+          "symbol": "BIGTIME-PERP",
+          "asset": "BIGTIME",
+          "rate": -0.001183,
+          "next_at": 1796464800,
+          "interval": 3600,
+          "mark": 0.004365889831566438,
           "step": null,
           "min_qty": 0.0,
           "min_usd": 0.0,
           "fee": 0.0,
-          "observed": 1796464234.2780209,
+          "observed": 1796464528.5571983,
           "continuous": false,
           "contract": 1.0,
           "market_id": "",
@@ -26,21 +49,50 @@
           "rfq_ask": null,
           "rfq_at": null,
           "rfq_issue": "older_than_30s",
-          "rfq_age_at_collection": 80.27802085876465
+          "rfq_age_at_collection": 56.55719828605652
+        }
+      ]
+    },
+    "EUL": {
+      "observed": 1796464529.6297588,
+      "gross_bound_pct_one_leg": 0.317228,
+      "markets": [
+        {
+          "venue": "variational",
+          "symbol": "EUL-PERP",
+          "asset": "EUL",
+          "rate": -0.000863,
+          "next_at": 1796464800,
+          "interval": 3600,
+          "mark": 0.781945200417464,
+          "step": null,
+          "min_qty": 0.0,
+          "min_usd": 0.0,
+          "fee": 0.0,
+          "observed": 1796464528.5571983,
+          "continuous": false,
+          "contract": 1.0,
+          "market_id": "",
+          "note": "INDICATIVE RFQ $1k; manual size and execution check required",
+          "rfq_bid": null,
+          "rfq_ask": null,
+          "rfq_at": null,
+          "rfq_issue": "older_than_30s",
+          "rfq_age_at_collection": 74.55719828605652
         },
         {
           "venue": "aster",
           "symbol": "EULUSDT",
           "asset": "EUL",
-          "rate": -0.00228264,
+          "rate": -0.00230928,
           "next_at": 1796464800,
           "interval": null,
-          "mark": 0.7812,
+          "mark": 0.7841175,
           "step": 0.1,
           "min_qty": 0.1,
           "min_usd": 5.0,
           "fee": 0.001,
-          "observed": 1796464234.5796368,
+          "observed": 1796464529.1195219,
           "continuous": false,
           "contract": 1.0,
           "market_id": "",
@@ -52,76 +104,24 @@
           "rfq_age_at_collection": null
         }
       ]
-    },
-    "BIGTIME": {
-      "observed": 1796464235.4365125,
-      "gross_bound_pct_one_leg": 0.28692031,
-      "markets": [
-        {
-          "venue": "variational",
-          "symbol": "BIGTIME-PERP",
-          "asset": "BIGTIME",
-          "rate": -0.001252,
-          "next_at": 1796464800,
-          "interval": 3600,
-          "mark": 0.004385128217933032,
-          "step": null,
-          "min_qty": 0.0,
-          "min_usd": 0.0,
-          "fee": 0.0,
-          "observed": 1796464234.2780209,
-          "continuous": false,
-          "contract": 1.0,
-          "market_id": "",
-          "note": "INDICATIVE RFQ $1k; manual size and execution check required",
-          "rfq_bid": null,
-          "rfq_ask": null,
-          "rfq_at": null,
-          "rfq_issue": "older_than_30s",
-          "rfq_age_at_collection": 100.27802085876465
-        },
-        {
-          "venue": "hyperliquid",
-          "symbol": "BIGTIME",
-          "asset": "BIGTIME",
-          "rate": -0.0016172031,
-          "next_at": 1796464800,
-          "interval": 3600,
-          "mark": 0.004368,
-          "step": 1.0,
-          "min_qty": 0.0,
-          "min_usd": 10.0,
-          "fee": 0.00045,
-          "observed": 1796464234.370105,
-          "continuous": false,
-          "contract": 1.0,
-          "market_id": "",
-          "note": "",
-          "rfq_bid": null,
-          "rfq_ask": null,
-          "rfq_at": null,
-          "rfq_issue": "",
-          "rfq_age_at_collection": null
-        }
-      ]
     }
   },
   "alerts": {},
-  "updated": 1796464235.4382699,
+  "updated": 1796464529.6314197,
   "health": {
     "venues": {
+      "hyperliquid": {
+        "markets": 179,
+        "timed": 179,
+        "size_verified": 179,
+        "next_funding_utc": "2026-12-05 10:00:00 UTC"
+      },
       "variational": {
         "markets": 580,
         "timed": 580,
         "size_verified": 0,
         "mode": "INDICATIVE_MANUAL_ONLY",
         "fresh_rfq": 0,
-        "next_funding_utc": "2026-12-05 10:00:00 UTC"
-      },
-      "hyperliquid": {
-        "markets": 179,
-        "timed": 179,
-        "size_verified": 179,
         "next_funding_utc": "2026-12-05 10:00:00 UTC"
       },
       "aster": {
