@@ -2,22 +2,22 @@
   "version": 1,
   "watch": {
     "EVAA": {
-      "observed": 1796508636.0905998,
-      "gross_bound_pct_one_leg": 0.319443,
+      "observed": 1796508945.8160691,
+      "gross_bound_pct_one_leg": 0.326508,
       "markets": [
         {
           "venue": "aster",
           "symbol": "EVAAUSDT",
           "asset": "EVAA",
-          "rate": 0.00184543,
+          "rate": 0.00180108,
           "next_at": 1796511600,
           "interval": null,
-          "mark": 0.49774126,
+          "mark": 0.4929,
           "step": 0.1,
           "min_qty": 0.1,
           "min_usd": 5.0,
           "fee": 0.001,
-          "observed": 1796508635.661285,
+          "observed": 1796508945.126387,
           "continuous": false,
           "contract": 1.0,
           "market_id": "",
@@ -32,15 +32,15 @@
           "venue": "lighter",
           "symbol": "EVAA",
           "asset": "EVAA",
-          "rate": 0.001349,
+          "rate": 0.001464,
           "next_at": 1796511600,
           "interval": 3600,
-          "mark": 0.49649,
+          "mark": 0.49209,
           "step": 0.1,
           "min_qty": 6.0,
           "min_usd": 10.0,
           "fee": 0.0,
-          "observed": 1796508636.0161743,
+          "observed": 1796508945.8113363,
           "continuous": false,
           "contract": 1.0,
           "market_id": "15059",
@@ -55,14 +55,13 @@
     }
   },
   "alerts": {},
-  "updated": 1796508636.0918233,
+  "updated": 1796508945.8170264,
   "health": {
     "venues": {
-      "hyperliquid": {
-        "markets": 179,
-        "timed": 179,
-        "size_verified": 179,
-        "next_funding_utc": "2026-12-05 23:00:00 UTC"
+      "reya": {
+        "markets": 0,
+        "error": "RuntimeError: Reya WS handshake HTTP 403: {'status': 403, 'headers': {'server': 'cloudflare', 'content-type': 'text/html', 'cf-ray': 'a65669483ec6411a-IAD'}, 'markers': ['geographic_restriction_text']}",
+        "mode": "WATCH_ONLY"
       },
       "variational": {
         "markets": 580,
@@ -70,6 +69,12 @@
         "size_verified": 0,
         "mode": "INDICATIVE_MANUAL_ONLY",
         "fresh_rfq": 0,
+        "next_funding_utc": "2026-12-05 23:00:00 UTC"
+      },
+      "hyperliquid": {
+        "markets": 179,
+        "timed": 179,
+        "size_verified": 179,
         "next_funding_utc": "2026-12-05 23:00:00 UTC"
       },
       "aster": {
@@ -84,14 +89,6 @@
         "size_verified": 216,
         "mode": "WS",
         "next_funding_utc": "2026-12-05 23:00:00 UTC"
-      },
-      "reya": {
-        "markets": 36,
-        "timed": 36,
-        "size_verified": 36,
-        "mode": "CLOB",
-        "source": "REST",
-        "next_funding_utc": null
       }
     },
     "candidate_errors": {},
