@@ -1,8 +1,107 @@
 {
   "version": 1,
-  "watch": {},
+  "watch": {
+    "MSTR": {
+      "observed": 1796473848.9545085,
+      "gross_bound_pct_one_leg": 0.26504700000000003,
+      "markets": [
+        {
+          "venue": "variational",
+          "symbol": "MSTR-PERP",
+          "asset": "MSTR",
+          "rate": -0.0008573,
+          "next_at": 1796486400,
+          "interval": 28800,
+          "mark": 56.8154011336113,
+          "step": null,
+          "min_qty": 0.0,
+          "min_usd": 0.0,
+          "fee": 0.0,
+          "observed": 1796473847.5767436,
+          "continuous": false,
+          "contract": 1.0,
+          "market_id": "",
+          "note": "INDICATIVE RFQ $1k; manual size and execution check required",
+          "rfq_bid": null,
+          "rfq_ask": null,
+          "rfq_at": null,
+          "rfq_issue": "older_than_30s",
+          "rfq_age_at_collection": 99.57674360275269
+        },
+        {
+          "venue": "reya",
+          "symbol": "MSTRRUSDPERP",
+          "asset": "MSTR",
+          "rate": -0.00125,
+          "next_at": null,
+          "interval": null,
+          "mark": 56.707999999,
+          "step": 0.001,
+          "min_qty": 0.07,
+          "min_usd": 0.0,
+          "fee": 0.0003,
+          "observed": 1796473847,
+          "continuous": true,
+          "contract": 1.0,
+          "market_id": "94",
+          "note": "REST, CLOB reference verified",
+          "rfq_bid": null,
+          "rfq_ask": null,
+          "rfq_at": null,
+          "rfq_issue": "",
+          "rfq_age_at_collection": null
+        },
+        {
+          "venue": "aster",
+          "symbol": "MSTRUSDT",
+          "asset": "MSTR",
+          "rate": -0.00166947,
+          "next_at": 1796486400,
+          "interval": null,
+          "mark": 57.75240093,
+          "step": 0.01,
+          "min_qty": 0.01,
+          "min_usd": 5.0,
+          "fee": 0.001,
+          "observed": 1796473848.2569005,
+          "continuous": false,
+          "contract": 1.0,
+          "market_id": "",
+          "note": "Aster: conservative Group B taker fee",
+          "rfq_bid": null,
+          "rfq_ask": null,
+          "rfq_at": null,
+          "rfq_issue": "",
+          "rfq_age_at_collection": null
+        },
+        {
+          "venue": "lighter",
+          "symbol": "MSTR",
+          "asset": "MSTR",
+          "rate": -0.000981,
+          "next_at": 1796475600,
+          "interval": 3600,
+          "mark": 56.77,
+          "step": 0.0001,
+          "min_qty": 0.04,
+          "min_usd": 10.0,
+          "fee": 0.0,
+          "observed": 1796473848.9504535,
+          "continuous": false,
+          "contract": 1.0,
+          "market_id": "122",
+          "note": "WS market_stats readonly",
+          "rfq_bid": null,
+          "rfq_ask": null,
+          "rfq_at": null,
+          "rfq_issue": "",
+          "rfq_age_at_collection": null
+        }
+      ]
+    }
+  },
   "alerts": {},
-  "updated": 1796473528.16326,
+  "updated": 1796473848.9555314,
   "health": {
     "venues": {
       "variational": {
@@ -19,6 +118,14 @@
         "size_verified": 179,
         "next_funding_utc": "2026-12-05 13:00:00 UTC"
       },
+      "reya": {
+        "markets": 36,
+        "timed": 36,
+        "size_verified": 36,
+        "mode": "CLOB",
+        "source": "REST",
+        "next_funding_utc": null
+      },
       "aster": {
         "markets": 554,
         "timed": 554,
@@ -31,18 +138,10 @@
         "size_verified": 216,
         "mode": "WS",
         "next_funding_utc": "2026-12-05 13:00:00 UTC"
-      },
-      "reya": {
-        "markets": 36,
-        "timed": 36,
-        "size_verified": 36,
-        "mode": "CLOB",
-        "source": "REST",
-        "next_funding_utc": null
       }
     },
     "candidate_errors": {},
-    "watch_assets": 0,
+    "watch_assets": 1,
     "preliminary_routes": 0,
     "book_count": 0,
     "new_alerts": 0,
