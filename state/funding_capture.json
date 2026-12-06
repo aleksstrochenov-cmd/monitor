@@ -2,22 +2,22 @@
   "version": 1,
   "watch": {
     "NVDA": {
-      "observed": 1796581237.0382416,
-      "gross_bound_pct_one_leg": 0.273942,
+      "observed": 1796581536.4026308,
+      "gross_bound_pct_one_leg": 0.26521100000000003,
       "markets": [
         {
           "venue": "variational",
           "symbol": "NVDA-PERP",
           "asset": "NVDA",
-          "rate": 0.0007284,
+          "rate": 0.0007038,
           "next_at": 1796601600,
           "interval": 28800,
-          "mark": 140.7340779052045,
+          "mark": 140.3357103236671,
           "step": null,
           "min_qty": 0.0,
           "min_usd": 0.0,
           "fee": 0.0,
-          "observed": 1796581235.1742077,
+          "observed": 1796581535.5780132,
           "continuous": false,
           "contract": 1.0,
           "market_id": "",
@@ -26,21 +26,21 @@
           "rfq_ask": null,
           "rfq_at": null,
           "rfq_issue": "older_than_30s",
-          "rfq_age_at_collection": 56.17420768737793
+          "rfq_age_at_collection": 68.5780131816864
         },
         {
           "venue": "aster",
           "symbol": "NVDAUSDT",
           "asset": "NVDA",
-          "rate": 0.00201102,
+          "rate": 0.00194831,
           "next_at": 1796601600,
           "interval": null,
-          "mark": 140.66791205,
+          "mark": 140.63444675,
           "step": 0.01,
           "min_qty": 0.01,
           "min_usd": 5.0,
           "fee": 0.001,
-          "observed": 1796581236.1124065,
+          "observed": 1796581535.8217914,
           "continuous": false,
           "contract": 1.0,
           "market_id": "",
@@ -55,42 +55,19 @@
           "venue": "lighter",
           "symbol": "NVDA",
           "asset": "NVDA",
-          "rate": 5.2e-05,
+          "rate": 2.6e-05,
           "next_at": 1796583600,
           "interval": 3600,
-          "mark": 140.362,
+          "mark": 140.334,
           "step": 0.001,
           "min_qty": 0.025,
           "min_usd": 10.0,
           "fee": 0.0,
-          "observed": 1796581236.60064,
+          "observed": 1796581536.3950589,
           "continuous": false,
           "contract": 1.0,
           "market_id": "110",
           "note": "WS market_stats readonly",
-          "rfq_bid": null,
-          "rfq_ask": null,
-          "rfq_at": null,
-          "rfq_issue": "",
-          "rfq_age_at_collection": null
-        },
-        {
-          "venue": "reya",
-          "symbol": "NVDARUSDPERP",
-          "asset": "NVDA",
-          "rate": -0.000289188,
-          "next_at": null,
-          "interval": null,
-          "mark": 140.250406084,
-          "step": 0.001,
-          "min_qty": 0.04,
-          "min_usd": 0.0,
-          "fee": 0.0003,
-          "observed": 1796581235,
-          "continuous": true,
-          "contract": 1.0,
-          "market_id": "82",
-          "note": "REST, CLOB reference verified",
           "rfq_bid": null,
           "rfq_ask": null,
           "rfq_at": null,
@@ -101,7 +78,7 @@
     }
   },
   "alerts": {},
-  "updated": 1796581237.0395765,
+  "updated": 1796581536.403611,
   "health": {
     "venues": {
       "variational": {
@@ -118,6 +95,11 @@
         "size_verified": 179,
         "next_funding_utc": "2026-12-06 19:00:00 UTC"
       },
+      "reya": {
+        "markets": 0,
+        "error": "RuntimeError: Reya WS handshake HTTP 403: {'status': 403, 'headers': {'server': 'cloudflare', 'content-type': 'text/html', 'cf-ray': 'a65d5585ba915ed4-PDX'}, 'markers': ['geographic_restriction_text']}",
+        "mode": "WATCH_ONLY"
+      },
       "aster": {
         "markets": 554,
         "timed": 554,
@@ -130,14 +112,6 @@
         "size_verified": 216,
         "mode": "WS",
         "next_funding_utc": "2026-12-06 19:00:00 UTC"
-      },
-      "reya": {
-        "markets": 36,
-        "timed": 36,
-        "size_verified": 36,
-        "mode": "CLOB",
-        "source": "REST",
-        "next_funding_utc": null
       }
     },
     "candidate_errors": {},
