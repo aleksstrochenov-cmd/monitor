@@ -2,22 +2,22 @@
   "version": 1,
   "watch": {
     "WLFI": {
-      "observed": 1796553634.2814808,
-      "gross_bound_pct_one_leg": 0.621267,
+      "observed": 1796553942.9190981,
+      "gross_bound_pct_one_leg": 0.6195090000000001,
       "markets": [
         {
           "venue": "variational",
           "symbol": "WLFI-PERP",
           "asset": "WLFI",
-          "rate": -0.003033,
+          "rate": -0.003026,
           "next_at": 1796558400,
           "interval": 14400,
-          "mark": 0.00717932833061881,
+          "mark": 0.00720934066757595,
           "step": null,
           "min_qty": 0.0,
           "min_usd": 0.0,
           "fee": 0.0,
-          "observed": 1796553632.8227527,
+          "observed": 1796553941.7478585,
           "continuous": false,
           "contract": 1.0,
           "market_id": "",
@@ -26,44 +26,21 @@
           "rfq_ask": null,
           "rfq_at": null,
           "rfq_issue": "older_than_30s",
-          "rfq_age_at_collection": 61.822752714157104
-        },
-        {
-          "venue": "hyperliquid",
-          "symbol": "WLFI",
-          "asset": "WLFI",
-          "rate": -0.0010836318,
-          "next_at": 1796554800,
-          "interval": 3600,
-          "mark": 0.007211,
-          "step": 1.0,
-          "min_qty": 0.0,
-          "min_usd": 10.0,
-          "fee": 0.00045,
-          "observed": 1796553632.9041502,
-          "continuous": false,
-          "contract": 1.0,
-          "market_id": "",
-          "note": "",
-          "rfq_bid": null,
-          "rfq_ask": null,
-          "rfq_at": null,
-          "rfq_issue": "",
-          "rfq_age_at_collection": null
+          "rfq_age_at_collection": 54.74785852432251
         },
         {
           "venue": "aster",
           "symbol": "WLFIUSDT",
           "asset": "WLFI",
-          "rate": -0.00317967,
+          "rate": -0.00316909,
           "next_at": 1796558400,
           "interval": null,
-          "mark": 0.00724559,
+          "mark": 0.00732104,
           "step": 1.0,
           "min_qty": 1.0,
           "min_usd": 5.0,
           "fee": 0.001,
-          "observed": 1796553633.5234413,
+          "observed": 1796553942.049887,
           "continuous": false,
           "contract": 1.0,
           "market_id": "",
@@ -75,18 +52,41 @@
           "rfq_age_at_collection": null
         },
         {
+          "venue": "hyperliquid",
+          "symbol": "WLFI",
+          "asset": "WLFI",
+          "rate": -0.0010701852,
+          "next_at": 1796554800,
+          "interval": 3600,
+          "mark": 0.00728,
+          "step": 1.0,
+          "min_qty": 0.0,
+          "min_usd": 10.0,
+          "fee": 0.00045,
+          "observed": 1796553942.0628352,
+          "continuous": false,
+          "contract": 1.0,
+          "market_id": "",
+          "note": "",
+          "rfq_bid": null,
+          "rfq_ask": null,
+          "rfq_at": null,
+          "rfq_issue": "",
+          "rfq_age_at_collection": null
+        },
+        {
           "venue": "lighter",
           "symbol": "WLFI",
           "asset": "WLFI",
-          "rate": -0.000984,
+          "rate": -0.00097,
           "next_at": 1796554800,
           "interval": 3600,
-          "mark": 0.00722,
+          "mark": 0.00729,
           "step": 0.1,
           "min_qty": 95.0,
           "min_usd": 10.0,
           "fee": 0.0,
-          "observed": 1796553634.037353,
+          "observed": 1796553942.9123392,
           "continuous": false,
           "contract": 1.0,
           "market_id": "72",
@@ -101,9 +101,14 @@
     }
   },
   "alerts": {},
-  "updated": 1796553634.2824428,
+  "updated": 1796553942.9201794,
   "health": {
     "venues": {
+      "reya": {
+        "markets": 0,
+        "error": "RuntimeError: Reya WS handshake HTTP 403: {'status': 403, 'headers': {'server': 'cloudflare', 'content-type': 'text/html', 'cf-ray': 'a65ab3d7c8a8faf2-IAD'}, 'markers': ['geographic_restriction_text']}",
+        "mode": "WATCH_ONLY"
+      },
       "variational": {
         "markets": 580,
         "timed": 580,
@@ -112,16 +117,16 @@
         "fresh_rfq": 0,
         "next_funding_utc": "2026-12-06 11:00:00 UTC"
       },
-      "hyperliquid": {
-        "markets": 179,
-        "timed": 179,
-        "size_verified": 179,
-        "next_funding_utc": "2026-12-06 11:00:00 UTC"
-      },
       "aster": {
         "markets": 554,
         "timed": 554,
         "size_verified": 554,
+        "next_funding_utc": "2026-12-06 11:00:00 UTC"
+      },
+      "hyperliquid": {
+        "markets": 179,
+        "timed": 179,
+        "size_verified": 179,
         "next_funding_utc": "2026-12-06 11:00:00 UTC"
       },
       "lighter": {
@@ -130,14 +135,6 @@
         "size_verified": 216,
         "mode": "WS",
         "next_funding_utc": "2026-12-06 11:00:00 UTC"
-      },
-      "reya": {
-        "markets": 36,
-        "timed": 36,
-        "size_verified": 36,
-        "mode": "CLOB",
-        "source": "REST",
-        "next_funding_utc": null
       }
     },
     "candidate_errors": {},
