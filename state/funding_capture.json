@@ -2,8 +2,8 @@
   "version": 1,
   "watch": {
     "NVDA": {
-      "observed": 1796582530.9478302,
-      "gross_bound_pct_one_leg": 0.248376,
+      "observed": 1796582744.6685944,
+      "gross_bound_pct_one_leg": 0.250386,
       "markets": [
         {
           "venue": "variational",
@@ -17,7 +17,7 @@
           "min_qty": 0.0,
           "min_usd": 0.0,
           "fee": 0.0,
-          "observed": 1796582529.5609915,
+          "observed": 1796582743.7731664,
           "continuous": false,
           "contract": 1.0,
           "market_id": "",
@@ -26,21 +26,21 @@
           "rfq_ask": null,
           "rfq_at": null,
           "rfq_issue": "older_than_30s",
-          "rfq_age_at_collection": 59.560991525650024
+          "rfq_age_at_collection": 67.77316641807556
         },
         {
           "venue": "aster",
           "symbol": "NVDAUSDT",
           "asset": "NVDA",
-          "rate": 0.00186796,
+          "rate": 0.00188806,
           "next_at": 1796601600,
           "interval": null,
-          "mark": 140.97961923,
+          "mark": 141.11309178,
           "step": 0.01,
           "min_qty": 0.01,
           "min_usd": 5.0,
           "fee": 0.001,
-          "observed": 1796582530.1496382,
+          "observed": 1796582743.9921134,
           "continuous": false,
           "contract": 1.0,
           "market_id": "",
@@ -52,41 +52,18 @@
           "rfq_age_at_collection": null
         },
         {
-          "venue": "reya",
-          "symbol": "NVDARUSDPERP",
-          "asset": "NVDA",
-          "rate": 0.00033223599999999997,
-          "next_at": null,
-          "interval": null,
-          "mark": 141.017363325,
-          "step": 0.001,
-          "min_qty": 0.04,
-          "min_usd": 0.0,
-          "fee": 0.0003,
-          "observed": 1796582529,
-          "continuous": true,
-          "contract": 1.0,
-          "market_id": "82",
-          "note": "REST, CLOB reference verified",
-          "rfq_bid": null,
-          "rfq_ask": null,
-          "rfq_at": null,
-          "rfq_issue": "",
-          "rfq_age_at_collection": null
-        },
-        {
           "venue": "lighter",
           "symbol": "NVDA",
           "asset": "NVDA",
-          "rate": 2.8e-05,
+          "rate": 4.7999999999999994e-05,
           "next_at": 1796583600,
           "interval": 3600,
-          "mark": 141.019,
+          "mark": 141.301,
           "step": 0.001,
           "min_qty": 0.025,
           "min_usd": 10.0,
           "fee": 0.0,
-          "observed": 1796582530.9425495,
+          "observed": 1796582744.6642857,
           "continuous": false,
           "contract": 1.0,
           "market_id": "110",
@@ -98,10 +75,62 @@
           "rfq_age_at_collection": null
         }
       ]
+    },
+    "KORU": {
+      "observed": 1796582744.6685944,
+      "gross_bound_pct_one_leg": 0.24681,
+      "markets": [
+        {
+          "venue": "aster",
+          "symbol": "KORUUSDT",
+          "asset": "KORU",
+          "rate": 0.0007481,
+          "next_at": 1796601600,
+          "interval": null,
+          "mark": 7.9094069,
+          "step": 0.01,
+          "min_qty": 0.01,
+          "min_usd": 5.0,
+          "fee": 0.001,
+          "observed": 1796582743.9905047,
+          "continuous": false,
+          "contract": 1.0,
+          "market_id": "",
+          "note": "Aster: conservative Group B taker fee",
+          "rfq_bid": null,
+          "rfq_ask": null,
+          "rfq_at": null,
+          "rfq_issue": "",
+          "rfq_age_at_collection": null
+        },
+        {
+          "venue": "lighter",
+          "symbol": "KORU",
+          "asset": "KORU",
+          "rate": 0.00172,
+          "next_at": 1796583600,
+          "interval": 3600,
+          "mark": 7.666,
+          "step": 0.001,
+          "min_qty": 0.3,
+          "min_usd": 10.0,
+          "fee": 0.0,
+          "observed": 1796582744.6642857,
+          "continuous": false,
+          "contract": 1.0,
+          "market_id": "226",
+          "note": "WS market_stats readonly",
+          "rfq_bid": null,
+          "rfq_ask": null,
+          "rfq_at": null,
+          "rfq_issue": "",
+          "rfq_age_at_collection": null
+        }
+      ]
     }
   },
   "alerts": {},
-  "updated": 1796582530.9492118,
+  "updated": 1796582744.669635,
   "health": {
     "venues": {
       "variational": {
@@ -109,7 +138,7 @@
         "timed": 580,
         "size_verified": 0,
         "mode": "INDICATIVE_MANUAL_ONLY",
-        "fresh_rfq": 154,
+        "fresh_rfq": 0,
         "next_funding_utc": "2026-12-06 19:00:00 UTC"
       },
       "hyperliquid": {
@@ -118,19 +147,16 @@
         "size_verified": 179,
         "next_funding_utc": "2026-12-06 19:00:00 UTC"
       },
+      "reya": {
+        "markets": 0,
+        "error": "RuntimeError: Reya WS handshake HTTP 403: {'status': 403, 'headers': {'server': 'cloudflare', 'content-type': 'text/html', 'cf-ray': 'a65d7304eb013e6d-PDX'}, 'markers': ['geographic_restriction_text']}",
+        "mode": "WATCH_ONLY"
+      },
       "aster": {
         "markets": 554,
         "timed": 554,
         "size_verified": 554,
         "next_funding_utc": "2026-12-06 19:00:00 UTC"
-      },
-      "reya": {
-        "markets": 36,
-        "timed": 36,
-        "size_verified": 36,
-        "mode": "CLOB",
-        "source": "REST",
-        "next_funding_utc": null
       },
       "lighter": {
         "markets": 216,
@@ -141,7 +167,7 @@
       }
     },
     "candidate_errors": {},
-    "watch_assets": 1,
+    "watch_assets": 2,
     "preliminary_routes": 0,
     "book_count": 0,
     "new_alerts": 0,
