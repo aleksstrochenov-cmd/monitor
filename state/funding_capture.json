@@ -1,75 +1,23 @@
 {
   "version": 1,
   "watch": {
-    "IOTX": {
-      "observed": 1796885728.0584815,
-      "gross_bound_pct_one_leg": 1.442061,
-      "markets": [
-        {
-          "venue": "variational",
-          "symbol": "IOTX-PERP",
-          "asset": "IOTX",
-          "rate": -0.007022,
-          "next_at": 1796886000,
-          "interval": 3600,
-          "mark": 0.00405257502686224,
-          "step": null,
-          "min_qty": 0.0,
-          "min_usd": 0.0,
-          "fee": 0.0,
-          "observed": 1796885726.866255,
-          "continuous": false,
-          "contract": 1.0,
-          "market_id": "",
-          "note": "INDICATIVE RFQ $1k; manual size and execution check required",
-          "rfq_bid": null,
-          "rfq_ask": null,
-          "rfq_at": null,
-          "rfq_issue": "older_than_30s",
-          "rfq_age_at_collection": 71.86625504493713
-        },
-        {
-          "venue": "aster",
-          "symbol": "IOTXUSDT",
-          "asset": "IOTX",
-          "rate": -0.00739861,
-          "next_at": 1796886000,
-          "interval": null,
-          "mark": 0.00406421,
-          "step": 1.0,
-          "min_qty": 1.0,
-          "min_usd": 5.0,
-          "fee": 0.001,
-          "observed": 1796885727.5897,
-          "continuous": false,
-          "contract": 1.0,
-          "market_id": "",
-          "note": "Aster: conservative Group B taker fee",
-          "rfq_bid": null,
-          "rfq_ask": null,
-          "rfq_at": null,
-          "rfq_issue": "",
-          "rfq_age_at_collection": null
-        }
-      ]
-    },
     "NATGAS": {
-      "observed": 1796885728.0584815,
-      "gross_bound_pct_one_leg": 0.8081020000000001,
+      "observed": 1796886069.2004213,
+      "gross_bound_pct_one_leg": 0.8084339999999999,
       "markets": [
         {
           "venue": "variational",
           "symbol": "NATGAS-PERP",
           "asset": "NATGAS",
-          "rate": -0.004079,
+          "rate": -0.004083,
           "next_at": 1796889600,
           "interval": 14400,
-          "mark": 3.316924460881082,
+          "mark": 3.310894216305092,
           "step": null,
           "min_qty": 0.0,
           "min_usd": 0.0,
           "fee": 0.0,
-          "observed": 1796885726.866255,
+          "observed": 1796886068.1989858,
           "continuous": false,
           "contract": 1.0,
           "market_id": "",
@@ -78,21 +26,21 @@
           "rfq_ask": null,
           "rfq_at": null,
           "rfq_issue": "older_than_30s",
-          "rfq_age_at_collection": 89.86625504493713
+          "rfq_age_at_collection": 51.19898581504822
         },
         {
           "venue": "aster",
           "symbol": "NATGASUSDT",
           "asset": "NATGAS",
-          "rate": -0.00400202,
+          "rate": -0.00400134,
           "next_at": 1796889600,
           "interval": null,
-          "mark": 3.312,
+          "mark": 3.3234662,
           "step": 0.1,
           "min_qty": 0.1,
           "min_usd": 5.0,
           "fee": 0.001,
-          "observed": 1796885727.5860004,
+          "observed": 1796886068.8642693,
           "continuous": false,
           "contract": 1.0,
           "market_id": "",
@@ -107,15 +55,15 @@
           "venue": "lighter",
           "symbol": "NATGAS",
           "asset": "NATGAS",
-          "rate": -0.000709,
-          "next_at": 1796886000,
+          "rate": -0.0007099999999999999,
+          "next_at": 1796889600,
           "interval": 3600,
-          "mark": 3.3226,
+          "mark": 3.333,
           "step": 0.01,
           "min_qty": 2.0,
           "min_usd": 10.0,
           "fee": 0.0,
-          "observed": 1796885728.0531673,
+          "observed": 1796886069.1968424,
           "continuous": false,
           "contract": 1.0,
           "market_id": "158",
@@ -207,47 +155,44 @@
       "updated": 1796860863.8770113
     }
   },
-  "updated": 1796885728.0600865,
+  "updated": 1796886069.2014241,
   "health": {
     "venues": {
       "variational": {
-        "markets": 585,
-        "timed": 585,
+        "markets": 580,
+        "timed": 580,
         "size_verified": 0,
         "mode": "INDICATIVE_MANUAL_ONLY",
         "fresh_rfq": 0,
-        "next_funding_utc": "2026-12-10 07:00:00 UTC"
+        "next_funding_utc": "2026-12-10 08:00:00 UTC"
       },
       "hyperliquid": {
         "markets": 179,
         "timed": 179,
         "size_verified": 179,
-        "next_funding_utc": "2026-12-10 07:00:00 UTC"
+        "next_funding_utc": "2026-12-10 08:00:00 UTC"
+      },
+      "reya": {
+        "markets": 0,
+        "error": "RuntimeError: Reya WS handshake HTTP 403: {'status': 403, 'headers': {'server': 'cloudflare', 'content-type': 'text/html', 'cf-ray': 'a67a6066eb45019b-PDX'}, 'markers': ['geographic_restriction_text']}",
+        "mode": "WATCH_ONLY"
       },
       "aster": {
         "markets": 555,
         "timed": 555,
         "size_verified": 555,
-        "next_funding_utc": "2026-12-10 07:00:00 UTC"
-      },
-      "reya": {
-        "markets": 36,
-        "timed": 36,
-        "size_verified": 36,
-        "mode": "CLOB",
-        "source": "REST",
-        "next_funding_utc": null
+        "next_funding_utc": "2026-12-10 08:00:00 UTC"
       },
       "lighter": {
         "markets": 217,
         "timed": 217,
         "size_verified": 217,
         "mode": "WS",
-        "next_funding_utc": "2026-12-10 07:00:00 UTC"
+        "next_funding_utc": "2026-12-10 08:00:00 UTC"
       }
     },
     "candidate_errors": {},
-    "watch_assets": 2,
+    "watch_assets": 1,
     "preliminary_routes": 0,
     "book_count": 0,
     "new_alerts": 0,
