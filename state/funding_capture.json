@@ -1,50 +1,50 @@
 {
   "version": 1,
   "watch": {
-    "BABY": {
-      "observed": 1797062457.5352297,
-      "gross_bound_pct_one_leg": 0.9470386500000001,
+    "BARD": {
+      "observed": 1797062733.4764173,
+      "gross_bound_pct_one_leg": 1.2347130000000002,
       "markets": [
         {
+          "venue": "variational",
+          "symbol": "BARD-PERP",
+          "asset": "BARD",
+          "rate": -0.006237,
+          "next_at": 1797066000,
+          "interval": 3600,
+          "mark": 0.0860439664779343,
+          "step": null,
+          "min_qty": 0.0,
+          "min_usd": 0.0,
+          "fee": 0.0,
+          "observed": 1797062725.5507917,
+          "continuous": false,
+          "contract": 1.0,
+          "market_id": "",
+          "note": "INDICATIVE RFQ $1k; manual size and execution check required",
+          "rfq_bid": null,
+          "rfq_ask": null,
+          "rfq_at": null,
+          "rfq_issue": "older_than_30s",
+          "rfq_age_at_collection": 57.55079174041748
+        },
+        {
           "venue": "aster",
-          "symbol": "BABYUSDT",
-          "asset": "BABY",
-          "rate": -0.00523094,
-          "next_at": 1797076800,
+          "symbol": "BARDUSDT",
+          "asset": "BARD",
+          "rate": -0.00611013,
+          "next_at": 1797066000,
           "interval": null,
-          "mark": 0.005228,
+          "mark": 0.08713102,
           "step": 1.0,
           "min_qty": 1.0,
           "min_usd": 5.0,
           "fee": 0.001,
-          "observed": 1797062456.0498636,
+          "observed": 1797062726.2922034,
           "continuous": false,
           "contract": 1.0,
           "market_id": "",
           "note": "Aster: conservative Group B taker fee",
-          "rfq_bid": null,
-          "rfq_ask": null,
-          "rfq_at": null,
-          "rfq_issue": "",
-          "rfq_age_at_collection": null
-        },
-        {
-          "venue": "hyperliquid",
-          "symbol": "BABY",
-          "asset": "BABY",
-          "rate": -0.0042394465,
-          "next_at": 1797066000,
-          "interval": 3600,
-          "mark": 0.005214,
-          "step": 1.0,
-          "min_qty": 0.0,
-          "min_usd": 10.0,
-          "fee": 0.00045,
-          "observed": 1797062456.0877342,
-          "continuous": false,
-          "contract": 1.0,
-          "market_id": "",
-          "note": "",
           "rfq_bid": null,
           "rfq_ask": null,
           "rfq_at": null,
@@ -170,28 +170,21 @@
       "updated": 1796947264.6131945
     }
   },
-  "updated": 1797062457.536428,
+  "updated": 1797062733.4802287,
   "health": {
     "venues": {
       "variational": {
-        "markets": 0,
-        "timed": 0,
+        "markets": 579,
+        "timed": 579,
         "size_verified": 0,
         "mode": "INDICATIVE_MANUAL_ONLY",
         "fresh_rfq": 0,
-        "next_funding_utc": null,
-        "error": "no usable rows; check API schema/status"
+        "next_funding_utc": "2026-12-12 09:00:00 UTC"
       },
       "aster": {
         "markets": 550,
         "timed": 550,
         "size_verified": 550,
-        "next_funding_utc": "2026-12-12 09:00:00 UTC"
-      },
-      "hyperliquid": {
-        "markets": 179,
-        "timed": 179,
-        "size_verified": 179,
         "next_funding_utc": "2026-12-12 09:00:00 UTC"
       },
       "lighter": {
@@ -208,6 +201,10 @@
         "mode": "CLOB",
         "source": "REST",
         "next_funding_utc": null
+      },
+      "hyperliquid": {
+        "markets": 0,
+        "error": "ReadTimeout: HTTPSConnectionPool(host='api.hyperliquid.xyz', port=443): Read timed out. (read timeout=8)"
       }
     },
     "candidate_errors": {},
