@@ -1,59 +1,6 @@
 {
   "version": 1,
-  "watch": {
-    "ANSEM": {
-      "observed": 1797132040.8148441,
-      "gross_bound_pct_one_leg": 0.252034,
-      "markets": [
-        {
-          "venue": "aster",
-          "symbol": "ANSEMUSDT",
-          "asset": "ANSEM",
-          "rate": 0.00013834,
-          "next_at": 1797134400,
-          "interval": null,
-          "mark": 0.01830736,
-          "step": 1.0,
-          "min_qty": 1.0,
-          "min_usd": 5.0,
-          "fee": 0.001,
-          "observed": 1797132040.3442335,
-          "continuous": false,
-          "contract": 1.0,
-          "market_id": "",
-          "note": "Aster: conservative Group B taker fee",
-          "rfq_bid": null,
-          "rfq_ask": null,
-          "rfq_at": null,
-          "rfq_issue": "",
-          "rfq_age_at_collection": null
-        },
-        {
-          "venue": "lighter",
-          "symbol": "ANSEM",
-          "asset": "ANSEM",
-          "rate": 0.002382,
-          "next_at": 1797134400,
-          "interval": 3600,
-          "mark": 0.01931,
-          "step": 0.1,
-          "min_qty": 40.0,
-          "min_usd": 10.0,
-          "fee": 0.0,
-          "observed": 1797132040.807434,
-          "continuous": false,
-          "contract": 1.0,
-          "market_id": "219",
-          "note": "WS market_stats readonly",
-          "rfq_bid": null,
-          "rfq_ask": null,
-          "rfq_at": null,
-          "rfq_issue": "",
-          "rfq_age_at_collection": null
-        }
-      ]
-    }
-  },
+  "watch": {},
   "alerts": {
     "AZTEC:1796716800": {
       "status": "cancel",
@@ -170,20 +117,15 @@
       "updated": 1796947264.6131945
     }
   },
-  "updated": 1797132040.8158445,
+  "updated": 1797132325.1151803,
   "health": {
     "venues": {
-      "reya": {
-        "markets": 0,
-        "error": "RuntimeError: Reya WS handshake HTTP 403: {'status': 403, 'headers': {'server': 'cloudflare', 'content-type': 'text/html', 'cf-ray': 'a691d58f69b6c48c-IAD'}, 'markers': ['geographic_restriction_text']}",
-        "mode": "WATCH_ONLY"
-      },
       "variational": {
         "markets": 579,
         "timed": 579,
         "size_verified": 0,
         "mode": "INDICATIVE_MANUAL_ONLY",
-        "fresh_rfq": 227,
+        "fresh_rfq": 0,
         "next_funding_utc": "2026-12-13 04:00:00 UTC"
       },
       "hyperliquid": {
@@ -204,10 +146,18 @@
         "size_verified": 218,
         "mode": "WS",
         "next_funding_utc": "2026-12-13 04:00:00 UTC"
+      },
+      "reya": {
+        "markets": 36,
+        "timed": 36,
+        "size_verified": 36,
+        "mode": "CLOB",
+        "source": "REST",
+        "next_funding_utc": null
       }
     },
     "candidate_errors": {},
-    "watch_assets": 1,
+    "watch_assets": 0,
     "preliminary_routes": 0,
     "book_count": 0,
     "new_alerts": 0,
