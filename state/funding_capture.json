@@ -2,8 +2,8 @@
   "version": 1,
   "watch": {
     "CFX": {
-      "observed": 1797186649.8742821,
-      "gross_bound_pct_one_leg": 1.322271,
+      "observed": 1797186931.5954857,
+      "gross_bound_pct_one_leg": 1.3201930000000002,
       "markets": [
         {
           "venue": "variational",
@@ -17,30 +17,30 @@
           "min_qty": 0.0,
           "min_usd": 0.0,
           "fee": 0.0,
-          "observed": 1797186648.4862173,
+          "observed": 1797186930.343306,
           "continuous": false,
           "contract": 1.0,
           "market_id": "",
           "note": "INDICATIVE RFQ $1k; manual size and execution check required",
-          "rfq_bid": 0.02791,
-          "rfq_ask": 0.02799,
-          "rfq_at": 1797186632,
-          "rfq_issue": "fresh",
-          "rfq_age_at_collection": 16.486217260360718
+          "rfq_bid": null,
+          "rfq_ask": null,
+          "rfq_at": null,
+          "rfq_issue": "older_than_30s",
+          "rfq_age_at_collection": 65.34330606460571
         },
         {
           "venue": "hyperliquid",
           "symbol": "CFX",
           "asset": "CFX",
-          "rate": 8.383e-06,
+          "rate": 1.8794e-06,
           "next_at": 1797188400,
           "interval": 3600,
-          "mark": 0.027889,
+          "mark": 0.027783,
           "step": 1.0,
           "min_qty": 0.0,
           "min_usd": 10.0,
           "fee": 0.00045,
-          "observed": 1797186648.5940201,
+          "observed": 1797186930.6022232,
           "continuous": false,
           "contract": 1.0,
           "market_id": "",
@@ -55,15 +55,15 @@
           "venue": "aster",
           "symbol": "CFXUSDT",
           "asset": "CFX",
-          "rate": -0.00686871,
+          "rate": -0.00684793,
           "next_at": 1797206400,
           "interval": null,
-          "mark": 0.02793,
+          "mark": 0.0279,
           "step": 1.0,
           "min_qty": 1.0,
           "min_usd": 5.0,
           "fee": 0.001,
-          "observed": 1797186649.4863572,
+          "observed": 1797186930.8012242,
           "continuous": false,
           "contract": 1.0,
           "market_id": "",
@@ -77,8 +77,8 @@
       ]
     },
     "BARD": {
-      "observed": 1797186649.8742821,
-      "gross_bound_pct_one_leg": 0.27218299999999995,
+      "observed": 1797186931.5954857,
+      "gross_bound_pct_one_leg": 0.27299999999999996,
       "markets": [
         {
           "venue": "variational",
@@ -92,30 +92,30 @@
           "min_qty": 0.0,
           "min_usd": 0.0,
           "fee": 0.0,
-          "observed": 1797186648.4862173,
+          "observed": 1797186930.343306,
           "continuous": false,
           "contract": 1.0,
           "market_id": "",
           "note": "INDICATIVE RFQ $1k; manual size and execution check required",
-          "rfq_bid": 0.07724,
-          "rfq_ask": 0.07748,
-          "rfq_at": 1797186624,
-          "rfq_issue": "fresh",
-          "rfq_age_at_collection": 24.486217260360718
+          "rfq_bid": null,
+          "rfq_ask": null,
+          "rfq_at": null,
+          "rfq_issue": "older_than_30s",
+          "rfq_age_at_collection": 51.34330606460571
         },
         {
           "venue": "aster",
           "symbol": "BARDUSDT",
           "asset": "BARD",
-          "rate": -0.00163683,
+          "rate": -0.001645,
           "next_at": 1797188400,
           "interval": null,
-          "mark": 0.07739566,
+          "mark": 0.0773,
           "step": 1.0,
           "min_qty": 1.0,
           "min_usd": 5.0,
           "fee": 0.001,
-          "observed": 1797186649.4904501,
+          "observed": 1797186930.804827,
           "continuous": false,
           "contract": 1.0,
           "market_id": "",
@@ -245,7 +245,7 @@
       "updated": 1796947264.6131945
     }
   },
-  "updated": 1797186649.8757436,
+  "updated": 1797186931.5965073,
   "health": {
     "venues": {
       "variational": {
@@ -253,8 +253,13 @@
         "timed": 579,
         "size_verified": 0,
         "mode": "INDICATIVE_MANUAL_ONLY",
-        "fresh_rfq": 400,
+        "fresh_rfq": 0,
         "next_funding_utc": "2026-12-13 19:00:00 UTC"
+      },
+      "reya": {
+        "markets": 0,
+        "error": "RuntimeError: Reya WS handshake HTTP 403: {'status': 403, 'headers': {'server': 'cloudflare', 'content-type': 'text/html', 'cf-ray': 'a69711aacd975d0b-IAD'}, 'markers': ['geographic_restriction_text']}",
+        "mode": "WATCH_ONLY"
       },
       "hyperliquid": {
         "markets": 179,
@@ -274,14 +279,6 @@
         "size_verified": 218,
         "mode": "WS",
         "next_funding_utc": "2026-12-13 19:00:00 UTC"
-      },
-      "reya": {
-        "markets": 36,
-        "timed": 36,
-        "size_verified": 36,
-        "mode": "CLOB",
-        "source": "REST",
-        "next_funding_utc": null
       }
     },
     "candidate_errors": {},
