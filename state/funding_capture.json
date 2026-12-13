@@ -1,23 +1,75 @@
 {
   "version": 1,
   "watch": {
+    "EUL": {
+      "observed": 1797163527.2982156,
+      "gross_bound_pct_one_leg": 0.873273,
+      "markets": [
+        {
+          "venue": "variational",
+          "symbol": "EUL-PERP",
+          "asset": "EUL",
+          "rate": -0.007339,
+          "next_at": 1797177600,
+          "interval": 14400,
+          "mark": 0.738778631295387,
+          "step": null,
+          "min_qty": 0.0,
+          "min_usd": 0.0,
+          "fee": 0.0,
+          "observed": 1797163526.0068495,
+          "continuous": false,
+          "contract": 1.0,
+          "market_id": "",
+          "note": "INDICATIVE RFQ $1k; manual size and execution check required",
+          "rfq_bid": 0.7406,
+          "rfq_ask": 0.7437,
+          "rfq_at": 1797163507,
+          "rfq_issue": "fresh",
+          "rfq_age_at_collection": 19.00684952735901
+        },
+        {
+          "venue": "aster",
+          "symbol": "EULUSDT",
+          "asset": "EUL",
+          "rate": -0.00139373,
+          "next_at": 1797166800,
+          "interval": null,
+          "mark": 0.74653634,
+          "step": 0.1,
+          "min_qty": 0.1,
+          "min_usd": 5.0,
+          "fee": 0.001,
+          "observed": 1797163526.2980714,
+          "continuous": false,
+          "contract": 1.0,
+          "market_id": "",
+          "note": "Aster: conservative Group B taker fee",
+          "rfq_bid": null,
+          "rfq_ask": null,
+          "rfq_at": null,
+          "rfq_issue": "",
+          "rfq_age_at_collection": null
+        }
+      ]
+    },
     "BABY": {
-      "observed": 1797163264.9317656,
-      "gross_bound_pct_one_leg": 0.24335034000000003,
+      "observed": 1797163527.2982156,
+      "gross_bound_pct_one_leg": 0.24378333,
       "markets": [
         {
           "venue": "hyperliquid",
           "symbol": "BABY",
           "asset": "BABY",
-          "rate": -0.0004078934,
+          "rate": -0.0004123833,
           "next_at": 1797166800,
           "interval": 3600,
-          "mark": 0.004923,
+          "mark": 0.004924,
           "step": 1.0,
           "min_qty": 0.0,
           "min_usd": 10.0,
           "fee": 0.00045,
-          "observed": 1797163263.802852,
+          "observed": 1797163526.0587044,
           "continuous": false,
           "contract": 1.0,
           "market_id": "",
@@ -32,15 +84,15 @@
           "venue": "aster",
           "symbol": "BABYUSDT",
           "asset": "BABY",
-          "rate": -0.00202561,
+          "rate": -0.00202545,
           "next_at": 1797177600,
           "interval": null,
-          "mark": 0.00492159,
+          "mark": 0.00492346,
           "step": 1.0,
           "min_qty": 1.0,
           "min_usd": 5.0,
           "fee": 0.001,
-          "observed": 1797163263.9039495,
+          "observed": 1797163526.2968795,
           "continuous": false,
           "contract": 1.0,
           "market_id": "",
@@ -170,21 +222,16 @@
       "updated": 1796947264.6131945
     }
   },
-  "updated": 1797163264.935969,
+  "updated": 1797163527.2991507,
   "health": {
     "venues": {
-      "reya": {
-        "markets": 0,
-        "error": "RuntimeError: Reya WS handshake HTTP 403: {'status': 403, 'headers': {'server': 'cloudflare', 'content-type': 'text/html', 'cf-ray': 'a694cfdd89ee59f1-IAD'}, 'markers': ['geographic_restriction_text']}",
-        "mode": "WATCH_ONLY"
-      },
       "variational": {
-        "markets": 278,
-        "timed": 278,
+        "markets": 579,
+        "timed": 579,
         "size_verified": 0,
         "mode": "INDICATIVE_MANUAL_ONLY",
-        "fresh_rfq": 0,
-        "next_funding_utc": "2026-12-13 16:00:00 UTC"
+        "fresh_rfq": 253,
+        "next_funding_utc": "2026-12-13 13:00:00 UTC"
       },
       "hyperliquid": {
         "markets": 179,
@@ -204,10 +251,18 @@
         "size_verified": 218,
         "mode": "WS",
         "next_funding_utc": "2026-12-13 13:00:00 UTC"
+      },
+      "reya": {
+        "markets": 36,
+        "timed": 36,
+        "size_verified": 36,
+        "mode": "CLOB",
+        "source": "REST",
+        "next_funding_utc": null
       }
     },
     "candidate_errors": {},
-    "watch_assets": 1,
+    "watch_assets": 2,
     "preliminary_routes": 0,
     "book_count": 0,
     "new_alerts": 0,
