@@ -2,45 +2,45 @@
   "version": 1,
   "watch": {
     "BARD": {
-      "observed": 1797150326.6764522,
-      "gross_bound_pct_one_leg": 0.795797,
+      "observed": 1797150659.2465754,
+      "gross_bound_pct_one_leg": 0.757152,
       "markets": [
         {
           "venue": "variational",
           "symbol": "BARD-PERP",
           "asset": "BARD",
-          "rate": -0.003763,
+          "rate": -0.003413,
           "next_at": 1797152400,
           "interval": 3600,
-          "mark": 0.0757297856496729,
+          "mark": 0.0760346438905909,
           "step": null,
           "min_qty": 0.0,
           "min_usd": 0.0,
           "fee": 0.0,
-          "observed": 1797150324.9088063,
+          "observed": 1797150658.2886055,
           "continuous": false,
           "contract": 1.0,
           "market_id": "",
           "note": "INDICATIVE RFQ $1k; manual size and execution check required",
-          "rfq_bid": null,
-          "rfq_ask": null,
-          "rfq_at": null,
-          "rfq_issue": "older_than_30s",
-          "rfq_age_at_collection": 49.90880632400513
+          "rfq_bid": 0.07615,
+          "rfq_ask": 0.07651,
+          "rfq_at": 1797150652,
+          "rfq_issue": "fresh",
+          "rfq_age_at_collection": 6.288605451583862
         },
         {
           "venue": "aster",
           "symbol": "BARDUSDT",
           "asset": "BARD",
-          "rate": -0.00419497,
+          "rate": -0.00415852,
           "next_at": 1797152400,
           "interval": null,
-          "mark": 0.0761,
+          "mark": 0.07674239,
           "step": 1.0,
           "min_qty": 1.0,
           "min_usd": 5.0,
           "fee": 0.001,
-          "observed": 1797150325.7475994,
+          "observed": 1797150658.7758431,
           "continuous": false,
           "contract": 1.0,
           "market_id": "",
@@ -54,22 +54,22 @@
       ]
     },
     "ZKC": {
-      "observed": 1797150326.6764522,
-      "gross_bound_pct_one_leg": 0.42257100000000003,
+      "observed": 1797150659.2465754,
+      "gross_bound_pct_one_leg": 0.416493,
       "markets": [
         {
           "venue": "variational",
           "symbol": "ZKC-PERP",
           "asset": "ZKC",
-          "rate": -0.00181,
+          "rate": -0.001782,
           "next_at": 1797163200,
           "interval": 14400,
-          "mark": 0.01917608312134857,
+          "mark": 0.01895618537380119,
           "step": null,
           "min_qty": 0.0,
           "min_usd": 0.0,
           "fee": 0.0,
-          "observed": 1797150324.9088063,
+          "observed": 1797150658.2886055,
           "continuous": false,
           "contract": 1.0,
           "market_id": "",
@@ -78,21 +78,21 @@
           "rfq_ask": null,
           "rfq_at": null,
           "rfq_issue": "older_than_30s",
-          "rfq_age_at_collection": 50.90880632400513
+          "rfq_age_at_collection": 39.28860545158386
         },
         {
           "venue": "aster",
           "symbol": "ZKCUSDT",
           "asset": "ZKC",
-          "rate": -0.00241571,
+          "rate": -0.00238293,
           "next_at": 1797163200,
           "interval": null,
-          "mark": 0.01908448,
+          "mark": 0.01899801,
           "step": 1.0,
           "min_qty": 1.0,
           "min_usd": 5.0,
           "fee": 0.001,
-          "observed": 1797150325.744122,
+          "observed": 1797150658.7724984,
           "continuous": false,
           "contract": 1.0,
           "market_id": "",
@@ -222,7 +222,7 @@
       "updated": 1796947264.6131945
     }
   },
-  "updated": 1797150326.6777563,
+  "updated": 1797150659.2476041,
   "health": {
     "venues": {
       "variational": {
@@ -230,8 +230,13 @@
         "timed": 579,
         "size_verified": 0,
         "mode": "INDICATIVE_MANUAL_ONLY",
-        "fresh_rfq": 0,
+        "fresh_rfq": 358,
         "next_funding_utc": "2026-12-13 09:00:00 UTC"
+      },
+      "reya": {
+        "markets": 0,
+        "error": "RuntimeError: Reya WS handshake HTTP 403: {'status': 403, 'headers': {'server': 'cloudflare', 'content-type': 'text/html', 'cf-ray': 'a6939c1edc64b332-PDX'}, 'markers': ['geographic_restriction_text']}",
+        "mode": "WATCH_ONLY"
       },
       "hyperliquid": {
         "markets": 179,
@@ -251,14 +256,6 @@
         "size_verified": 218,
         "mode": "WS",
         "next_funding_utc": "2026-12-13 09:00:00 UTC"
-      },
-      "reya": {
-        "markets": 36,
-        "timed": 36,
-        "size_verified": 36,
-        "mode": "CLOB",
-        "source": "REST",
-        "next_funding_utc": null
       }
     },
     "candidate_errors": {},
