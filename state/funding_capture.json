@@ -2,22 +2,22 @@
   "version": 1,
   "watch": {
     "CFX": {
-      "observed": 1797194738.4995599,
-      "gross_bound_pct_one_leg": 1.005488,
+      "observed": 1797195032.5826461,
+      "gross_bound_pct_one_leg": 0.9936239999999998,
       "markets": [
         {
           "venue": "variational",
           "symbol": "CFX-PERP",
           "asset": "CFX",
-          "rate": -0.004828,
+          "rate": -0.004761,
           "next_at": 1797206400,
           "interval": 28800,
-          "mark": 0.02821264922072925,
+          "mark": 0.02803775677958056,
           "step": null,
           "min_qty": 0.0,
           "min_usd": 0.0,
           "fee": 0.0,
-          "observed": 1797194737.6931074,
+          "observed": 1797195031.3556561,
           "continuous": false,
           "contract": 1.0,
           "market_id": "",
@@ -26,21 +26,21 @@
           "rfq_ask": null,
           "rfq_at": null,
           "rfq_issue": "older_than_30s",
-          "rfq_age_at_collection": 73.69310736656189
+          "rfq_age_at_collection": 39.355656147003174
         },
         {
           "venue": "hyperliquid",
           "symbol": "CFX",
           "asset": "CFX",
-          "rate": -4.85845e-05,
+          "rate": -7.03812e-05,
           "next_at": 1797195600,
           "interval": 3600,
-          "mark": 0.027854,
+          "mark": 0.027918,
           "step": 1.0,
           "min_qty": 0.0,
           "min_usd": 10.0,
           "fee": 0.00045,
-          "observed": 1797194737.7451599,
+          "observed": 1797195031.521789,
           "continuous": false,
           "contract": 1.0,
           "market_id": "",
@@ -55,15 +55,15 @@
           "venue": "aster",
           "symbol": "CFXUSDT",
           "asset": "CFX",
-          "rate": -0.00522688,
+          "rate": -0.00517524,
           "next_at": 1797206400,
           "interval": null,
-          "mark": 0.02794295,
+          "mark": 0.02794,
           "step": 1.0,
           "min_qty": 1.0,
           "min_usd": 5.0,
           "fee": 0.001,
-          "observed": 1797194738.4495032,
+          "observed": 1797195032.1853175,
           "continuous": false,
           "contract": 1.0,
           "market_id": "",
@@ -193,7 +193,7 @@
       "updated": 1796947264.6131945
     }
   },
-  "updated": 1797194738.500555,
+  "updated": 1797195032.5836525,
   "health": {
     "venues": {
       "variational": {
@@ -210,16 +210,19 @@
         "size_verified": 179,
         "next_funding_utc": "2026-12-13 21:00:00 UTC"
       },
-      "reya": {
-        "markets": 0,
-        "error": "RuntimeError: Reya WS handshake HTTP 403: {'status': 403, 'headers': {'server': 'cloudflare', 'content-type': 'text/html', 'cf-ray': 'a697d0471a9f8736-PDX'}, 'markers': ['geographic_restriction_text']}",
-        "mode": "WATCH_ONLY"
-      },
       "aster": {
         "markets": 550,
         "timed": 550,
         "size_verified": 550,
         "next_funding_utc": "2026-12-13 21:00:00 UTC"
+      },
+      "reya": {
+        "markets": 36,
+        "timed": 36,
+        "size_verified": 36,
+        "mode": "CLOB",
+        "source": "REST",
+        "next_funding_utc": null
       },
       "lighter": {
         "markets": 218,
