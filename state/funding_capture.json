@@ -1,111 +1,6 @@
 {
   "version": 1,
-  "watch": {
-    "BARD": {
-      "observed": 1797148526.558999,
-      "gross_bound_pct_one_leg": 0.935973,
-      "markets": [
-        {
-          "venue": "variational",
-          "symbol": "BARD-PERP",
-          "asset": "BARD",
-          "rate": -0.004398,
-          "next_at": 1797148800,
-          "interval": 3600,
-          "mark": 0.0771991024173759,
-          "step": null,
-          "min_qty": 0.0,
-          "min_usd": 0.0,
-          "fee": 0.0,
-          "observed": 1797148525.24613,
-          "continuous": false,
-          "contract": 1.0,
-          "market_id": "",
-          "note": "INDICATIVE RFQ $1k; manual size and execution check required",
-          "rfq_bid": null,
-          "rfq_ask": null,
-          "rfq_at": null,
-          "rfq_issue": "older_than_30s",
-          "rfq_age_at_collection": 41.24612998962402
-        },
-        {
-          "venue": "aster",
-          "symbol": "BARDUSDT",
-          "asset": "BARD",
-          "rate": -0.00496173,
-          "next_at": 1797148800,
-          "interval": null,
-          "mark": 0.07757197,
-          "step": 1.0,
-          "min_qty": 1.0,
-          "min_usd": 5.0,
-          "fee": 0.001,
-          "observed": 1797148525.5916276,
-          "continuous": false,
-          "contract": 1.0,
-          "market_id": "",
-          "note": "Aster: conservative Group B taker fee",
-          "rfq_bid": null,
-          "rfq_ask": null,
-          "rfq_at": null,
-          "rfq_issue": "",
-          "rfq_age_at_collection": null
-        }
-      ]
-    },
-    "ZKC": {
-      "observed": 1797148526.558999,
-      "gross_bound_pct_one_leg": 0.449324,
-      "markets": [
-        {
-          "venue": "variational",
-          "symbol": "ZKC-PERP",
-          "asset": "ZKC",
-          "rate": -0.001973,
-          "next_at": 1797148800,
-          "interval": 14400,
-          "mark": 0.01928603199512227,
-          "step": null,
-          "min_qty": 0.0,
-          "min_usd": 0.0,
-          "fee": 0.0,
-          "observed": 1797148525.24613,
-          "continuous": false,
-          "contract": 1.0,
-          "market_id": "",
-          "note": "INDICATIVE RFQ $1k; manual size and execution check required",
-          "rfq_bid": null,
-          "rfq_ask": null,
-          "rfq_at": null,
-          "rfq_issue": "older_than_30s",
-          "rfq_age_at_collection": 54.24612998962402
-        },
-        {
-          "venue": "aster",
-          "symbol": "ZKCUSDT",
-          "asset": "ZKC",
-          "rate": -0.00252024,
-          "next_at": 1797148800,
-          "interval": null,
-          "mark": 0.01946067,
-          "step": 1.0,
-          "min_qty": 1.0,
-          "min_usd": 5.0,
-          "fee": 0.001,
-          "observed": 1797148525.5875149,
-          "continuous": false,
-          "contract": 1.0,
-          "market_id": "",
-          "note": "Aster: conservative Group B taker fee",
-          "rfq_bid": null,
-          "rfq_ask": null,
-          "rfq_at": null,
-          "rfq_issue": "",
-          "rfq_age_at_collection": null
-        }
-      ]
-    }
-  },
+  "watch": {},
   "alerts": {
     "AZTEC:1796716800": {
       "status": "cancel",
@@ -222,47 +117,45 @@
       "updated": 1796947264.6131945
     }
   },
-  "updated": 1797148526.5603018,
+  "updated": 1797148864.2945492,
   "health": {
     "venues": {
       "variational": {
-        "markets": 579,
-        "timed": 579,
+        "markets": 0,
+        "timed": 0,
         "size_verified": 0,
         "mode": "INDICATIVE_MANUAL_ONLY",
         "fresh_rfq": 0,
-        "next_funding_utc": "2026-12-13 08:00:00 UTC"
+        "next_funding_utc": null,
+        "error": "no usable rows; check API schema/status"
       },
       "hyperliquid": {
         "markets": 179,
         "timed": 179,
         "size_verified": 179,
-        "next_funding_utc": "2026-12-13 08:00:00 UTC"
+        "next_funding_utc": "2026-12-13 09:00:00 UTC"
+      },
+      "reya": {
+        "markets": 0,
+        "error": "RuntimeError: Reya WS handshake HTTP 403: {'status': 403, 'headers': {'server': 'cloudflare', 'content-type': 'text/html', 'cf-ray': 'a693704d2c4b23a3-PDX'}, 'markers': ['geographic_restriction_text']}",
+        "mode": "WATCH_ONLY"
       },
       "aster": {
         "markets": 550,
         "timed": 550,
         "size_verified": 550,
-        "next_funding_utc": "2026-12-13 08:00:00 UTC"
-      },
-      "reya": {
-        "markets": 36,
-        "timed": 36,
-        "size_verified": 36,
-        "mode": "CLOB",
-        "source": "REST",
-        "next_funding_utc": null
+        "next_funding_utc": "2026-12-13 09:00:00 UTC"
       },
       "lighter": {
         "markets": 218,
         "timed": 218,
         "size_verified": 218,
         "mode": "WS",
-        "next_funding_utc": "2026-12-13 08:00:00 UTC"
+        "next_funding_utc": "2026-12-13 09:00:00 UTC"
       }
     },
     "candidate_errors": {},
-    "watch_assets": 2,
+    "watch_assets": 0,
     "preliminary_routes": 0,
     "book_count": 0,
     "new_alerts": 0,
