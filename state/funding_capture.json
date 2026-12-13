@@ -2,8 +2,8 @@
   "version": 1,
   "watch": {
     "BARD": {
-      "observed": 1797150659.2465754,
-      "gross_bound_pct_one_leg": 0.757152,
+      "observed": 1797150926.880692,
+      "gross_bound_pct_one_leg": 0.7604639999999999,
       "markets": [
         {
           "venue": "variational",
@@ -17,30 +17,30 @@
           "min_qty": 0.0,
           "min_usd": 0.0,
           "fee": 0.0,
-          "observed": 1797150658.2886055,
+          "observed": 1797150925.5675373,
           "continuous": false,
           "contract": 1.0,
           "market_id": "",
           "note": "INDICATIVE RFQ $1k; manual size and execution check required",
-          "rfq_bid": 0.07615,
-          "rfq_ask": 0.07651,
-          "rfq_at": 1797150652,
-          "rfq_issue": "fresh",
-          "rfq_age_at_collection": 6.288605451583862
+          "rfq_bid": null,
+          "rfq_ask": null,
+          "rfq_at": null,
+          "rfq_issue": "older_than_30s",
+          "rfq_age_at_collection": 34.56753730773926
         },
         {
           "venue": "aster",
           "symbol": "BARDUSDT",
           "asset": "BARD",
-          "rate": -0.00415852,
+          "rate": -0.00419164,
           "next_at": 1797152400,
           "interval": null,
-          "mark": 0.07674239,
+          "mark": 0.0767,
           "step": 1.0,
           "min_qty": 1.0,
           "min_usd": 5.0,
           "fee": 0.001,
-          "observed": 1797150658.7758431,
+          "observed": 1797150925.945083,
           "continuous": false,
           "contract": 1.0,
           "market_id": "",
@@ -54,8 +54,8 @@
       ]
     },
     "ZKC": {
-      "observed": 1797150659.2465754,
-      "gross_bound_pct_one_leg": 0.416493,
+      "observed": 1797150926.880692,
+      "gross_bound_pct_one_leg": 0.41273899999999997,
       "markets": [
         {
           "venue": "variational",
@@ -69,7 +69,7 @@
           "min_qty": 0.0,
           "min_usd": 0.0,
           "fee": 0.0,
-          "observed": 1797150658.2886055,
+          "observed": 1797150925.5675373,
           "continuous": false,
           "contract": 1.0,
           "market_id": "",
@@ -78,21 +78,21 @@
           "rfq_ask": null,
           "rfq_at": null,
           "rfq_issue": "older_than_30s",
-          "rfq_age_at_collection": 39.28860545158386
+          "rfq_age_at_collection": 32.56753730773926
         },
         {
           "venue": "aster",
           "symbol": "ZKCUSDT",
           "asset": "ZKC",
-          "rate": -0.00238293,
+          "rate": -0.00234539,
           "next_at": 1797163200,
           "interval": null,
-          "mark": 0.01899801,
+          "mark": 0.01900468,
           "step": 1.0,
           "min_qty": 1.0,
           "min_usd": 5.0,
           "fee": 0.001,
-          "observed": 1797150658.7724984,
+          "observed": 1797150925.9405227,
           "continuous": false,
           "contract": 1.0,
           "market_id": "",
@@ -222,7 +222,7 @@
       "updated": 1796947264.6131945
     }
   },
-  "updated": 1797150659.2476041,
+  "updated": 1797150926.8820217,
   "health": {
     "venues": {
       "variational": {
@@ -230,13 +230,8 @@
         "timed": 579,
         "size_verified": 0,
         "mode": "INDICATIVE_MANUAL_ONLY",
-        "fresh_rfq": 358,
+        "fresh_rfq": 0,
         "next_funding_utc": "2026-12-13 09:00:00 UTC"
-      },
-      "reya": {
-        "markets": 0,
-        "error": "RuntimeError: Reya WS handshake HTTP 403: {'status': 403, 'headers': {'server': 'cloudflare', 'content-type': 'text/html', 'cf-ray': 'a6939c1edc64b332-PDX'}, 'markers': ['geographic_restriction_text']}",
-        "mode": "WATCH_ONLY"
       },
       "hyperliquid": {
         "markets": 179,
@@ -249,6 +244,14 @@
         "timed": 550,
         "size_verified": 550,
         "next_funding_utc": "2026-12-13 09:00:00 UTC"
+      },
+      "reya": {
+        "markets": 36,
+        "timed": 36,
+        "size_verified": 36,
+        "mode": "CLOB",
+        "source": "REST",
+        "next_funding_utc": null
       },
       "lighter": {
         "markets": 218,
