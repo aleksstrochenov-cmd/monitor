@@ -2,22 +2,22 @@
   "version": 1,
   "watch": {
     "CFX": {
-      "observed": 1797188727.23565,
-      "gross_bound_pct_one_leg": 1.264101,
+      "observed": 1797189035.3112414,
+      "gross_bound_pct_one_leg": 1.2571,
       "markets": [
         {
           "venue": "variational",
           "symbol": "CFX-PERP",
           "asset": "CFX",
-          "rate": -0.006081,
+          "rate": -0.006047,
           "next_at": 1797206400,
           "interval": 28800,
-          "mark": 0.02795780594934115,
+          "mark": 0.02792782438800138,
           "step": null,
           "min_qty": 0.0,
           "min_usd": 0.0,
           "fee": 0.0,
-          "observed": 1797188725.8758297,
+          "observed": 1797189033.726864,
           "continuous": false,
           "contract": 1.0,
           "market_id": "",
@@ -26,21 +26,44 @@
           "rfq_ask": null,
           "rfq_at": null,
           "rfq_issue": "older_than_30s",
-          "rfq_age_at_collection": 72.87582969665527
+          "rfq_age_at_collection": 73.72686409950256
+        },
+        {
+          "venue": "hyperliquid",
+          "symbol": "CFX",
+          "asset": "CFX",
+          "rate": -4.70022e-05,
+          "next_at": 1797192000,
+          "interval": 3600,
+          "mark": 0.027854,
+          "step": 1.0,
+          "min_qty": 0.0,
+          "min_usd": 10.0,
+          "fee": 0.00045,
+          "observed": 1797189033.9671566,
+          "continuous": false,
+          "contract": 1.0,
+          "market_id": "",
+          "note": "",
+          "rfq_bid": null,
+          "rfq_ask": null,
+          "rfq_at": null,
+          "rfq_issue": "",
+          "rfq_age_at_collection": null
         },
         {
           "venue": "aster",
           "symbol": "CFXUSDT",
           "asset": "CFX",
-          "rate": -0.00656001,
+          "rate": -0.006524,
           "next_at": 1797206400,
           "interval": null,
-          "mark": 0.02795375,
+          "mark": 0.02796,
           "step": 1.0,
           "min_qty": 1.0,
           "min_usd": 5.0,
           "fee": 0.001,
-          "observed": 1797188726.2491784,
+          "observed": 1797189034.5487847,
           "continuous": false,
           "contract": 1.0,
           "market_id": "",
@@ -50,24 +73,53 @@
           "rfq_at": null,
           "rfq_issue": "",
           "rfq_age_at_collection": null
-        },
+        }
+      ]
+    },
+    "BARD": {
+      "observed": 1797189035.3112414,
+      "gross_bound_pct_one_leg": 0.240629,
+      "markets": [
         {
-          "venue": "hyperliquid",
-          "symbol": "CFX",
-          "asset": "CFX",
-          "rate": -6.95037e-05,
+          "venue": "variational",
+          "symbol": "BARD-PERP",
+          "asset": "BARD",
+          "rate": -0.0009203,
           "next_at": 1797192000,
           "interval": 3600,
-          "mark": 0.027909,
-          "step": 1.0,
+          "mark": 0.0766228769306876,
+          "step": null,
           "min_qty": 0.0,
-          "min_usd": 10.0,
-          "fee": 0.00045,
-          "observed": 1797188726.3303685,
+          "min_usd": 0.0,
+          "fee": 0.0,
+          "observed": 1797189033.726864,
           "continuous": false,
           "contract": 1.0,
           "market_id": "",
-          "note": "",
+          "note": "INDICATIVE RFQ $1k; manual size and execution check required",
+          "rfq_bid": null,
+          "rfq_ask": null,
+          "rfq_at": null,
+          "rfq_issue": "older_than_30s",
+          "rfq_age_at_collection": 55.72686409950256
+        },
+        {
+          "venue": "aster",
+          "symbol": "BARDUSDT",
+          "asset": "BARD",
+          "rate": -0.00148599,
+          "next_at": 1797192000,
+          "interval": null,
+          "mark": 0.07677827,
+          "step": 1.0,
+          "min_qty": 1.0,
+          "min_usd": 5.0,
+          "fee": 0.001,
+          "observed": 1797189034.553135,
+          "continuous": false,
+          "contract": 1.0,
+          "market_id": "",
+          "note": "Aster: conservative Group B taker fee",
           "rfq_bid": null,
           "rfq_ask": null,
           "rfq_at": null,
@@ -193,15 +245,21 @@
       "updated": 1796947264.6131945
     }
   },
-  "updated": 1797188727.2372813,
+  "updated": 1797189035.3128989,
   "health": {
     "venues": {
       "variational": {
-        "markets": 576,
-        "timed": 576,
+        "markets": 579,
+        "timed": 579,
         "size_verified": 0,
         "mode": "INDICATIVE_MANUAL_ONLY",
         "fresh_rfq": 0,
+        "next_funding_utc": "2026-12-13 20:00:00 UTC"
+      },
+      "hyperliquid": {
+        "markets": 179,
+        "timed": 179,
+        "size_verified": 179,
         "next_funding_utc": "2026-12-13 20:00:00 UTC"
       },
       "aster": {
@@ -210,10 +268,11 @@
         "size_verified": 550,
         "next_funding_utc": "2026-12-13 20:00:00 UTC"
       },
-      "hyperliquid": {
-        "markets": 179,
-        "timed": 179,
-        "size_verified": 179,
+      "lighter": {
+        "markets": 218,
+        "timed": 218,
+        "size_verified": 218,
+        "mode": "WS",
         "next_funding_utc": "2026-12-13 20:00:00 UTC"
       },
       "reya": {
@@ -223,17 +282,10 @@
         "mode": "CLOB",
         "source": "REST",
         "next_funding_utc": null
-      },
-      "lighter": {
-        "markets": 218,
-        "timed": 218,
-        "size_verified": 218,
-        "mode": "WS",
-        "next_funding_utc": "2026-12-13 20:00:00 UTC"
       }
     },
     "candidate_errors": {},
-    "watch_assets": 1,
+    "watch_assets": 2,
     "preliminary_routes": 0,
     "book_count": 0,
     "new_alerts": 0,
