@@ -1,75 +1,23 @@
 {
   "version": 1,
   "watch": {
-    "BARD": {
-      "observed": 1797119731.670374,
-      "gross_bound_pct_one_leg": 0.315117,
-      "markets": [
-        {
-          "venue": "variational",
-          "symbol": "BARD-PERP",
-          "asset": "BARD",
-          "rate": -0.001344,
-          "next_at": 1797120000,
-          "interval": 3600,
-          "mark": 0.077647435160518,
-          "step": null,
-          "min_qty": 0.0,
-          "min_usd": 0.0,
-          "fee": 0.0,
-          "observed": 1797119730.7956734,
-          "continuous": false,
-          "contract": 1.0,
-          "market_id": "",
-          "note": "INDICATIVE RFQ $1k; manual size and execution check required",
-          "rfq_bid": null,
-          "rfq_ask": null,
-          "rfq_at": null,
-          "rfq_issue": "older_than_30s",
-          "rfq_age_at_collection": 63.79567337036133
-        },
-        {
-          "venue": "aster",
-          "symbol": "BARDUSDT",
-          "asset": "BARD",
-          "rate": -0.00180717,
-          "next_at": 1797120000,
-          "interval": null,
-          "mark": 0.07754175,
-          "step": 1.0,
-          "min_qty": 1.0,
-          "min_usd": 5.0,
-          "fee": 0.001,
-          "observed": 1797119731.313022,
-          "continuous": false,
-          "contract": 1.0,
-          "market_id": "",
-          "note": "Aster: conservative Group B taker fee",
-          "rfq_bid": null,
-          "rfq_ask": null,
-          "rfq_at": null,
-          "rfq_issue": "",
-          "rfq_age_at_collection": null
-        }
-      ]
-    },
     "BABY": {
-      "observed": 1797119731.670374,
-      "gross_bound_pct_one_leg": 0.45200988000000003,
+      "observed": 1797120070.4272945,
+      "gross_bound_pct_one_leg": 0.4966873300000001,
       "markets": [
         {
           "venue": "hyperliquid",
           "symbol": "BABY",
           "asset": "BABY",
-          "rate": -0.0009788588,
-          "next_at": 1797120000,
+          "rate": -0.0013266833,
+          "next_at": 1797123600,
           "interval": 3600,
-          "mark": 0.005279,
+          "mark": 0.005276,
           "step": 1.0,
           "min_qty": 0.0,
           "min_usd": 10.0,
           "fee": 0.00045,
-          "observed": 1797119730.8549206,
+          "observed": 1797120069.7517908,
           "continuous": false,
           "contract": 1.0,
           "market_id": "",
@@ -84,15 +32,15 @@
           "venue": "aster",
           "symbol": "BABYUSDT",
           "asset": "BABY",
-          "rate": -0.00354124,
-          "next_at": 1797120000,
+          "rate": -0.00364019,
+          "next_at": 1797134400,
           "interval": null,
-          "mark": 0.005285,
+          "mark": 0.00529112,
           "step": 1.0,
           "min_qty": 1.0,
           "min_usd": 5.0,
           "fee": 0.001,
-          "observed": 1797119731.3100626,
+          "observed": 1797120070.1036277,
           "continuous": false,
           "contract": 1.0,
           "market_id": "",
@@ -222,44 +170,45 @@
       "updated": 1796947264.6131945
     }
   },
-  "updated": 1797119731.6715193,
+  "updated": 1797120070.4312005,
   "health": {
     "venues": {
       "variational": {
-        "markets": 579,
-        "timed": 579,
+        "markets": 0,
+        "timed": 0,
         "size_verified": 0,
         "mode": "INDICATIVE_MANUAL_ONLY",
-        "fresh_rfq": 89,
-        "next_funding_utc": "2026-12-13 00:00:00 UTC"
+        "fresh_rfq": 0,
+        "next_funding_utc": null,
+        "error": "no usable rows; check API schema/status"
+      },
+      "reya": {
+        "markets": 0,
+        "error": "RuntimeError: Reya WS handshake HTTP 403: {'status': 403, 'headers': {'server': 'cloudflare', 'content-type': 'text/html', 'cf-ray': 'a690b1539947c36d-PDX'}, 'markers': ['geographic_restriction_text']}",
+        "mode": "WATCH_ONLY"
       },
       "hyperliquid": {
         "markets": 179,
         "timed": 179,
         "size_verified": 179,
-        "next_funding_utc": "2026-12-13 00:00:00 UTC"
-      },
-      "reya": {
-        "markets": 0,
-        "error": "RuntimeError: Reya WS handshake HTTP 403: {'status': 403, 'headers': {'server': 'cloudflare', 'content-type': 'text/html', 'cf-ray': 'a690a90dbaa65135-PDX'}, 'markers': ['geographic_restriction_text']}",
-        "mode": "WATCH_ONLY"
+        "next_funding_utc": "2026-12-13 01:00:00 UTC"
       },
       "aster": {
         "markets": 550,
         "timed": 550,
         "size_verified": 550,
-        "next_funding_utc": "2026-12-13 00:00:00 UTC"
+        "next_funding_utc": "2026-12-13 01:00:00 UTC"
       },
       "lighter": {
         "markets": 218,
         "timed": 218,
         "size_verified": 218,
         "mode": "WS",
-        "next_funding_utc": "2026-12-13 00:00:00 UTC"
+        "next_funding_utc": "2026-12-13 01:00:00 UTC"
       }
     },
     "candidate_errors": {},
-    "watch_assets": 2,
+    "watch_assets": 1,
     "preliminary_routes": 0,
     "book_count": 0,
     "new_alerts": 0,
