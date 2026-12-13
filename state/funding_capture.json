@@ -2,32 +2,9 @@
   "version": 1,
   "watch": {
     "CFX": {
-      "observed": 1797192056.5325725,
-      "gross_bound_pct_one_leg": 1.1236110000000001,
+      "observed": 1797192326.9619744,
+      "gross_bound_pct_one_leg": 1.117788,
       "markets": [
-        {
-          "venue": "hyperliquid",
-          "symbol": "CFX",
-          "asset": "CFX",
-          "rate": -0.0001106668,
-          "next_at": 1797195600,
-          "interval": 3600,
-          "mark": 0.02767,
-          "step": 1.0,
-          "min_qty": 0.0,
-          "min_usd": 10.0,
-          "fee": 0.00045,
-          "observed": 1797192055.7322617,
-          "continuous": false,
-          "contract": 1.0,
-          "market_id": "",
-          "note": "",
-          "rfq_bid": null,
-          "rfq_ask": null,
-          "rfq_at": null,
-          "rfq_issue": "",
-          "rfq_age_at_collection": null
-        },
         {
           "venue": "variational",
           "symbol": "CFX-PERP",
@@ -40,30 +17,53 @@
           "min_qty": 0.0,
           "min_usd": 0.0,
           "fee": 0.0,
-          "observed": 1797192055.821724,
+          "observed": 1797192325.7283983,
           "continuous": false,
           "contract": 1.0,
           "market_id": "",
           "note": "INDICATIVE RFQ $1k; manual size and execution check required",
-          "rfq_bid": 0.02763,
-          "rfq_ask": 0.02776,
-          "rfq_at": 1797192047,
-          "rfq_issue": "fresh",
-          "rfq_age_at_collection": 8.821723937988281
+          "rfq_bid": null,
+          "rfq_ask": null,
+          "rfq_at": null,
+          "rfq_issue": "older_than_30s",
+          "rfq_age_at_collection": 70.72839832305908
+        },
+        {
+          "venue": "hyperliquid",
+          "symbol": "CFX",
+          "asset": "CFX",
+          "rate": -7.07048e-05,
+          "next_at": 1797195600,
+          "interval": 3600,
+          "mark": 0.027607,
+          "step": 1.0,
+          "min_qty": 0.0,
+          "min_usd": 10.0,
+          "fee": 0.00045,
+          "observed": 1797192325.8242514,
+          "continuous": false,
+          "contract": 1.0,
+          "market_id": "",
+          "note": "",
+          "rfq_bid": null,
+          "rfq_ask": null,
+          "rfq_at": null,
+          "rfq_issue": "",
+          "rfq_age_at_collection": null
         },
         {
           "venue": "aster",
           "symbol": "CFXUSDT",
           "asset": "CFX",
-          "rate": -0.00588411,
+          "rate": -0.00582588,
           "next_at": 1797206400,
           "interval": null,
-          "mark": 0.02768426,
+          "mark": 0.02769,
           "step": 1.0,
           "min_qty": 1.0,
           "min_usd": 5.0,
           "fee": 0.001,
-          "observed": 1797192056.1048002,
+          "observed": 1797192326.6199434,
           "continuous": false,
           "contract": 1.0,
           "market_id": "",
@@ -193,30 +193,22 @@
       "updated": 1796947264.6131945
     }
   },
-  "updated": 1797192056.534983,
+  "updated": 1797192326.9631252,
   "health": {
     "venues": {
-      "hyperliquid": {
-        "markets": 179,
-        "timed": 179,
-        "size_verified": 179,
-        "next_funding_utc": "2026-12-13 21:00:00 UTC"
-      },
       "variational": {
         "markets": 278,
         "timed": 278,
         "size_verified": 0,
         "mode": "INDICATIVE_MANUAL_ONLY",
-        "fresh_rfq": 213,
+        "fresh_rfq": 0,
         "next_funding_utc": "2026-12-14 00:00:00 UTC"
       },
-      "reya": {
-        "markets": 36,
-        "timed": 36,
-        "size_verified": 36,
-        "mode": "CLOB",
-        "source": "REST",
-        "next_funding_utc": null
+      "hyperliquid": {
+        "markets": 179,
+        "timed": 179,
+        "size_verified": 179,
+        "next_funding_utc": "2026-12-13 21:00:00 UTC"
       },
       "aster": {
         "markets": 550,
@@ -230,6 +222,14 @@
         "size_verified": 218,
         "mode": "WS",
         "next_funding_utc": "2026-12-13 21:00:00 UTC"
+      },
+      "reya": {
+        "markets": 36,
+        "timed": 36,
+        "size_verified": 36,
+        "mode": "CLOB",
+        "source": "REST",
+        "next_funding_utc": null
       }
     },
     "candidate_errors": {},
