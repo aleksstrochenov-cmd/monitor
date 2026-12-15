@@ -1,23 +1,23 @@
 {
   "version": 1,
   "watch": {
-    "BIGTIME": {
-      "observed": 1797333043.2660267,
-      "gross_bound_pct_one_leg": 0.25862060000000003,
+    "ERA": {
+      "observed": 1797333334.0028179,
+      "gross_bound_pct_one_leg": 1.8751589999999998,
       "markets": [
         {
           "venue": "variational",
-          "symbol": "BIGTIME-PERP",
-          "asset": "BIGTIME",
-          "rate": -0.0009695,
+          "symbol": "ERA-PERP",
+          "asset": "ERA",
+          "rate": -0.009326,
           "next_at": 1797336000,
           "interval": 14400,
-          "mark": 0.004053561168153088,
+          "mark": 0.0482100477154063,
           "step": null,
           "min_qty": 0.0,
           "min_usd": 0.0,
           "fee": 0.0,
-          "observed": 1797333042.454296,
+          "observed": 1797333332.3684058,
           "continuous": false,
           "contract": 1.0,
           "market_id": "",
@@ -26,25 +26,25 @@
           "rfq_ask": null,
           "rfq_at": null,
           "rfq_issue": "older_than_30s",
-          "rfq_age_at_collection": 40.45429611206055
+          "rfq_age_at_collection": 79.36840581893921
         },
         {
-          "venue": "hyperliquid",
-          "symbol": "BIGTIME",
-          "asset": "BIGTIME",
-          "rate": -0.001616706,
+          "venue": "aster",
+          "symbol": "ERAUSDT",
+          "asset": "ERA",
+          "rate": -0.00942559,
           "next_at": 1797336000,
-          "interval": 3600,
-          "mark": 0.004029,
+          "interval": null,
+          "mark": 0.04816401,
           "step": 1.0,
-          "min_qty": 0.0,
-          "min_usd": 10.0,
-          "fee": 0.00045,
-          "observed": 1797333042.4693706,
+          "min_qty": 1.0,
+          "min_usd": 5.0,
+          "fee": 0.001,
+          "observed": 1797333332.7502794,
           "continuous": false,
           "contract": 1.0,
           "market_id": "",
-          "note": "",
+          "note": "Aster: conservative Group B taker fee",
           "rfq_bid": null,
           "rfq_ask": null,
           "rfq_at": null,
@@ -53,50 +53,50 @@
         }
       ]
     },
-    "ERA": {
-      "observed": 1797333043.2660267,
-      "gross_bound_pct_one_leg": 1.900608,
+    "BIGTIME": {
+      "observed": 1797333334.0028179,
+      "gross_bound_pct_one_leg": 0.24024822,
       "markets": [
         {
           "venue": "variational",
-          "symbol": "ERA-PERP",
-          "asset": "ERA",
-          "rate": -0.009475,
+          "symbol": "BIGTIME-PERP",
+          "asset": "BIGTIME",
+          "rate": -0.001041,
           "next_at": 1797336000,
           "interval": 14400,
-          "mark": 0.0481251092957606,
+          "mark": 0.004037073121986559,
           "step": null,
           "min_qty": 0.0,
           "min_usd": 0.0,
           "fee": 0.0,
-          "observed": 1797333042.454296,
+          "observed": 1797333332.3684058,
           "continuous": false,
           "contract": 1.0,
           "market_id": "",
           "note": "INDICATIVE RFQ $1k; manual size and execution check required",
-          "rfq_bid": 0.04798,
-          "rfq_ask": 0.04818,
-          "rfq_at": 1797333017,
-          "rfq_issue": "fresh",
-          "rfq_age_at_collection": 25.454296112060547
+          "rfq_bid": null,
+          "rfq_ask": null,
+          "rfq_at": null,
+          "rfq_issue": "older_than_30s",
+          "rfq_age_at_collection": 62.36840581893921
         },
         {
-          "venue": "aster",
-          "symbol": "ERAUSDT",
-          "asset": "ERA",
-          "rate": -0.00953108,
+          "venue": "hyperliquid",
+          "symbol": "BIGTIME",
+          "asset": "BIGTIME",
+          "rate": -0.0013614822,
           "next_at": 1797336000,
-          "interval": null,
-          "mark": 0.048,
+          "interval": 3600,
+          "mark": 0.004034,
           "step": 1.0,
-          "min_qty": 1.0,
-          "min_usd": 5.0,
-          "fee": 0.001,
-          "observed": 1797333042.9030066,
+          "min_qty": 0.0,
+          "min_usd": 10.0,
+          "fee": 0.00045,
+          "observed": 1797333332.526431,
           "continuous": false,
           "contract": 1.0,
           "market_id": "",
-          "note": "Aster: conservative Group B taker fee",
+          "note": "",
           "rfq_bid": null,
           "rfq_ask": null,
           "rfq_at": null,
@@ -184,7 +184,7 @@
       "updated": 1796947264.6131945
     }
   },
-  "updated": 1797333043.2670205,
+  "updated": 1797333334.0040765,
   "health": {
     "venues": {
       "variational": {
@@ -192,13 +192,8 @@
         "timed": 581,
         "size_verified": 0,
         "mode": "INDICATIVE_MANUAL_ONLY",
-        "fresh_rfq": 308,
+        "fresh_rfq": 0,
         "next_funding_utc": "2026-12-15 12:00:00 UTC"
-      },
-      "reya": {
-        "markets": 0,
-        "error": "RuntimeError: Reya WS handshake HTTP 403: {'status': 403, 'headers': {'server': 'cloudflare', 'content-type': 'text/html', 'cf-ray': 'a6a500db39e753d9-PDX'}, 'markers': ['geographic_restriction_text']}",
-        "mode": "WATCH_ONLY"
       },
       "hyperliquid": {
         "markets": 179,
@@ -218,6 +213,14 @@
         "size_verified": 218,
         "mode": "WS",
         "next_funding_utc": "2026-12-15 12:00:00 UTC"
+      },
+      "reya": {
+        "markets": 36,
+        "timed": 36,
+        "size_verified": 36,
+        "mode": "CLOB",
+        "source": "REST",
+        "next_funding_utc": null
       }
     },
     "candidate_errors": {},
