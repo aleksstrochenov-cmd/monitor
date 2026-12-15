@@ -1,150 +1,7 @@
 {
   "version": 1,
-  "watch": {
-    "QNTX": {
-      "observed": 1797321326.959622,
-      "gross_bound_pct_one_leg": 0.525807,
-      "markets": [
-        {
-          "venue": "variational",
-          "symbol": "QNTX-PERP",
-          "asset": "QNTX",
-          "rate": 0.002898,
-          "next_at": 1797321600,
-          "interval": 28800,
-          "mark": 50.8665957202312,
-          "step": null,
-          "min_qty": 0.0,
-          "min_usd": 0.0,
-          "fee": 0.0,
-          "observed": 1797321325.1696,
-          "continuous": false,
-          "contract": 1.0,
-          "market_id": "",
-          "note": "INDICATIVE RFQ $1k; manual size and execution check required",
-          "rfq_bid": null,
-          "rfq_ask": null,
-          "rfq_at": null,
-          "rfq_issue": "older_than_30s",
-          "rfq_age_at_collection": 36.16960000991821
-        },
-        {
-          "venue": "aster",
-          "symbol": "QNTXUSDT",
-          "asset": "QNTX",
-          "rate": 0.00236007,
-          "next_at": 1797321600,
-          "interval": null,
-          "mark": 50.86269601,
-          "step": 0.01,
-          "min_qty": 0.01,
-          "min_usd": 5.0,
-          "fee": 0.001,
-          "observed": 1797321325.6729126,
-          "continuous": false,
-          "contract": 1.0,
-          "market_id": "",
-          "note": "Aster: conservative Group B taker fee",
-          "rfq_bid": null,
-          "rfq_ask": null,
-          "rfq_at": null,
-          "rfq_issue": "",
-          "rfq_age_at_collection": null
-        }
-      ]
-    },
-    "ERA": {
-      "observed": 1797321326.959622,
-      "gross_bound_pct_one_leg": 0.35117299999999996,
-      "markets": [
-        {
-          "venue": "variational",
-          "symbol": "ERA-PERP",
-          "asset": "ERA",
-          "rate": -0.001421,
-          "next_at": 1797321600,
-          "interval": 14400,
-          "mark": 0.0460002697963038,
-          "step": null,
-          "min_qty": 0.0,
-          "min_usd": 0.0,
-          "fee": 0.0,
-          "observed": 1797321325.1696,
-          "continuous": false,
-          "contract": 1.0,
-          "market_id": "",
-          "note": "INDICATIVE RFQ $1k; manual size and execution check required",
-          "rfq_bid": null,
-          "rfq_ask": null,
-          "rfq_at": null,
-          "rfq_issue": "older_than_30s",
-          "rfq_age_at_collection": 60.16960000991821
-        },
-        {
-          "venue": "aster",
-          "symbol": "ERAUSDT",
-          "asset": "ERA",
-          "rate": -0.00209073,
-          "next_at": 1797321600,
-          "interval": null,
-          "mark": 0.04545,
-          "step": 1.0,
-          "min_qty": 1.0,
-          "min_usd": 5.0,
-          "fee": 0.001,
-          "observed": 1797321325.67509,
-          "continuous": false,
-          "contract": 1.0,
-          "market_id": "",
-          "note": "Aster: conservative Group B taker fee",
-          "rfq_bid": null,
-          "rfq_ask": null,
-          "rfq_at": null,
-          "rfq_issue": "",
-          "rfq_age_at_collection": null
-        }
-      ]
-    }
-  },
+  "watch": {},
   "alerts": {
-    "AZTEC:1796716800": {
-      "status": "cancel",
-      "route": {
-        "asset": "AZTEC",
-        "short": "hyperliquid:AZTEC",
-        "long": "aster:AZTECUSDT",
-        "event": 1796716800,
-        "exit_at": 1796716830,
-        "qty": 11466.0,
-        "short_notional": 99.479016,
-        "long_notional": 99.86886000000001,
-        "short_funding": -0.22317383632078078,
-        "long_funding": 1.06468103137032,
-        "income": 1.06468103137032,
-        "expense": 0.22317383632078078,
-        "fees": 0.28904467409999995,
-        "execution": 0.240786000000022,
-        "reserve": 0.199347876,
-        "net_usd": 0.11232864494951725,
-        "net_pct": 0.05634805206026737,
-        "prices": {
-          "short_entry": 0.008676,
-          "short_exit_snapshot": 0.008677,
-          "long_entry": 0.00871,
-          "long_exit_snapshot": 0.00869
-        },
-        "short_rate": -0.0022403276,
-        "long_rate": -0.0106471,
-        "short_next": 1796716800,
-        "long_next": 1796716800,
-        "indicative": false,
-        "short_continuous": false,
-        "long_continuous": false,
-        "short_fee": 0.00045,
-        "long_fee": 0.001
-      },
-      "updated": 1796716235.4383924
-    },
     "NATGAS:1796860800": {
       "status": "exit",
       "route": {
@@ -222,35 +79,36 @@
       "updated": 1796947264.6131945
     }
   },
-  "updated": 1797321326.9611228,
+  "updated": 1797321659.4543836,
   "health": {
     "venues": {
       "variational": {
-        "markets": 581,
-        "timed": 581,
+        "markets": 0,
+        "timed": 0,
         "size_verified": 0,
         "mode": "INDICATIVE_MANUAL_ONLY",
-        "fresh_rfq": 311,
-        "next_funding_utc": "2026-12-15 08:00:00 UTC"
+        "fresh_rfq": 0,
+        "next_funding_utc": null,
+        "error": "no usable rows; check API schema/status"
       },
       "hyperliquid": {
         "markets": 179,
         "timed": 179,
         "size_verified": 179,
-        "next_funding_utc": "2026-12-15 08:00:00 UTC"
+        "next_funding_utc": "2026-12-15 09:00:00 UTC"
       },
       "aster": {
         "markets": 550,
         "timed": 550,
         "size_verified": 550,
-        "next_funding_utc": "2026-12-15 08:00:00 UTC"
+        "next_funding_utc": "2026-12-15 09:00:00 UTC"
       },
       "lighter": {
         "markets": 218,
         "timed": 218,
         "size_verified": 218,
         "mode": "WS",
-        "next_funding_utc": "2026-12-15 08:00:00 UTC"
+        "next_funding_utc": "2026-12-15 09:00:00 UTC"
       },
       "reya": {
         "markets": 36,
@@ -262,7 +120,7 @@
       }
     },
     "candidate_errors": {},
-    "watch_assets": 2,
+    "watch_assets": 0,
     "preliminary_routes": 0,
     "book_count": 0,
     "new_alerts": 0,
