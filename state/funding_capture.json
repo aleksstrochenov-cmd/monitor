@@ -2,45 +2,45 @@
   "version": 1,
   "watch": {
     "LSK": {
-      "observed": 1797367544.4290297,
-      "gross_bound_pct_one_leg": 0.45343199999999995,
+      "observed": 1797367831.0862281,
+      "gross_bound_pct_one_leg": 0.41228700000000007,
       "markets": [
         {
           "venue": "variational",
           "symbol": "LSK-PERP",
           "asset": "LSK",
-          "rate": -0.002277,
+          "rate": -0.002092,
           "next_at": 1797379200,
           "interval": 14400,
-          "mark": 0.1177519135996645,
+          "mark": 0.1179460803651235,
           "step": null,
           "min_qty": 0.0,
           "min_usd": 0.0,
           "fee": 0.0,
-          "observed": 1797367542.960359,
+          "observed": 1797367830.0002346,
           "continuous": false,
           "contract": 1.0,
           "market_id": "",
           "note": "INDICATIVE RFQ $1k; manual size and execution check required",
-          "rfq_bid": 0.1179,
-          "rfq_ask": 0.1184,
-          "rfq_at": 1797367520,
-          "rfq_issue": "fresh",
-          "rfq_age_at_collection": 22.9603590965271
+          "rfq_bid": null,
+          "rfq_ask": null,
+          "rfq_at": null,
+          "rfq_issue": "older_than_30s",
+          "rfq_age_at_collection": 76.00023460388184
         },
         {
           "venue": "aster",
           "symbol": "LSKUSDT",
           "asset": "LSK",
-          "rate": -0.00225732,
+          "rate": -0.00203087,
           "next_at": 1797379200,
           "interval": null,
-          "mark": 0.11817697,
+          "mark": 0.11830747,
           "step": 1.0,
           "min_qty": 1.0,
           "min_usd": 5.0,
           "fee": 0.001,
-          "observed": 1797367544.4223347,
+          "observed": 1797367830.5905085,
           "continuous": false,
           "contract": 1.0,
           "market_id": "",
@@ -54,22 +54,22 @@
       ]
     },
     "ERA": {
-      "observed": 1797367544.4290297,
-      "gross_bound_pct_one_leg": 0.384743,
+      "observed": 1797367831.0862281,
+      "gross_bound_pct_one_leg": 0.387277,
       "markets": [
         {
           "venue": "variational",
           "symbol": "ERA-PERP",
           "asset": "ERA",
-          "rate": -0.001753,
+          "rate": -0.001754,
           "next_at": 1797379200,
           "interval": 14400,
-          "mark": 0.0470698083154831,
+          "mark": 0.0470286276409286,
           "step": null,
           "min_qty": 0.0,
           "min_usd": 0.0,
           "fee": 0.0,
-          "observed": 1797367542.960359,
+          "observed": 1797367830.0002346,
           "continuous": false,
           "contract": 1.0,
           "market_id": "",
@@ -78,21 +78,21 @@
           "rfq_ask": null,
           "rfq_at": null,
           "rfq_issue": "older_than_30s",
-          "rfq_age_at_collection": 47.9603590965271
+          "rfq_age_at_collection": 86.00023460388184
         },
         {
           "venue": "aster",
           "symbol": "ERAUSDT",
           "asset": "ERA",
-          "rate": -0.00209443,
+          "rate": -0.00211877,
           "next_at": 1797379200,
           "interval": null,
-          "mark": 0.04719795,
+          "mark": 0.04712059,
           "step": 1.0,
           "min_qty": 1.0,
           "min_usd": 5.0,
           "fee": 0.001,
-          "observed": 1797367544.4224648,
+          "observed": 1797367830.5906017,
           "continuous": false,
           "contract": 1.0,
           "market_id": "",
@@ -184,7 +184,7 @@
       "updated": 1796947264.6131945
     }
   },
-  "updated": 1797367544.4300516,
+  "updated": 1797367831.0870974,
   "health": {
     "venues": {
       "variational": {
@@ -192,13 +192,8 @@
         "timed": 581,
         "size_verified": 0,
         "mode": "INDICATIVE_MANUAL_ONLY",
-        "fresh_rfq": 277,
+        "fresh_rfq": 0,
         "next_funding_utc": "2026-12-15 21:00:00 UTC"
-      },
-      "reya": {
-        "markets": 0,
-        "error": "RuntimeError: Reya WS handshake HTTP 403: {'status': 403, 'headers': {'server': 'cloudflare', 'content-type': 'text/html', 'cf-ray': 'a6a84b27be720bee-PDX'}, 'markers': ['geographic_restriction_text']}",
-        "mode": "WATCH_ONLY"
       },
       "hyperliquid": {
         "markets": 179,
@@ -206,17 +201,25 @@
         "size_verified": 179,
         "next_funding_utc": "2026-12-15 21:00:00 UTC"
       },
+      "aster": {
+        "markets": 550,
+        "timed": 550,
+        "size_verified": 550,
+        "next_funding_utc": "2026-12-15 21:00:00 UTC"
+      },
+      "reya": {
+        "markets": 36,
+        "timed": 36,
+        "size_verified": 36,
+        "mode": "CLOB",
+        "source": "REST",
+        "next_funding_utc": null
+      },
       "lighter": {
         "markets": 218,
         "timed": 218,
         "size_verified": 218,
         "mode": "WS",
-        "next_funding_utc": "2026-12-15 21:00:00 UTC"
-      },
-      "aster": {
-        "markets": 550,
-        "timed": 550,
-        "size_verified": 550,
         "next_funding_utc": "2026-12-15 21:00:00 UTC"
       }
     },
