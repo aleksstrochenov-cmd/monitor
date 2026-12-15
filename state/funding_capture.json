@@ -2,22 +2,22 @@
   "version": 1,
   "watch": {
     "BIGTIME": {
-      "observed": 1797332728.6184728,
-      "gross_bound_pct_one_leg": 0.28746448999999996,
+      "observed": 1797333043.2660267,
+      "gross_bound_pct_one_leg": 0.25862060000000003,
       "markets": [
         {
           "venue": "variational",
           "symbol": "BIGTIME-PERP",
           "asset": "BIGTIME",
-          "rate": -0.000753,
+          "rate": -0.0009695,
           "next_at": 1797336000,
           "interval": 14400,
-          "mark": 0.004116057019231249,
+          "mark": 0.004053561168153088,
           "step": null,
           "min_qty": 0.0,
           "min_usd": 0.0,
           "fee": 0.0,
-          "observed": 1797332727.1863809,
+          "observed": 1797333042.454296,
           "continuous": false,
           "contract": 1.0,
           "market_id": "",
@@ -26,21 +26,21 @@
           "rfq_ask": null,
           "rfq_at": null,
           "rfq_issue": "older_than_30s",
-          "rfq_age_at_collection": 64.1863808631897
+          "rfq_age_at_collection": 40.45429611206055
         },
         {
           "venue": "hyperliquid",
           "symbol": "BIGTIME",
           "asset": "BIGTIME",
-          "rate": -0.0021216449,
+          "rate": -0.001616706,
           "next_at": 1797336000,
           "interval": 3600,
-          "mark": 0.004047,
+          "mark": 0.004029,
           "step": 1.0,
           "min_qty": 0.0,
           "min_usd": 10.0,
           "fee": 0.00045,
-          "observed": 1797332727.3077612,
+          "observed": 1797333042.4693706,
           "continuous": false,
           "contract": 1.0,
           "market_id": "",
@@ -54,37 +54,37 @@
       ]
     },
     "ERA": {
-      "observed": 1797332728.6184728,
-      "gross_bound_pct_one_leg": 1.9002619999999997,
+      "observed": 1797333043.2660267,
+      "gross_bound_pct_one_leg": 1.900608,
       "markets": [
         {
           "venue": "variational",
           "symbol": "ERA-PERP",
           "asset": "ERA",
-          "rate": -0.009426,
+          "rate": -0.009475,
           "next_at": 1797336000,
           "interval": 14400,
-          "mark": 0.0482554973194166,
+          "mark": 0.0481251092957606,
           "step": null,
           "min_qty": 0.0,
           "min_usd": 0.0,
           "fee": 0.0,
-          "observed": 1797332727.1863809,
+          "observed": 1797333042.454296,
           "continuous": false,
           "contract": 1.0,
           "market_id": "",
           "note": "INDICATIVE RFQ $1k; manual size and execution check required",
-          "rfq_bid": null,
-          "rfq_ask": null,
-          "rfq_at": null,
-          "rfq_issue": "older_than_30s",
-          "rfq_age_at_collection": 103.1863808631897
+          "rfq_bid": 0.04798,
+          "rfq_ask": 0.04818,
+          "rfq_at": 1797333017,
+          "rfq_issue": "fresh",
+          "rfq_age_at_collection": 25.454296112060547
         },
         {
           "venue": "aster",
           "symbol": "ERAUSDT",
           "asset": "ERA",
-          "rate": -0.00957662,
+          "rate": -0.00953108,
           "next_at": 1797336000,
           "interval": null,
           "mark": 0.048,
@@ -92,7 +92,7 @@
           "min_qty": 1.0,
           "min_usd": 5.0,
           "fee": 0.001,
-          "observed": 1797332728.0473497,
+          "observed": 1797333042.9030066,
           "continuous": false,
           "contract": 1.0,
           "market_id": "",
@@ -184,7 +184,7 @@
       "updated": 1796947264.6131945
     }
   },
-  "updated": 1797332728.6194851,
+  "updated": 1797333043.2670205,
   "health": {
     "venues": {
       "variational": {
@@ -192,8 +192,13 @@
         "timed": 581,
         "size_verified": 0,
         "mode": "INDICATIVE_MANUAL_ONLY",
-        "fresh_rfq": 0,
+        "fresh_rfq": 308,
         "next_funding_utc": "2026-12-15 12:00:00 UTC"
+      },
+      "reya": {
+        "markets": 0,
+        "error": "RuntimeError: Reya WS handshake HTTP 403: {'status': 403, 'headers': {'server': 'cloudflare', 'content-type': 'text/html', 'cf-ray': 'a6a500db39e753d9-PDX'}, 'markers': ['geographic_restriction_text']}",
+        "mode": "WATCH_ONLY"
       },
       "hyperliquid": {
         "markets": 179,
@@ -213,14 +218,6 @@
         "size_verified": 218,
         "mode": "WS",
         "next_funding_utc": "2026-12-15 12:00:00 UTC"
-      },
-      "reya": {
-        "markets": 36,
-        "timed": 36,
-        "size_verified": 36,
-        "mode": "CLOB",
-        "source": "REST",
-        "next_funding_utc": null
       }
     },
     "candidate_errors": {},
