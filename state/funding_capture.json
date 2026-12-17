@@ -2,8 +2,8 @@
   "version": 1,
   "watch": {
     "NOT": {
-      "observed": 1797504641.2897944,
-      "gross_bound_pct_one_leg": 0.337282,
+      "observed": 1797504927.9879665,
+      "gross_bound_pct_one_leg": 0.340211,
       "markets": [
         {
           "venue": "variational",
@@ -12,35 +12,35 @@
           "rate": -0.001536,
           "next_at": 1797508800,
           "interval": 14400,
-          "mark": 0.0003327622463199853,
+          "mark": 0.0003327122970185262,
           "step": null,
           "min_qty": 0.0,
           "min_usd": 0.0,
           "fee": 0.0,
-          "observed": 1797504640.2631278,
+          "observed": 1797504926.0326283,
           "continuous": false,
           "contract": 1.0,
           "market_id": "",
           "note": "INDICATIVE RFQ $1k; manual size and execution check required",
-          "rfq_bid": 0.0003294,
-          "rfq_ask": 0.0003303,
-          "rfq_at": 1797504616,
-          "rfq_issue": "fresh",
-          "rfq_age_at_collection": 24.26312780380249
+          "rfq_bid": null,
+          "rfq_ask": null,
+          "rfq_at": null,
+          "rfq_issue": "older_than_30s",
+          "rfq_age_at_collection": 82.03262829780579
         },
         {
           "venue": "hyperliquid",
           "symbol": "NOT",
           "asset": "NOT",
-          "rate": -0.001056926,
+          "rate": -0.0010390845,
           "next_at": 1797505200,
           "interval": 3600,
-          "mark": 0.00033,
+          "mark": 0.000331,
           "step": 1.0,
           "min_qty": 0.0,
           "min_usd": 10.0,
           "fee": 0.00045,
-          "observed": 1797504640.3355384,
+          "observed": 1797504926.1680076,
           "continuous": false,
           "contract": 1.0,
           "market_id": "",
@@ -55,15 +55,15 @@
           "venue": "aster",
           "symbol": "NOTUSDT",
           "asset": "NOT",
-          "rate": -0.00183682,
+          "rate": -0.00186611,
           "next_at": 1797508800,
           "interval": null,
-          "mark": 0.00033098,
+          "mark": 0.00033235,
           "step": 1.0,
           "min_qty": 1.0,
           "min_usd": 5.0,
           "fee": 0.001,
-          "observed": 1797504640.8843956,
+          "observed": 1797504926.9691277,
           "continuous": false,
           "contract": 1.0,
           "market_id": "",
@@ -77,22 +77,22 @@
       ]
     },
     "BARD": {
-      "observed": 1797504641.2897944,
-      "gross_bound_pct_one_leg": 0.369307,
+      "observed": 1797504927.9879665,
+      "gross_bound_pct_one_leg": 0.367605,
       "markets": [
         {
           "venue": "variational",
           "symbol": "BARD-PERP",
           "asset": "BARD",
-          "rate": -0.001776,
+          "rate": -0.001759,
           "next_at": 1797505200,
           "interval": 3600,
-          "mark": 0.0777860471621305,
+          "mark": 0.0778959356253403,
           "step": null,
           "min_qty": 0.0,
           "min_usd": 0.0,
           "fee": 0.0,
-          "observed": 1797504640.2631278,
+          "observed": 1797504926.0326283,
           "continuous": false,
           "contract": 1.0,
           "market_id": "",
@@ -101,21 +101,21 @@
           "rfq_ask": null,
           "rfq_at": null,
           "rfq_issue": "older_than_30s",
-          "rfq_age_at_collection": 33.26312780380249
+          "rfq_age_at_collection": 103.03262829780579
         },
         {
           "venue": "aster",
           "symbol": "BARDUSDT",
           "asset": "BARD",
-          "rate": -0.00191707,
+          "rate": -0.00191705,
           "next_at": 1797505200,
           "interval": null,
-          "mark": 0.07799993,
+          "mark": 0.07843282,
           "step": 1.0,
           "min_qty": 1.0,
           "min_usd": 5.0,
           "fee": 0.001,
-          "observed": 1797504640.8888369,
+          "observed": 1797504926.9734654,
           "continuous": false,
           "contract": 1.0,
           "market_id": "",
@@ -245,7 +245,7 @@
       "updated": 1797494130.2617533
     }
   },
-  "updated": 1797504641.291366,
+  "updated": 1797504927.9898365,
   "health": {
     "venues": {
       "variational": {
@@ -253,7 +253,7 @@
         "timed": 581,
         "size_verified": 0,
         "mode": "INDICATIVE_MANUAL_ONLY",
-        "fresh_rfq": 280,
+        "fresh_rfq": 0,
         "next_funding_utc": "2026-12-17 11:00:00 UTC"
       },
       "hyperliquid": {
@@ -268,6 +268,13 @@
         "size_verified": 548,
         "next_funding_utc": "2026-12-17 11:00:00 UTC"
       },
+      "lighter": {
+        "markets": 216,
+        "timed": 216,
+        "size_verified": 216,
+        "mode": "WS",
+        "next_funding_utc": "2026-12-17 11:00:00 UTC"
+      },
       "reya": {
         "markets": 41,
         "timed": 41,
@@ -275,13 +282,6 @@
         "mode": "CLOB",
         "source": "REST",
         "next_funding_utc": null
-      },
-      "lighter": {
-        "markets": 216,
-        "timed": 216,
-        "size_verified": 216,
-        "mode": "WS",
-        "next_funding_utc": "2026-12-17 11:00:00 UTC"
       }
     },
     "candidate_errors": {},
