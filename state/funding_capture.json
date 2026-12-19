@@ -1,23 +1,23 @@
 {
   "version": 1,
   "watch": {
-    "BARD": {
-      "observed": 1797656731.9524791,
-      "gross_bound_pct_one_leg": 0.302607,
+    "O": {
+      "observed": 1797657050.904311,
+      "gross_bound_pct_one_leg": 1.1088339999999999,
       "markets": [
         {
           "venue": "variational",
-          "symbol": "BARD-PERP",
-          "asset": "BARD",
-          "rate": -0.001512,
+          "symbol": "O-PERP",
+          "asset": "O",
+          "rate": -0.004998,
           "next_at": 1797660000,
           "interval": 3600,
-          "mark": 0.0805224264650775,
+          "mark": 0.637144441724167,
           "step": null,
           "min_qty": 0.0,
           "min_usd": 0.0,
           "fee": 0.0,
-          "observed": 1797656730.385062,
+          "observed": 1797657050.034436,
           "continuous": false,
           "contract": 1.0,
           "market_id": "",
@@ -26,21 +26,21 @@
           "rfq_ask": null,
           "rfq_at": null,
           "rfq_issue": "older_than_30s",
-          "rfq_age_at_collection": 56.38506197929382
+          "rfq_age_at_collection": 42.034435987472534
         },
         {
           "venue": "aster",
-          "symbol": "BARDUSDT",
-          "asset": "BARD",
-          "rate": -0.00151407,
+          "symbol": "OUSDT",
+          "asset": "O",
+          "rate": -0.00609034,
           "next_at": 1797660000,
           "interval": null,
-          "mark": 0.08055,
+          "mark": 0.6367,
           "step": 1.0,
           "min_qty": 1.0,
           "min_usd": 5.0,
           "fee": 0.001,
-          "observed": 1797656730.9728787,
+          "observed": 1797657050.6585805,
           "continuous": false,
           "contract": 1.0,
           "market_id": "",
@@ -53,23 +53,23 @@
         }
       ]
     },
-    "O": {
-      "observed": 1797656731.9524791,
-      "gross_bound_pct_one_leg": 1.149652,
+    "BARD": {
+      "observed": 1797657050.904311,
+      "gross_bound_pct_one_leg": 0.303571,
       "markets": [
         {
           "venue": "variational",
-          "symbol": "O-PERP",
-          "asset": "O",
-          "rate": -0.004992,
+          "symbol": "BARD-PERP",
+          "asset": "BARD",
+          "rate": -0.001509,
           "next_at": 1797660000,
           "interval": 3600,
-          "mark": 0.62999955032152,
+          "mark": 0.0798978730207901,
           "step": null,
           "min_qty": 0.0,
           "min_usd": 0.0,
           "fee": 0.0,
-          "observed": 1797656730.385062,
+          "observed": 1797657050.034436,
           "continuous": false,
           "contract": 1.0,
           "market_id": "",
@@ -78,21 +78,21 @@
           "rfq_ask": null,
           "rfq_at": null,
           "rfq_issue": "older_than_30s",
-          "rfq_age_at_collection": 44.38506197929382
+          "rfq_age_at_collection": 42.034435987472534
         },
         {
           "venue": "aster",
-          "symbol": "OUSDT",
-          "asset": "O",
-          "rate": -0.00650452,
+          "symbol": "BARDUSDT",
+          "asset": "BARD",
+          "rate": -0.00152671,
           "next_at": 1797660000,
           "interval": null,
-          "mark": 0.63422264,
+          "mark": 0.08016,
           "step": 1.0,
           "min_qty": 1.0,
           "min_usd": 5.0,
           "fee": 0.001,
-          "observed": 1797656730.9692721,
+          "observed": 1797657050.6617932,
           "continuous": false,
           "contract": 1.0,
           "market_id": "",
@@ -184,7 +184,7 @@
       "updated": 1797494130.2617533
     }
   },
-  "updated": 1797656731.953765,
+  "updated": 1797657050.9052908,
   "health": {
     "venues": {
       "variational": {
@@ -192,7 +192,7 @@
         "timed": 581,
         "size_verified": 0,
         "mode": "INDICATIVE_MANUAL_ONLY",
-        "fresh_rfq": 0,
+        "fresh_rfq": 383,
         "next_funding_utc": "2026-12-19 06:00:00 UTC"
       },
       "hyperliquid": {
@@ -200,6 +200,11 @@
         "timed": 178,
         "size_verified": 178,
         "next_funding_utc": "2026-12-19 06:00:00 UTC"
+      },
+      "reya": {
+        "markets": 0,
+        "error": "RuntimeError: Reya WS handshake HTTP 403: {'status': 403, 'headers': {'server': 'cloudflare', 'content-type': 'text/html', 'cf-ray': 'a6c3e7334c018736-PDX'}, 'markers': ['geographic_restriction_text']}",
+        "mode": "WATCH_ONLY"
       },
       "aster": {
         "markets": 548,
@@ -213,14 +218,6 @@
         "size_verified": 216,
         "mode": "WS",
         "next_funding_utc": "2026-12-19 06:00:00 UTC"
-      },
-      "reya": {
-        "markets": 41,
-        "timed": 41,
-        "size_verified": 41,
-        "mode": "CLOB",
-        "source": "REST",
-        "next_funding_utc": null
       }
     },
     "candidate_errors": {},
