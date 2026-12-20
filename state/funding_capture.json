@@ -1,6 +1,111 @@
 {
   "version": 1,
-  "watch": {},
+  "watch": {
+    "O": {
+      "observed": 1797775529.894475,
+      "gross_bound_pct_one_leg": 0.8716510000000001,
+      "markets": [
+        {
+          "venue": "variational",
+          "symbol": "O-PERP",
+          "asset": "O",
+          "rate": -0.004072,
+          "next_at": 1797778800,
+          "interval": 3600,
+          "mark": 0.4379543807929648,
+          "step": null,
+          "min_qty": 0.0,
+          "min_usd": 0.0,
+          "fee": 0.0,
+          "observed": 1797775528.78354,
+          "continuous": false,
+          "contract": 1.0,
+          "market_id": "",
+          "note": "INDICATIVE RFQ $1k; manual size and execution check required",
+          "rfq_bid": null,
+          "rfq_ask": null,
+          "rfq_at": null,
+          "rfq_issue": "older_than_30s",
+          "rfq_age_at_collection": 78.78354001045227
+        },
+        {
+          "venue": "aster",
+          "symbol": "OUSDT",
+          "asset": "O",
+          "rate": -0.00464451,
+          "next_at": 1797778800,
+          "interval": null,
+          "mark": 0.4366,
+          "step": 1.0,
+          "min_qty": 1.0,
+          "min_usd": 5.0,
+          "fee": 0.001,
+          "observed": 1797775529.014248,
+          "continuous": false,
+          "contract": 1.0,
+          "market_id": "",
+          "note": "Aster: conservative Group B taker fee",
+          "rfq_bid": null,
+          "rfq_ask": null,
+          "rfq_at": null,
+          "rfq_issue": "",
+          "rfq_age_at_collection": null
+        }
+      ]
+    },
+    "BARD": {
+      "observed": 1797775529.894475,
+      "gross_bound_pct_one_leg": 0.314058,
+      "markets": [
+        {
+          "venue": "variational",
+          "symbol": "BARD-PERP",
+          "asset": "BARD",
+          "rate": -0.001516,
+          "next_at": 1797778800,
+          "interval": 3600,
+          "mark": 0.0871511729582532,
+          "step": null,
+          "min_qty": 0.0,
+          "min_usd": 0.0,
+          "fee": 0.0,
+          "observed": 1797775528.78354,
+          "continuous": false,
+          "contract": 1.0,
+          "market_id": "",
+          "note": "INDICATIVE RFQ $1k; manual size and execution check required",
+          "rfq_bid": null,
+          "rfq_ask": null,
+          "rfq_at": null,
+          "rfq_issue": "older_than_30s",
+          "rfq_age_at_collection": 82.78354001045227
+        },
+        {
+          "venue": "aster",
+          "symbol": "BARDUSDT",
+          "asset": "BARD",
+          "rate": -0.00162458,
+          "next_at": 1797778800,
+          "interval": null,
+          "mark": 0.08718303,
+          "step": 1.0,
+          "min_qty": 1.0,
+          "min_usd": 5.0,
+          "fee": 0.001,
+          "observed": 1797775529.0168982,
+          "continuous": false,
+          "contract": 1.0,
+          "market_id": "",
+          "note": "Aster: conservative Group B taker fee",
+          "rfq_bid": null,
+          "rfq_ask": null,
+          "rfq_at": null,
+          "rfq_issue": "",
+          "rfq_age_at_collection": null
+        }
+      ]
+    }
+  },
   "alerts": {
     "NOT:1797480000": {
       "status": "exit",
@@ -79,34 +184,27 @@
       "updated": 1797494130.2617533
     }
   },
-  "updated": 1797775258.8227289,
+  "updated": 1797775529.8953564,
   "health": {
     "venues": {
-      "variational": {
-        "markets": 577,
-        "timed": 577,
-        "size_verified": 0,
-        "mode": "INDICATIVE_MANUAL_ONLY",
-        "fresh_rfq": 38,
-        "next_funding_utc": "2026-12-20 16:00:00 UTC"
-      },
-      "aster": {
-        "markets": 548,
-        "timed": 548,
-        "size_verified": 548,
-        "next_funding_utc": "2026-12-20 15:00:00 UTC"
-      },
       "hyperliquid": {
         "markets": 178,
         "timed": 178,
         "size_verified": 178,
         "next_funding_utc": "2026-12-20 15:00:00 UTC"
       },
-      "lighter": {
-        "markets": 216,
-        "timed": 216,
-        "size_verified": 216,
-        "mode": "WS",
+      "variational": {
+        "markets": 581,
+        "timed": 581,
+        "size_verified": 0,
+        "mode": "INDICATIVE_MANUAL_ONLY",
+        "fresh_rfq": 0,
+        "next_funding_utc": "2026-12-20 15:00:00 UTC"
+      },
+      "aster": {
+        "markets": 548,
+        "timed": 548,
+        "size_verified": 548,
         "next_funding_utc": "2026-12-20 15:00:00 UTC"
       },
       "reya": {
@@ -116,10 +214,17 @@
         "mode": "CLOB",
         "source": "REST",
         "next_funding_utc": null
+      },
+      "lighter": {
+        "markets": 216,
+        "timed": 216,
+        "size_verified": 216,
+        "mode": "WS",
+        "next_funding_utc": "2026-12-20 15:00:00 UTC"
       }
     },
     "candidate_errors": {},
-    "watch_assets": 0,
+    "watch_assets": 2,
     "preliminary_routes": 0,
     "book_count": 0,
     "new_alerts": 0,
