@@ -1,23 +1,23 @@
 {
   "version": 1,
   "watch": {
-    "LUNA2": {
-      "observed": 1797793261.2184591,
-      "gross_bound_pct_one_leg": 0.436072,
+    "O": {
+      "observed": 1797793541.82237,
+      "gross_bound_pct_one_leg": 0.881853,
       "markets": [
         {
           "venue": "variational",
-          "symbol": "LUNA2-PERP",
-          "asset": "LUNA2",
-          "rate": -0.001941,
-          "next_at": 1797811200,
-          "interval": 28800,
-          "mark": 0.03186976270068507,
+          "symbol": "O-PERP",
+          "asset": "O",
+          "rate": -0.004085,
+          "next_at": 1797796800,
+          "interval": 3600,
+          "mark": 0.4056424170651637,
           "step": null,
           "min_qty": 0.0,
           "min_usd": 0.0,
           "fee": 0.0,
-          "observed": 1797793260.2388768,
+          "observed": 1797793540.6882265,
           "continuous": false,
           "contract": 1.0,
           "market_id": "",
@@ -26,21 +26,73 @@
           "rfq_ask": null,
           "rfq_at": null,
           "rfq_issue": "older_than_30s",
-          "rfq_age_at_collection": 33.238876819610596
+          "rfq_age_at_collection": 49.68822646141052
+        },
+        {
+          "venue": "aster",
+          "symbol": "OUSDT",
+          "asset": "O",
+          "rate": -0.00473353,
+          "next_at": 1797796800,
+          "interval": null,
+          "mark": 0.40647413,
+          "step": 1.0,
+          "min_qty": 1.0,
+          "min_usd": 5.0,
+          "fee": 0.001,
+          "observed": 1797793540.974855,
+          "continuous": false,
+          "contract": 1.0,
+          "market_id": "",
+          "note": "Aster: conservative Group B taker fee",
+          "rfq_bid": null,
+          "rfq_ask": null,
+          "rfq_at": null,
+          "rfq_issue": "",
+          "rfq_age_at_collection": null
+        }
+      ]
+    },
+    "LUNA2": {
+      "observed": 1797793541.82237,
+      "gross_bound_pct_one_leg": 0.42767299999999997,
+      "markets": [
+        {
+          "venue": "variational",
+          "symbol": "LUNA2-PERP",
+          "asset": "LUNA2",
+          "rate": -0.001924,
+          "next_at": 1797811200,
+          "interval": 28800,
+          "mark": 0.03205464530023435,
+          "step": null,
+          "min_qty": 0.0,
+          "min_usd": 0.0,
+          "fee": 0.0,
+          "observed": 1797793540.6882265,
+          "continuous": false,
+          "contract": 1.0,
+          "market_id": "",
+          "note": "INDICATIVE RFQ $1k; manual size and execution check required",
+          "rfq_bid": null,
+          "rfq_ask": null,
+          "rfq_at": null,
+          "rfq_issue": "older_than_30s",
+          "rfq_age_at_collection": 53.68822646141052
         },
         {
           "venue": "aster",
           "symbol": "LUNA2USDT",
           "asset": "LUNA2",
-          "rate": -0.00241972,
+          "rate": -0.00235273,
           "next_at": 1797796800,
           "interval": null,
-          "mark": 0.03196,
+          "mark": 0.03256361,
           "step": 1.0,
           "min_qty": 1.0,
           "min_usd": 5.0,
           "fee": 0.001,
-          "observed": 1797793260.5426345,
+          "observed": 1797793540.975088,
           "continuous": false,
           "contract": 1.0,
           "market_id": "",
@@ -132,21 +184,20 @@
       "updated": 1797494130.2617533
     }
   },
-  "updated": 1797793261.21972,
+  "updated": 1797793541.8233886,
   "health": {
     "venues": {
+      "reya": {
+        "markets": 0,
+        "error": "RuntimeError: Reya WS handshake HTTP 403: {'status': 403, 'headers': {'server': 'cloudflare', 'content-type': 'text/html', 'cf-ray': 'a6d0eb7cfee83c60-IAD'}, 'markers': ['geographic_restriction_text']}",
+        "mode": "WATCH_ONLY"
+      },
       "variational": {
-        "markets": 578,
-        "timed": 578,
+        "markets": 581,
+        "timed": 581,
         "size_verified": 0,
         "mode": "INDICATIVE_MANUAL_ONLY",
-        "fresh_rfq": 398,
-        "next_funding_utc": "2026-12-20 20:00:00 UTC"
-      },
-      "hyperliquid": {
-        "markets": 178,
-        "timed": 178,
-        "size_verified": 178,
+        "fresh_rfq": 0,
         "next_funding_utc": "2026-12-20 20:00:00 UTC"
       },
       "aster": {
@@ -155,13 +206,11 @@
         "size_verified": 548,
         "next_funding_utc": "2026-12-20 20:00:00 UTC"
       },
-      "reya": {
-        "markets": 41,
-        "timed": 41,
-        "size_verified": 41,
-        "mode": "CLOB",
-        "source": "REST",
-        "next_funding_utc": null
+      "hyperliquid": {
+        "markets": 178,
+        "timed": 178,
+        "size_verified": 178,
+        "next_funding_utc": "2026-12-20 20:00:00 UTC"
       },
       "lighter": {
         "markets": 216,
@@ -172,7 +221,7 @@
       }
     },
     "candidate_errors": {},
-    "watch_assets": 1,
+    "watch_assets": 2,
     "preliminary_routes": 0,
     "book_count": 0,
     "new_alerts": 0,
