@@ -2,22 +2,22 @@
   "version": 1,
   "watch": {
     "INIT": {
-      "observed": 1797854467.180557,
-      "gross_bound_pct_one_leg": 0.49242827,
+      "observed": 1797854731.0001216,
+      "gross_bound_pct_one_leg": 0.42996529,
       "markets": [
         {
           "venue": "hyperliquid",
           "symbol": "INIT",
           "asset": "INIT",
-          "rate": -0.0037983927,
+          "rate": -0.0032064429,
           "next_at": 1797858000,
           "interval": 3600,
-          "mark": 0.24567,
+          "mark": 0.23869,
           "step": 1.0,
           "min_qty": 0.0,
           "min_usd": 10.0,
           "fee": 0.00045,
-          "observed": 1797854466.3601267,
+          "observed": 1797854730.2948313,
           "continuous": false,
           "contract": 1.0,
           "market_id": "",
@@ -32,19 +32,71 @@
           "venue": "aster",
           "symbol": "INITUSDT",
           "asset": "INIT",
-          "rate": -0.00112589,
+          "rate": -0.00109321,
           "next_at": 1797868800,
           "interval": null,
-          "mark": 0.24354814,
+          "mark": 0.23846351,
           "step": 1.0,
           "min_qty": 1.0,
           "min_usd": 5.0,
           "fee": 0.001,
-          "observed": 1797854466.7202148,
+          "observed": 1797854730.6605475,
           "continuous": false,
           "contract": 1.0,
           "market_id": "",
           "note": "Aster: conservative Group B taker fee",
+          "rfq_bid": null,
+          "rfq_ask": null,
+          "rfq_at": null,
+          "rfq_issue": "",
+          "rfq_age_at_collection": null
+        }
+      ]
+    },
+    "ANSEM": {
+      "observed": 1797854731.0001216,
+      "gross_bound_pct_one_leg": 0.26009499999999997,
+      "markets": [
+        {
+          "venue": "aster",
+          "symbol": "ANSEMUSDT",
+          "asset": "ANSEM",
+          "rate": 0.00099195,
+          "next_at": 1797858000,
+          "interval": null,
+          "mark": 0.01796352,
+          "step": 1.0,
+          "min_qty": 1.0,
+          "min_usd": 5.0,
+          "fee": 0.001,
+          "observed": 1797854730.6600597,
+          "continuous": false,
+          "contract": 1.0,
+          "market_id": "",
+          "note": "Aster: conservative Group B taker fee",
+          "rfq_bid": null,
+          "rfq_ask": null,
+          "rfq_at": null,
+          "rfq_issue": "",
+          "rfq_age_at_collection": null
+        },
+        {
+          "venue": "lighter",
+          "symbol": "ANSEM",
+          "asset": "ANSEM",
+          "rate": 0.001609,
+          "next_at": 1797858000,
+          "interval": 3600,
+          "mark": 0.01756,
+          "step": 0.1,
+          "min_qty": 40.0,
+          "min_usd": 10.0,
+          "fee": 0.0,
+          "observed": 1797854730.9957418,
+          "continuous": false,
+          "contract": 1.0,
+          "market_id": "219",
+          "note": "WS market_stats readonly",
           "rfq_bid": null,
           "rfq_ask": null,
           "rfq_at": null,
@@ -132,7 +184,7 @@
       "updated": 1797494130.2617533
     }
   },
-  "updated": 1797854467.1822295,
+  "updated": 1797854731.002915,
   "health": {
     "venues": {
       "variational": {
@@ -140,7 +192,7 @@
         "timed": 284,
         "size_verified": 0,
         "mode": "INDICATIVE_MANUAL_ONLY",
-        "fresh_rfq": 1,
+        "fresh_rfq": 0,
         "next_funding_utc": "2026-12-21 16:00:00 UTC"
       },
       "hyperliquid": {
@@ -155,13 +207,6 @@
         "size_verified": 548,
         "next_funding_utc": "2026-12-21 13:00:00 UTC"
       },
-      "lighter": {
-        "markets": 216,
-        "timed": 216,
-        "size_verified": 216,
-        "mode": "WS",
-        "next_funding_utc": "2026-12-21 13:00:00 UTC"
-      },
       "reya": {
         "markets": 41,
         "timed": 41,
@@ -169,10 +214,17 @@
         "mode": "CLOB",
         "source": "REST",
         "next_funding_utc": null
+      },
+      "lighter": {
+        "markets": 216,
+        "timed": 216,
+        "size_verified": 216,
+        "mode": "WS",
+        "next_funding_utc": "2026-12-21 13:00:00 UTC"
       }
     },
     "candidate_errors": {},
-    "watch_assets": 1,
+    "watch_assets": 2,
     "preliminary_routes": 0,
     "book_count": 0,
     "new_alerts": 0,
