@@ -1,23 +1,23 @@
 {
   "version": 1,
   "watch": {
-    "RARE": {
-      "observed": 1797828640.468845,
-      "gross_bound_pct_one_leg": 0.28560800000000003,
+    "O": {
+      "observed": 1797828944.0351846,
+      "gross_bound_pct_one_leg": 0.738266,
       "markets": [
         {
           "venue": "variational",
-          "symbol": "RARE-PERP",
-          "asset": "RARE",
-          "rate": -0.0005023,
-          "next_at": 1797840000,
-          "interval": 14400,
-          "mark": 0.00967764502476002,
+          "symbol": "O-PERP",
+          "asset": "O",
+          "rate": -0.003634,
+          "next_at": 1797829200,
+          "interval": 3600,
+          "mark": 0.4286863578898977,
           "step": null,
           "min_qty": 0.0,
           "min_usd": 0.0,
           "fee": 0.0,
-          "observed": 1797828638.8142474,
+          "observed": 1797828943.1931765,
           "continuous": false,
           "contract": 1.0,
           "market_id": "",
@@ -26,21 +26,21 @@
           "rfq_ask": null,
           "rfq_at": null,
           "rfq_issue": "older_than_30s",
-          "rfq_age_at_collection": 92.81424736976624
+          "rfq_age_at_collection": 51.19317650794983
         },
         {
           "venue": "aster",
-          "symbol": "RAREUSDT",
-          "asset": "RARE",
-          "rate": -0.00235378,
-          "next_at": 1797840000,
+          "symbol": "OUSDT",
+          "asset": "O",
+          "rate": -0.00374866,
+          "next_at": 1797829200,
           "interval": null,
-          "mark": 0.00968422,
+          "mark": 0.4282,
           "step": 1.0,
           "min_qty": 1.0,
           "min_usd": 5.0,
           "fee": 0.001,
-          "observed": 1797828639.2751524,
+          "observed": 1797828943.9594216,
           "continuous": false,
           "contract": 1.0,
           "market_id": "",
@@ -53,23 +53,23 @@
         }
       ]
     },
-    "O": {
-      "observed": 1797828640.468845,
-      "gross_bound_pct_one_leg": 0.733569,
+    "RARE": {
+      "observed": 1797828944.0351846,
+      "gross_bound_pct_one_leg": 0.269449,
       "markets": [
         {
           "venue": "variational",
-          "symbol": "O-PERP",
-          "asset": "O",
-          "rate": -0.003625,
-          "next_at": 1797829200,
-          "interval": 3600,
-          "mark": 0.4267418211981752,
+          "symbol": "RARE-PERP",
+          "asset": "RARE",
+          "rate": -0.0004548,
+          "next_at": 1797840000,
+          "interval": 14400,
+          "mark": 0.00965556182947487,
           "step": null,
           "min_qty": 0.0,
           "min_usd": 0.0,
           "fee": 0.0,
-          "observed": 1797828638.8142474,
+          "observed": 1797828943.1931765,
           "continuous": false,
           "contract": 1.0,
           "market_id": "",
@@ -78,21 +78,21 @@
           "rfq_ask": null,
           "rfq_at": null,
           "rfq_issue": "older_than_30s",
-          "rfq_age_at_collection": 63.814247369766235
+          "rfq_age_at_collection": 80.19317650794983
         },
         {
           "venue": "aster",
-          "symbol": "OUSDT",
-          "asset": "O",
-          "rate": -0.00371069,
-          "next_at": 1797829200,
+          "symbol": "RAREUSDT",
+          "asset": "RARE",
+          "rate": -0.00223969,
+          "next_at": 1797840000,
           "interval": null,
-          "mark": 0.42705097,
+          "mark": 0.00970139,
           "step": 1.0,
           "min_qty": 1.0,
           "min_usd": 5.0,
           "fee": 0.001,
-          "observed": 1797828639.2738805,
+          "observed": 1797828943.960621,
           "continuous": false,
           "contract": 1.0,
           "market_id": "",
@@ -184,7 +184,7 @@
       "updated": 1797494130.2617533
     }
   },
-  "updated": 1797828640.4701712,
+  "updated": 1797828944.0362031,
   "health": {
     "venues": {
       "variational": {
@@ -194,6 +194,11 @@
         "mode": "INDICATIVE_MANUAL_ONLY",
         "fresh_rfq": 0,
         "next_funding_utc": "2026-12-21 05:00:00 UTC"
+      },
+      "reya": {
+        "markets": 0,
+        "error": "RuntimeError: Reya WS handshake HTTP 403: {'status': 403, 'headers': {'server': 'cloudflare', 'content-type': 'text/html', 'cf-ray': 'a6d44bcf480d6e10-PDX'}, 'markers': ['geographic_restriction_text']}",
+        "mode": "WATCH_ONLY"
       },
       "hyperliquid": {
         "markets": 178,
@@ -213,14 +218,6 @@
         "size_verified": 216,
         "mode": "WS",
         "next_funding_utc": "2026-12-21 05:00:00 UTC"
-      },
-      "reya": {
-        "markets": 41,
-        "timed": 41,
-        "size_verified": 41,
-        "mode": "CLOB",
-        "source": "REST",
-        "next_funding_utc": null
       }
     },
     "candidate_errors": {},
