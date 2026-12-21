@@ -2,45 +2,97 @@
   "version": 1,
   "watch": {
     "SQQQ": {
-      "observed": 1797885639.0400944,
-      "gross_bound_pct_one_leg": 0.26298600000000005,
+      "observed": 1797885940.3213394,
+      "gross_bound_pct_one_leg": 0.262622,
       "markets": [
         {
           "venue": "variational",
           "symbol": "SQQQ-PERP",
           "asset": "SQQQ",
-          "rate": -0.001435,
+          "rate": -0.001433,
           "next_at": 1797897600,
           "interval": 28800,
-          "mark": 39.48321601111106,
+          "mark": 39.43325622873587,
           "step": null,
           "min_qty": 0.0,
           "min_usd": 0.0,
           "fee": 0.0,
-          "observed": 1797885637.3442736,
+          "observed": 1797885939.3859441,
           "continuous": false,
           "contract": 1.0,
           "market_id": "",
           "note": "INDICATIVE RFQ $1k; manual size and execution check required",
           "rfq_bid": 39.4456,
           "rfq_ask": 39.4709,
-          "rfq_at": 1797885610,
+          "rfq_at": 1797885921,
           "rfq_issue": "fresh",
-          "rfq_age_at_collection": 27.344273567199707
+          "rfq_age_at_collection": 18.3859441280365
         },
         {
           "venue": "aster",
           "symbol": "SQQQUSDT",
           "asset": "SQQQ",
-          "rate": -0.00119486,
+          "rate": -0.00119322,
           "next_at": 1797897600,
           "interval": null,
-          "mark": 39.47884469,
+          "mark": 39.49043809,
           "step": 0.01,
           "min_qty": 0.01,
           "min_usd": 5.0,
           "fee": 0.001,
-          "observed": 1797885638.1624336,
+          "observed": 1797885939.9463646,
+          "continuous": false,
+          "contract": 1.0,
+          "market_id": "",
+          "note": "Aster: conservative Group B taker fee",
+          "rfq_bid": null,
+          "rfq_ask": null,
+          "rfq_at": null,
+          "rfq_issue": "",
+          "rfq_age_at_collection": null
+        }
+      ]
+    },
+    "HUMA": {
+      "observed": 1797885940.3213394,
+      "gross_bound_pct_one_leg": 0.24407800000000002,
+      "markets": [
+        {
+          "venue": "variational",
+          "symbol": "HUMA-PERP",
+          "asset": "HUMA",
+          "rate": -0.001048,
+          "next_at": 1797897600,
+          "interval": 14400,
+          "mark": 0.00496949955285995,
+          "step": null,
+          "min_qty": 0.0,
+          "min_usd": 0.0,
+          "fee": 0.0,
+          "observed": 1797885939.3859441,
+          "continuous": false,
+          "contract": 1.0,
+          "market_id": "",
+          "note": "INDICATIVE RFQ $1k; manual size and execution check required",
+          "rfq_bid": null,
+          "rfq_ask": null,
+          "rfq_at": null,
+          "rfq_issue": "older_than_30s",
+          "rfq_age_at_collection": 65.3859441280365
+        },
+        {
+          "venue": "aster",
+          "symbol": "HUMAUSDT",
+          "asset": "HUMA",
+          "rate": -0.00139278,
+          "next_at": 1797897600,
+          "interval": null,
+          "mark": 0.004993,
+          "step": 1.0,
+          "min_qty": 1.0,
+          "min_usd": 5.0,
+          "fee": 0.001,
+          "observed": 1797885939.9466734,
           "continuous": false,
           "contract": 1.0,
           "market_id": "",
@@ -132,7 +184,7 @@
       "updated": 1797494130.2617533
     }
   },
-  "updated": 1797885639.0414717,
+  "updated": 1797885940.32285,
   "health": {
     "venues": {
       "variational": {
@@ -140,7 +192,7 @@
         "timed": 581,
         "size_verified": 0,
         "mode": "INDICATIVE_MANUAL_ONLY",
-        "fresh_rfq": 298,
+        "fresh_rfq": 271,
         "next_funding_utc": "2026-12-21 21:00:00 UTC"
       },
       "hyperliquid": {
@@ -155,13 +207,6 @@
         "size_verified": 548,
         "next_funding_utc": "2026-12-21 21:00:00 UTC"
       },
-      "lighter": {
-        "markets": 216,
-        "timed": 216,
-        "size_verified": 216,
-        "mode": "WS",
-        "next_funding_utc": "2026-12-21 21:00:00 UTC"
-      },
       "reya": {
         "markets": 41,
         "timed": 41,
@@ -169,10 +214,17 @@
         "mode": "CLOB",
         "source": "REST",
         "next_funding_utc": null
+      },
+      "lighter": {
+        "markets": 216,
+        "timed": 216,
+        "size_verified": 216,
+        "mode": "WS",
+        "next_funding_utc": "2026-12-21 21:00:00 UTC"
       }
     },
     "candidate_errors": {},
-    "watch_assets": 1,
+    "watch_assets": 2,
     "preliminary_routes": 0,
     "book_count": 0,
     "new_alerts": 0,
