@@ -2,22 +2,22 @@
   "version": 1,
   "watch": {
     "INIT": {
-      "observed": 1798047940.7313325,
-      "gross_bound_pct_one_leg": 0.6756,
+      "observed": 1798048240.2137797,
+      "gross_bound_pct_one_leg": 0.6465000000000001,
       "markets": [
         {
           "venue": "variational",
           "symbol": "INIT-PERP",
           "asset": "INIT",
-          "rate": -0.001756,
+          "rate": -0.001465,
           "next_at": 1798048800,
           "interval": 3600,
-          "mark": 0.1994665574474674,
+          "mark": 0.198785281527988,
           "step": null,
           "min_qty": 0.0,
           "min_usd": 0.0,
           "fee": 0.0,
-          "observed": 1798047938.856094,
+          "observed": 1798048238.2670054,
           "continuous": false,
           "contract": 1.0,
           "market_id": "",
@@ -26,7 +26,30 @@
           "rfq_ask": null,
           "rfq_at": null,
           "rfq_issue": "older_than_30s",
-          "rfq_age_at_collection": 52.856093883514404
+          "rfq_age_at_collection": 61.267005443573
+        },
+        {
+          "venue": "hyperliquid",
+          "symbol": "INIT",
+          "asset": "INIT",
+          "rate": -0.005,
+          "next_at": 1798048800,
+          "interval": 3600,
+          "mark": 0.20008,
+          "step": 1.0,
+          "min_qty": 0.0,
+          "min_usd": 10.0,
+          "fee": 0.00045,
+          "observed": 1798048238.676842,
+          "continuous": false,
+          "contract": 1.0,
+          "market_id": "",
+          "note": "",
+          "rfq_bid": null,
+          "rfq_ask": null,
+          "rfq_at": null,
+          "rfq_issue": "",
+          "rfq_age_at_collection": null
         },
         {
           "venue": "aster",
@@ -35,12 +58,12 @@
           "rate": 5e-05,
           "next_at": 1798056000,
           "interval": null,
-          "mark": 0.18613521,
+          "mark": 0.184781,
           "step": 1.0,
           "min_qty": 1.0,
           "min_usd": 5.0,
           "fee": 0.001,
-          "observed": 1798047939.1782131,
+          "observed": 1798048238.822045,
           "continuous": false,
           "contract": 1.0,
           "market_id": "",
@@ -50,24 +73,53 @@
           "rfq_at": null,
           "rfq_issue": "",
           "rfq_age_at_collection": null
-        },
+        }
+      ]
+    },
+    "TLM": {
+      "observed": 1798048240.2137797,
+      "gross_bound_pct_one_leg": 0.26322100000000004,
+      "markets": [
         {
-          "venue": "hyperliquid",
-          "symbol": "INIT",
-          "asset": "INIT",
-          "rate": -0.005,
-          "next_at": 1798048800,
-          "interval": 3600,
-          "mark": 0.20166,
-          "step": 1.0,
+          "venue": "variational",
+          "symbol": "TLM-PERP",
+          "asset": "TLM",
+          "rate": -0.0005635,
+          "next_at": 1798070400,
+          "interval": 28800,
+          "mark": 0.000752456158752516,
+          "step": null,
           "min_qty": 0.0,
-          "min_usd": 10.0,
-          "fee": 0.00045,
-          "observed": 1798047939.2295573,
+          "min_usd": 0.0,
+          "fee": 0.0,
+          "observed": 1798048238.2670054,
           "continuous": false,
           "contract": 1.0,
           "market_id": "",
-          "note": "",
+          "note": "INDICATIVE RFQ $1k; manual size and execution check required",
+          "rfq_bid": null,
+          "rfq_ask": null,
+          "rfq_at": null,
+          "rfq_issue": "older_than_30s",
+          "rfq_age_at_collection": 97.267005443573
+        },
+        {
+          "venue": "aster",
+          "symbol": "TLMUSDT",
+          "asset": "TLM",
+          "rate": -0.00206871,
+          "next_at": 1798056000,
+          "interval": null,
+          "mark": 0.0007464,
+          "step": 1.0,
+          "min_qty": 1.0,
+          "min_usd": 5.0,
+          "fee": 0.001,
+          "observed": 1798048238.8231359,
+          "continuous": false,
+          "contract": 1.0,
+          "market_id": "",
+          "note": "Aster: conservative Group B taker fee",
           "rfq_bid": null,
           "rfq_ask": null,
           "rfq_at": null,
@@ -231,7 +283,7 @@
       "updated": 1797926461.668495
     }
   },
-  "updated": 1798047940.7329085,
+  "updated": 1798048240.2155128,
   "health": {
     "venues": {
       "variational": {
@@ -242,16 +294,16 @@
         "fresh_rfq": 0,
         "next_funding_utc": "2026-12-23 18:00:00 UTC"
       },
-      "aster": {
-        "markets": 546,
-        "timed": 546,
-        "size_verified": 546,
-        "next_funding_utc": "2026-12-23 18:00:00 UTC"
-      },
       "hyperliquid": {
         "markets": 177,
         "timed": 177,
         "size_verified": 177,
+        "next_funding_utc": "2026-12-23 18:00:00 UTC"
+      },
+      "aster": {
+        "markets": 546,
+        "timed": 546,
+        "size_verified": 546,
         "next_funding_utc": "2026-12-23 18:00:00 UTC"
       },
       "lighter": {
@@ -271,7 +323,7 @@
       }
     },
     "candidate_errors": {},
-    "watch_assets": 1,
+    "watch_assets": 2,
     "preliminary_routes": 0,
     "book_count": 0,
     "new_alerts": 0,
