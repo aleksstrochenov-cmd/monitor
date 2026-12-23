@@ -2,32 +2,9 @@
   "version": 1,
   "watch": {
     "INIT": {
-      "observed": 1798060843.994076,
-      "gross_bound_pct_one_leg": 0.8182999999999999,
+      "observed": 1798061133.8811448,
+      "gross_bound_pct_one_leg": 0.8262,
       "markets": [
-        {
-          "venue": "variational",
-          "symbol": "INIT-PERP",
-          "asset": "INIT",
-          "rate": -0.003183,
-          "next_at": 1798063200,
-          "interval": 3600,
-          "mark": 0.1941007517670272,
-          "step": null,
-          "min_qty": 0.0,
-          "min_usd": 0.0,
-          "fee": 0.0,
-          "observed": 1798060842.7895157,
-          "continuous": false,
-          "contract": 1.0,
-          "market_id": "",
-          "note": "INDICATIVE RFQ $1k; manual size and execution check required",
-          "rfq_bid": null,
-          "rfq_ask": null,
-          "rfq_at": null,
-          "rfq_issue": "older_than_30s",
-          "rfq_age_at_collection": 36.78951573371887
-        },
         {
           "venue": "hyperliquid",
           "symbol": "INIT",
@@ -35,12 +12,12 @@
           "rate": -0.005,
           "next_at": 1798063200,
           "interval": 3600,
-          "mark": 0.19863,
+          "mark": 0.19775,
           "step": 1.0,
           "min_qty": 0.0,
           "min_usd": 10.0,
           "fee": 0.00045,
-          "observed": 1798060842.9050157,
+          "observed": 1798061132.594853,
           "continuous": false,
           "contract": 1.0,
           "market_id": "",
@@ -52,18 +29,41 @@
           "rfq_age_at_collection": null
         },
         {
+          "venue": "variational",
+          "symbol": "INIT-PERP",
+          "asset": "INIT",
+          "rate": -0.003262,
+          "next_at": 1798063200,
+          "interval": 3600,
+          "mark": 0.1956242663403182,
+          "step": null,
+          "min_qty": 0.0,
+          "min_usd": 0.0,
+          "fee": 0.0,
+          "observed": 1798061132.6056883,
+          "continuous": false,
+          "contract": 1.0,
+          "market_id": "",
+          "note": "INDICATIVE RFQ $1k; manual size and execution check required",
+          "rfq_bid": 0.1947,
+          "rfq_ask": 0.1953,
+          "rfq_at": 1798061108,
+          "rfq_issue": "fresh",
+          "rfq_age_at_collection": 24.605688333511353
+        },
+        {
           "venue": "aster",
           "symbol": "INITUSDT",
           "asset": "INIT",
           "rate": 5e-05,
           "next_at": 1798070400,
           "interval": null,
-          "mark": 0.17747589,
+          "mark": 0.17713733,
           "step": 1.0,
           "min_qty": 1.0,
           "min_usd": 5.0,
           "fee": 0.001,
-          "observed": 1798060843.0905025,
+          "observed": 1798061132.8396215,
           "continuous": false,
           "contract": 1.0,
           "market_id": "",
@@ -77,45 +77,45 @@
       ]
     },
     "TLM": {
-      "observed": 1798060843.994076,
-      "gross_bound_pct_one_leg": 0.948715,
+      "observed": 1798061133.8811448,
+      "gross_bound_pct_one_leg": 0.9456040000000001,
       "markets": [
         {
           "venue": "variational",
           "symbol": "TLM-PERP",
           "asset": "TLM",
-          "rate": -0.003416,
+          "rate": -0.003357,
           "next_at": 1798070400,
           "interval": 28800,
-          "mark": 0.000770898374085267,
+          "mark": 0.000784285321811234,
           "step": null,
           "min_qty": 0.0,
           "min_usd": 0.0,
           "fee": 0.0,
-          "observed": 1798060842.7895157,
+          "observed": 1798061132.6056883,
           "continuous": false,
           "contract": 1.0,
           "market_id": "",
           "note": "INDICATIVE RFQ $1k; manual size and execution check required",
-          "rfq_bid": null,
-          "rfq_ask": null,
-          "rfq_at": null,
-          "rfq_issue": "older_than_30s",
-          "rfq_age_at_collection": 87.78951573371887
+          "rfq_bid": 0.0007799,
+          "rfq_ask": 0.0007874,
+          "rfq_at": 1798061108,
+          "rfq_issue": "fresh",
+          "rfq_age_at_collection": 24.605688333511353
         },
         {
           "venue": "aster",
           "symbol": "TLMUSDT",
           "asset": "TLM",
-          "rate": -0.00607115,
+          "rate": -0.00609904,
           "next_at": 1798070400,
           "interval": null,
-          "mark": 0.00078778,
+          "mark": 0.00078576,
           "step": 1.0,
           "min_qty": 1.0,
           "min_usd": 5.0,
           "fee": 0.001,
-          "observed": 1798060843.0914435,
+          "observed": 1798061132.8402958,
           "continuous": false,
           "contract": 1.0,
           "market_id": "",
@@ -283,26 +283,21 @@
       "updated": 1797926461.668495
     }
   },
-  "updated": 1798060843.9951365,
+  "updated": 1798061133.8821237,
   "health": {
     "venues": {
+      "hyperliquid": {
+        "markets": 177,
+        "timed": 177,
+        "size_verified": 177,
+        "next_funding_utc": "2026-12-23 22:00:00 UTC"
+      },
       "variational": {
         "markets": 581,
         "timed": 581,
         "size_verified": 0,
         "mode": "INDICATIVE_MANUAL_ONLY",
-        "fresh_rfq": 0,
-        "next_funding_utc": "2026-12-23 22:00:00 UTC"
-      },
-      "reya": {
-        "markets": 0,
-        "error": "RuntimeError: Reya WS handshake HTTP 403: {'status': 403, 'headers': {'server': 'cloudflare', 'content-type': 'text/html', 'cf-ray': 'a6ea696b8c16969b-IAD'}, 'markers': ['geographic_restriction_text']}",
-        "mode": "WATCH_ONLY"
-      },
-      "hyperliquid": {
-        "markets": 177,
-        "timed": 177,
-        "size_verified": 177,
+        "fresh_rfq": 113,
         "next_funding_utc": "2026-12-23 22:00:00 UTC"
       },
       "aster": {
@@ -317,6 +312,14 @@
         "size_verified": 215,
         "mode": "WS",
         "next_funding_utc": "2026-12-23 22:00:00 UTC"
+      },
+      "reya": {
+        "markets": 41,
+        "timed": 41,
+        "size_verified": 41,
+        "mode": "CLOB",
+        "source": "REST",
+        "next_funding_utc": null
       }
     },
     "candidate_errors": {},
