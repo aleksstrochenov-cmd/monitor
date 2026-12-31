@@ -1,6 +1,163 @@
 {
   "version": 1,
-  "watch": {},
+  "watch": {
+    "RED": {
+      "observed": 1798675534.630475,
+      "gross_bound_pct_one_leg": 2.32856,
+      "markets": [
+        {
+          "venue": "variational",
+          "symbol": "RED-PERP",
+          "asset": "RED",
+          "rate": -0.01165,
+          "next_at": 1798689600,
+          "interval": 14400,
+          "mark": 0.1167513451133792,
+          "step": null,
+          "min_qty": 0.0,
+          "min_usd": 0.0,
+          "fee": 0.0,
+          "observed": 1798675533.5247953,
+          "continuous": false,
+          "contract": 1.0,
+          "market_id": "",
+          "note": "INDICATIVE RFQ $1k; manual size and execution check required",
+          "rfq_bid": null,
+          "rfq_ask": null,
+          "rfq_at": null,
+          "rfq_issue": "older_than_30s",
+          "rfq_age_at_collection": 57.52479529380798
+        },
+        {
+          "venue": "aster",
+          "symbol": "REDUSDT",
+          "asset": "RED",
+          "rate": -0.0116356,
+          "next_at": 1798689600,
+          "interval": null,
+          "mark": 0.11672091,
+          "step": 1.0,
+          "min_qty": 1.0,
+          "min_usd": 5.0,
+          "fee": 0.001,
+          "observed": 1798675534.1640303,
+          "continuous": false,
+          "contract": 1.0,
+          "market_id": "",
+          "note": "Aster: conservative Group B taker fee",
+          "rfq_bid": null,
+          "rfq_ask": null,
+          "rfq_at": null,
+          "rfq_issue": "",
+          "rfq_age_at_collection": null
+        }
+      ]
+    },
+    "MAGMA": {
+      "observed": 1798675534.630475,
+      "gross_bound_pct_one_leg": 0.26164400000000004,
+      "markets": [
+        {
+          "venue": "variational",
+          "symbol": "MAGMA-PERP",
+          "asset": "MAGMA",
+          "rate": 0.001874,
+          "next_at": 1798689600,
+          "interval": 14400,
+          "mark": 3.701172509229701,
+          "step": null,
+          "min_qty": 0.0,
+          "min_usd": 0.0,
+          "fee": 0.0,
+          "observed": 1798675533.5247953,
+          "continuous": false,
+          "contract": 1.0,
+          "market_id": "",
+          "note": "INDICATIVE RFQ $1k; manual size and execution check required",
+          "rfq_bid": null,
+          "rfq_ask": null,
+          "rfq_at": null,
+          "rfq_issue": "older_than_30s",
+          "rfq_age_at_collection": 102.52479529380798
+        },
+        {
+          "venue": "aster",
+          "symbol": "MAGMAUSDT",
+          "asset": "MAGMA",
+          "rate": 0.00074244,
+          "next_at": 1798689600,
+          "interval": null,
+          "mark": 3.66705504,
+          "step": 1.0,
+          "min_qty": 1.0,
+          "min_usd": 5.0,
+          "fee": 0.001,
+          "observed": 1798675534.161726,
+          "continuous": false,
+          "contract": 1.0,
+          "market_id": "",
+          "note": "Aster: conservative Group B taker fee",
+          "rfq_bid": null,
+          "rfq_ask": null,
+          "rfq_at": null,
+          "rfq_issue": "",
+          "rfq_age_at_collection": null
+        }
+      ]
+    },
+    "ENJ": {
+      "observed": 1798675534.630475,
+      "gross_bound_pct_one_leg": 1.6396950000000001,
+      "markets": [
+        {
+          "venue": "variational",
+          "symbol": "ENJ-PERP",
+          "asset": "ENJ",
+          "rate": -0.01014,
+          "next_at": 1798704000,
+          "interval": 28800,
+          "mark": 0.02018794118969471,
+          "step": null,
+          "min_qty": 0.0,
+          "min_usd": 0.0,
+          "fee": 0.0,
+          "observed": 1798675533.5247953,
+          "continuous": false,
+          "contract": 1.0,
+          "market_id": "",
+          "note": "INDICATIVE RFQ $1k; manual size and execution check required",
+          "rfq_bid": null,
+          "rfq_ask": null,
+          "rfq_at": null,
+          "rfq_issue": "older_than_30s",
+          "rfq_age_at_collection": 54.52479529380798
+        },
+        {
+          "venue": "aster",
+          "symbol": "ENJUSDT",
+          "asset": "ENJ",
+          "rate": -0.00625695,
+          "next_at": 1798689600,
+          "interval": null,
+          "mark": 0.02063946,
+          "step": 1.0,
+          "min_qty": 1.0,
+          "min_usd": 5.0,
+          "fee": 0.001,
+          "observed": 1798675534.163719,
+          "continuous": false,
+          "contract": 1.0,
+          "market_id": "",
+          "note": "Aster: conservative Group B taker fee",
+          "rfq_bid": null,
+          "rfq_ask": null,
+          "rfq_at": null,
+          "rfq_issue": "",
+          "rfq_age_at_collection": null
+        }
+      ]
+    }
+  },
   "alerts": {
     "MOVE:1798257600": {
       "status": "exit",
@@ -193,17 +350,16 @@
       "updated": 1798329667.1355128
     }
   },
-  "updated": 1798675267.2046964,
+  "updated": 1798675534.6334913,
   "health": {
     "venues": {
       "variational": {
-        "markets": 0,
-        "timed": 0,
+        "markets": 578,
+        "timed": 578,
         "size_verified": 0,
         "mode": "INDICATIVE_MANUAL_ONLY",
         "fresh_rfq": 0,
-        "next_funding_utc": null,
-        "error": "no usable rows; check API schema/status"
+        "next_funding_utc": "2026-12-31 01:00:00 UTC"
       },
       "hyperliquid": {
         "markets": 177,
@@ -234,7 +390,7 @@
       }
     },
     "candidate_errors": {},
-    "watch_assets": 0,
+    "watch_assets": 3,
     "preliminary_routes": 0,
     "book_count": 0,
     "new_alerts": 0,
